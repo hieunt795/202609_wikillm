@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, interbank]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-deposits-at-and-loans-to-other-credit-institutions-net-of-provisions]
 contrasts: [b02-deposits-at-other-credit-institutions, b02-loans-to-customers-gross]
 related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
@@ -12,7 +14,7 @@ related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institution
 
 Cho vay các TCTD khác là chỉ tiêu A.III.2 của Báo cáo tình hình tài chính B02, nằm trong [[b02-deposits-at-and-loans-to-other-credit-institutions-net-of-provisions|nhóm tiền gửi và cho vay các TCTD khác]] (vbhn04_2022_sbv, Mẫu B02/TCTD, A.III.2, d.989–996). Báo cáo riêng lấy tổng dư Nợ bốn tài khoản:
 
-$$\text{A.III.2} = \text{DN}_{201} + \text{DN}_{202} + \text{DN}_{203} + \text{DN}_{205}$$
+$$\text{Cho vay các TCTD khác (A.III.2)} = \text{DN}_{201} + \text{DN}_{202} + \text{DN}_{203} + \text{DN}_{205}$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.III, d.968–980). TK 204 không có trong công thức; biểu không giải thích.
 

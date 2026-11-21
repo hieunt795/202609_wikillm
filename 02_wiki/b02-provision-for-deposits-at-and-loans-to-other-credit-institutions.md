@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, provisions, interbank]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-deposits-at-and-loans-to-other-credit-institutions-net-of-provisions]
 contrasts: [b02-deposits-at-other-credit-institutions, b02-loans-to-other-credit-institutions]
 analogous: [b02-provision-for-loans-to-customers]
@@ -12,7 +14,7 @@ analogous: [b02-provision-for-loans-to-customers]
 
 Dự phòng rủi ro tiền gửi và cho vay các TCTD khác là chỉ tiêu A.III.3 của Báo cáo tình hình tài chính B02. Chỉ tiêu được đánh dấu (*), tức ghi số âm trong ngoặc đơn ở cả cột năm nay và năm trước (vbhn04_2022_sbv, Mẫu B02/TCTD, A.III.3, d.997–1004) (vbhn04_2022_sbv, Mẫu B02/TCTD, ghi chú cuối biểu, d.1820). Báo cáo riêng lấy dư Có hai tài khoản:
 
-$$\text{A.III.3} = -\left(\text{DC}_{139} + \text{DC}_{209}\right)$$
+$$\text{Dự phòng rủi ro (A.III.3)} = -\left(\text{DC}_{139} + \text{DC}_{209}\right)$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.III, d.968–980).
 

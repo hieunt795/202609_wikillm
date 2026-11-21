@@ -19,7 +19,7 @@ Biểu có hai mẫu thay thế nhau, theo phương pháp trực tiếp và giá
 
 Cuối biểu là đẳng thức khép kín với [[b04-cash-and-cash-equivalents-of-vietnamese-credit-institutions|tiền và tương đương tiền]] (vbhn04_2022_sbv, Mẫu B04/TCTD, phương pháp trực tiếp, dòng IV–VII, d.2542–2575):
 
-$$\text{IV} = \text{I} + \text{II} + \text{III} = \text{VII} - \text{VI} - \text{V}$$
+$$\text{Lưu chuyển tiền thuần trong kỳ (IV)} = \text{I} + \text{II} + \text{III} = \text{VII} - \text{VI} - \text{V}$$
 
 Ở đây [[b04-net-cash-flow-for-the-period|IV]] là lưu chuyển tiền thuần trong kỳ, V là tiền và tương đương tiền đầu kỳ, VI là ảnh hưởng của thay đổi tỷ giá, VII là tiền và tương đương tiền cuối kỳ.
 

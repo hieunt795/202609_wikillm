@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, off-balance-sheet, foreign-exchange]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-off-balance-sheet-items]
 has_part: [b02-commitments-to-buy-foreign-currency, b02-commitments-to-sell-foreign-currency, b02-foreign-exchange-swap-commitments, b02-foreign-exchange-futures-commitments]
 related: [foreign-currency-position, b02-derivatives-and-other-financial-assets]

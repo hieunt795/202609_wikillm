@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, interbank]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-deposits-and-borrowings-from-other-credit-institutions]
 contrasts: [b02-loans-to-other-credit-institutions, b02-deposits-from-other-credit-institutions]
 related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions, b02-provision-for-deposits-at-and-loans-to-other-credit-institutions]
@@ -12,7 +14,7 @@ related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institution
 
 Vay các TCTD khác là chỉ tiêu B.II.2 của Báo cáo tình hình tài chính B02, nằm trong [[b02-deposits-and-borrowings-from-other-credit-institutions|nhóm B.II]] (vbhn04_2022_sbv, Mẫu B02/TCTD, B.II.2, d.1455–1462). Báo cáo riêng lấy dư Có năm tài khoản liên tiếp:
 
-$$\text{B.II.2} = \sum_{k=415}^{419}\text{DC}_k$$
+$$\text{Vay các TCTD khác (B.II.2)} = \sum_{k=415}^{419}\text{DC}_k$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, B.II, d.1434–1446).
 

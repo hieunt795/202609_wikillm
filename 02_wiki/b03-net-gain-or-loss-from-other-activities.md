@@ -12,7 +12,7 @@ related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institution
 
 Lãi/lỗ thuần từ hoạt động khác là dòng nhóm VI của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]], thuyết minh ở mục VI.31 (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VI, d.1960–1968). Dòng này bằng [[b03-other-income|thu nhập khác dòng 5]] trừ [[b03-other-expenses|chi phí khác dòng 6]]:
 
-$$\text{VI} = \text{Dòng 5} - \text{Dòng 6}$$
+$$\text{Lãi/lỗ thuần từ hoạt động khác (VI)} = \text{Thu nhập từ hoạt động khác (5)} - \text{Chi phí hoạt động khác (6)}$$
 
 Ô cách lấy số liệu hợp nhất của dòng VI bỏ trống (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VI, d.1960–1968).
 

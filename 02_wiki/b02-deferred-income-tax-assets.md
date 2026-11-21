@@ -4,15 +4,17 @@ type: concept
 tags: [vietnam, financial-reporting, b02, deferred-tax]
 sources: [vbhn04_2022_sbv]
 status: draft
-last_updated: 2026-11-20
+last_updated: 2026-11-21
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-other-assets-net-of-provisions]
 contrasts: [b02-deferred-income-tax-liabilities, b02-receivables]
 related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
 ---
 
-Tài sản thuế thu nhập doanh nghiệp (TNDN) hoãn lại là chỉ tiêu A.XII.3 của Báo cáo tình hình tài chính B02, thuyết minh ở mục V.22.1 (vbhn04_2022_sbv, Mẫu B02/TCTD, A.XII.3, d.1343–1350). Báo cáo riêng lấy dư Nợ một tài khoản cấp 4:
+Tài sản thuế thu nhập doanh nghiệp (TNDN) hoãn lại là chỉ tiêu A.XII.3 của Báo cáo tình hình tài chính B02, thuyết minh ở mục V.22.1 (vbhn04_2022_sbv, Mẫu B02/TCTD, A.XII.3, d.1343–1350). Báo cáo riêng lấy dư Nợ một tài khoản:
 
-$$\text{A.XII.3} = \text{DN}_{3535}$$
+$$\text{Tài sản thuế TNDN hoãn lại (A.XII.3)} = \text{DN}_{3535}$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.XII, d.1310–1322). Dòng nằm trong [[b02-other-assets-net-of-provisions|nhóm tài sản Có khác A.XII]].
 

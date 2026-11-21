@@ -20,9 +20,9 @@ Biểu có cùng bố cục cột với [[b02-statement-of-financial-position-of
 
 Các dòng nhóm nối với nhau theo chuỗi (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng IX, XI, XII, XIII, d.1995–2057):
 
-$$\text{IX} = \text{I} + \text{II} + \text{III} + \text{IV} + \text{V} + \text{VI} + \text{VII} - \text{VIII}$$
+$$\text{Lợi nhuận thuần từ hoạt động kinh doanh trước chi phí dự phòng rủi ro tín dụng (IX)} = \text{I} + \text{II} + \text{III} + \text{IV} + \text{V} + \text{VI} + \text{VII} - \text{VIII}$$
 
-$$\text{XI} = \text{IX} - \text{X} \qquad \text{XII} = 7 + 8 \qquad \text{XIII} = \text{XI} - \text{XII}$$
+$$\text{Tổng lợi nhuận trước thuế (XI)} = \text{IX} - \text{X} \qquad \text{Chi phí thuế TNDN (XII)} = 7 + 8 \qquad \text{Lợi nhuận sau thuế (XIII)} = \text{XI} - \text{XII}$$
 
 Mỗi chỉ tiêu có một trang riêng. Bảng dưới chép cột (1), (2), (5) của biểu (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 1 → XV, d.1861–2081):
 

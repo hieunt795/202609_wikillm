@@ -1760,3 +1760,98 @@ Rà lại bảng cân đối MA/DMB (Box 5.1/5.2/5.5/5.6) và công thức số 
 - Người dùng xác định cột cách lấy số dòng 11 trực tiếp ghi "khoản nợ tài chính" là lỗi đánh máy; dòng 11 lấy chênh lệch A.V. Trang chỉ dẫn căn cứ trực tiếp (dòng 20); lý do đầy đủ ở decisions.md.
 - Gỡ Conflict trên trang nhóm thay đổi tài sản, công nợ B04, trang dòng 11 B04, trang A.V B02; cập nhật 2 dòng index.md.
 - `--all`: 1247 trang, 0 vấn đề; `--graph`: không thay đổi vượt ngưỡng.
+
+## [2026-11-21:21-27-37] review | 5 trang B02 (VBHN 04)
+- Đạt: b02-off-balance-sheet-items, b02-capital-contributions-and-long-term-investments-net-of-provisions (thêm chú thích, Điều 21 khoản 2 cho phương pháp vốn chủ sở hữu).
+- Đã sửa: b02-investment-securities-net-of-provisions (dòng 10 B04 lấy số dư Nợ TK chứng khoán, gộp TK 12 và kinh doanh, có loại trừ); b02-deposits-at-and-loans-to-other-credit-institutions-net-of-provisions (dòng 09 thiếu điều kiện trừ tiền gửi tính vào tiền); b02-derivatives-and-other-financial-assets (chú thích TT50 d.1663 → d.1652, bỏ "không xét đối tác hay hợp đồng").
+- 3 link B04 đổi loại related → drives; không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-41-49] review | 5 trang B02 (VBHN 04), lượt 2
+- Đạt: b02-other-assets-net-of-provisions (chỉ làm rõ ô cột (6) chung).
+- Đã sửa: loans-to-customers-gross (bỏ câu "chưa nạp vào wiki", bỏ suy luận "ngoài hệ thống TCTD"); capital-of-the-credit-institution và owners-equity (ô cột (6) chung phủ sáu dòng con, dòng quỹ ghi "như trên"; "ba dòng" hợp nhất riêng thực là bốn dòng, ba ô; bỏ câu "phía nợ dùng dư Có"); other-assets ("ba điều kiện nếu" thực là hai; dòng 14 B04 gộp phải thu và có điều chỉnh tỷ giá, đánh giá lại).
+- 2 link B04 đổi loại related → drives; không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-43-37] review | 5 trang B02 (VBHN 04), lượt 3: tài sản cố định
+- Đạt: fixed-assets, tangible-fixed-assets-net, finance-leased-fixed-assets-net.
+- Đã sửa: tangible-fixed-assets-cost, accumulated-depreciation-of-tangible-fixed-assets (bỏ "tài khoản cấp 3/cấp 4", nguồn không nói cấp TK; danh sách hao mòn V.10 thiếu "chuyển sang BĐS đầu tư").
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-43-56] review | 5 trang B02 (VBHN 04), lượt 4: TSCĐ thuê tài chính, vô hình
+- Đạt: intangible-fixed-assets-net.
+- Đã sửa: finance-leased-fixed-assets-cost, intangible-fixed-assets-cost, accumulated-amortisation-of-intangible-fixed-assets (bỏ "cấp 3/cấp 4"); accumulated-depreciation-of-finance-leased-fixed-assets (bỏ "cấp 4"; V.11 hao mòn là mua lại, trả lại TSCĐ thuê tài chính, không phải thanh lý).
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-44-22] review | 5 trang B02 (VBHN 04), lượt 5: bất động sản đầu tư, thuế hoãn lại
+- Đạt: investment-property-net, investment-property-cost.
+- Đã sửa: accumulated-depreciation-of-investment-property, deferred-income-tax-assets, deferred-income-tax-liabilities (bỏ "tài khoản cấp 4"; thêm chú thích B.VII.3 cho câu TK 4535 bị trừ khỏi nhóm 45).
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-44-55] review | 5 trang B02 (VBHN 04), lượt 6: các dòng vốn của TCTD
+- Đạt: capital-for-construction-and-fixed-asset-purchases, share-premium, treasury-shares, preference-shares.
+- Đã sửa: charter-capital (Điều 3a.1.b chỉ áp khi chuyển đổi BCTC lập bằng ngoại tệ, TCTD được kinh doanh ngoại hối; bỏ "không đánh giá lại theo tỷ giá cuối kỳ", thay bằng đối chiếu điểm a).
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-45-24] review | 5 trang B02 (VBHN 04), lượt 7: các dòng vốn chủ sở hữu còn lại
+- Đạt: other-capital, foreign-exchange-differences-in-equity, asset-revaluation-differences.
+- Đã sửa: reserve-funds-of-the-credit-institution (IV.18 là mục thuyết minh chính sách, không phải quy định mọi quỹ trích từ lợi nhuận sau thuế); retained-earnings-or-accumulated-losses (bỏ suy luận "kết quả năm nằm trong số dư nhóm 69", chú thích (3)-2 không nêu TK 69).
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-46-02] review | 5 trang B02 (VBHN 04), lượt 8: lợi ích cổ đông không kiểm soát, đầu tư dài hạn
+- Đạt: investments-in-subsidiaries, capital-contributions-to-joint-ventures, investments-in-associates, other-long-term-investments.
+- Đã sửa: non-controlling-interests-line (bỏ "một trong ba chỉ tiêu chỉ có trên báo cáo hợp nhất": BĐS đầu tư có trên báo cáo công ty con, lợi thế thương mại chỉ để trống cột (5)).
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-46-48] review | 5 trang B02 (VBHN 04), lượt 9: dự phòng đầu tư dài hạn, nợ Chính phủ và NHNN, B.II
+- Đạt: provision-for-impairment-of-long-term-investments, deposits-and-borrowings-from-the-government-and-the-sbv, government-bond-repos-with-the-state-treasury, deposits-and-borrowings-from-other-credit-institutions.
+- Đã sửa: liabilities-to-the-government-and-the-sbv (bỏ câu khái quát "phía nợ dùng dư Có", không có nguồn; thêm chú thích d.1403 cho lỗi "[^77]7").
+- 2 link B04 related → drives; không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-47-23] review | 5 trang B02 (VBHN 04), lượt 10: B.II con, B.III, B.IV, B.V
+- Đạt: deposits-from-other-credit-institutions, borrowings-from-other-credit-institutions, customer-deposits, derivatives-and-other-financial-liabilities, entrusted-funds-and-funds-for-lending-at-ci-risk.
+- Không sửa claim; 3 link B04 related → drives.
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-48-08] review | 5 trang B02 (VBHN 04), lượt 11: B.VI, nhóm B.VII
+- Đạt: interest-and-fees-payable.
+- Đã sửa: valuable-papers-issued (dòng 18 B04 trừ GTCG dài hạn tính vào hoạt động tài chính); other-payables-and-liabilities (dòng 21 B04 gộp các khoản nợ khác, không gồm phải trả nhân viên, lãi phí phải trả); other-provisions-for-contingent-liabilities (bỏ lý do tự suy cho việc không đánh (*); link ngoại bảng governs → related); other-liabilities (ô cột (6): dòng nhóm trống, VII.2–4 chung ô).
+- Giữ lại không đặt reviewed: other-liabilities (⚠️ Conflict B.VII → V.22 còn mở). 2 link B04 related → drives. `--all` sạch.
+
+## [2026-11-21:21-48-41] review | 5 trang B02 (VBHN 04), lượt 12: chứng khoán kinh doanh và đầu tư
+- Đạt: trading-securities-gross, available-for-sale-investment-securities, held-to-maturity-investment-securities.
+- Đã sửa: trading-securities-net-of-provisions (dòng 10 B04 lấy số dư Nợ các TK chứng khoán, gộp nhóm đầu tư, có loại trừ); provision-for-trading-securities (bỏ "TK 129 là tài khoản dự phòng chung của nhóm TK 12", nguồn không nói).
+- 1 link B04 related → drives; không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-49-22] review | 5 trang B02 (VBHN 04), lượt 13: dự phòng chứng khoán đầu tư, cho vay khách hàng, mua nợ
+- Đạt: provision-for-investment-securities, loans-to-customers-net-of-provisions, debt-purchases-net-of-provisions, debt-purchases-gross.
+- Đã sửa: provision-for-loans-to-customers (bỏ khái quát "tách chung/cụ thể dùng cho mọi bảng dự phòng phần V", nêu đúng V.04.5, V.14.5; câu TT83 viết lại theo Điều 28.2.a, chú thích d.851–853).
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-49-53] review | 5 trang B02 (VBHN 04), lượt 14: dự phòng mua nợ, nhóm A.III, phải thu
+- Đạt: provision-for-debt-purchases, loans-to-other-credit-institutions, provision-for-deposits-at-and-loans-to-other-credit-institutions.
+- Đã sửa: deposits-at-other-credit-institutions (bỏ câu "đều là phải thu trên thị trường liên ngân hàng" không chú thích); receivables (dòng 14 B04 gộp tài sản Có khác, có loại trừ và điều chỉnh).
+- 1 link B04 related → drives; không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-50-36] review | 5 trang B02 (VBHN 04), lượt 15: lãi phí phải thu, lợi thế thương mại, dự phòng A.XII.5, ngoại bảng 1–2
+- Đạt: interest-and-fees-receivable, goodwill, loan-guarantees, foreign-exchange-commitments.
+- Đã sửa: provision-for-other-on-balance-sheet-assets ("không có ô cột (6)" thực là ô trống; điều kiện "nếu nội dung kinh tế phù hợp" đứng cuối danh sách, không rõ áp cho TK 4892; bỏ "nhóm 48 bên nợ phải trả"). Sửa cùng cách đọc điều kiện trên other-provisions-for-contingent-liabilities.
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-51-12] review | 5 trang B02 (VBHN 04), lượt 16: dòng con ngoại bảng 2, ngoại bảng 3
+- Đạt: commitments-to-buy-foreign-currency, commitments-to-sell-foreign-currency, foreign-exchange-swap-commitments, foreign-exchange-futures-commitments, irrevocable-loan-commitments.
+- Sửa chú thích (không đổi claim): irrevocable-loan-commitments, hệ số rút TT50 5–100% ở khoản 1.2 và 1.5 (d.1733, d.1745–1753), không ở khoản 1.1.
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-51-44] review | 5 trang B02 (VBHN 04), lượt 17: ngoại bảng 4–8
+- Đạt: letter-of-credit-commitments, other-guarantees, other-commitments, unrecovered-interest-and-fees-on-loans, written-off-bad-debts.
+- Không sửa claim.
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:21-51-55] review | 1 trang B02 (VBHN 04), lượt 18: ngoại bảng 9
+- Đạt: other-assets-and-documents-held.
+- Cụm B02 xong: 88/89 trang reviewed; b02-other-liabilities giữ lại vì ⚠️ Conflict B.VII → V.22 còn mở.
+- `--all` sạch.
+
+## [2026-11-21:21-57-40] lint | Vế trái công thức B02–B04 ghi tên chỉ tiêu kèm mã
+- 120 công thức trên 112 trang B02, B03, B04: thay "Dòng N", A.x/B.x, NB.x, số La Mã bằng tên chỉ tiêu theo biểu kèm mã trong ngoặc, ví dụ "Chứng khoán đầu tư sẵn sàng để bán (A.VIII.1)"; ngoại bảng ghi "(ngoại bảng N)".
+- Thêm: vế phải "Dòng 5 − Dòng 6" (B03 VI) và "Tổng phụ" (B04 Σ01–08) đổi sang tên chỉ tiêu. Không đổi claim, không nâng last_updated.
+- `--all`: 1247 trang, 0 vấn đề; `--graph`: không đổi link.

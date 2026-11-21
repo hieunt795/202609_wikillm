@@ -12,7 +12,7 @@ related: [b02-deferred-income-tax-assets, b02-deferred-income-tax-liabilities, b
 
 Chi phí thuế thu nhập doanh nghiệp (TNDN) hoãn lại là dòng 8 của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 8, d.2031–2039). Báo cáo riêng lấy số dư TK 8332; nếu tài khoản dư Có thì ghi bằng số âm:
 
-$$\text{Dòng 8} = \text{DN}_{8332} - \text{DC}_{8332}$$
+$$\text{Chi phí thuế TNDN hoãn lại (8)} = \text{DN}_{8332} - \text{DC}_{8332}$$
 
 Ô hợp nhất bỏ trống (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 8, d.2031–2039). Dòng 8 cộng [[b03-current-corporate-income-tax-expense|thuế TNDN hiện hành dòng 7]] ra [[b03-corporate-income-tax-expense|chi phí thuế TNDN XII]].
 

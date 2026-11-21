@@ -12,7 +12,7 @@ related: [b02-interest-and-fees-receivable, b02-unrecovered-interest-and-fees-on
 
 Thu nhập lãi và các khoản thu nhập tương tự là dòng 1 của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]], thuyết minh ở mục VI.24 (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 1, d.1861–1873). Báo cáo riêng lấy tổng dư Có bảy tài khoản thu nhập:
 
-$$\text{Dòng 1} = \sum_{k \in \{701, 702, 703, 704, 705, 706, 709\}} \text{DC}_k$$
+$$\text{Thu nhập lãi và các khoản thu nhập tương tự (1)} = \sum_{k \in \{701, 702, 703, 704, 705, 706, 709\}} \text{DC}_k$$
 
 Báo cáo hợp nhất cộng chỉ tiêu tương ứng của các đơn vị trong tập đoàn, loại trừ thu nhập, chi phí và lãi phát sinh từ giao dịch nội bộ tập đoàn (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 1, cột 6, d.1867–1872). Dòng này trừ [[b03-interest-and-similar-expenses|chi phí lãi dòng 2]] ra [[b03-net-interest-income|thu nhập lãi thuần I]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng I, d.1882–1889).
 

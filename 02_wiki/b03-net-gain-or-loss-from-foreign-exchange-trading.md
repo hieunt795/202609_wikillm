@@ -11,7 +11,7 @@ related: [b02-foreign-exchange-commitments, b05-notes-to-the-financial-statement
 
 Lãi/lỗ thuần từ hoạt động kinh doanh ngoại hối là dòng III của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]], thuyết minh ở mục VI.27 (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng III, d.1915–1923). Biểu chỉ ghi một dòng thuần, lấy chênh lệch thu chi giữa số dư nhóm tài khoản thu nhập 72 và nhóm chi phí 82:
 
-$$\text{III} = \text{DC}_{72} - \text{DN}_{82}$$
+$$\text{Lãi/lỗ thuần từ hoạt động kinh doanh ngoại hối (III)} = \text{DC}_{72} - \text{DN}_{82}$$
 
 Công thức viết theo quy ước dư Có cho tài khoản thu nhập, dư Nợ cho tài khoản chi phí như các dòng 1–6; biểu chỉ ghi "chênh lệch thu chi". Báo cáo hợp nhất ghi "Như trên", tức cộng các đơn vị trong tập đoàn và loại trừ giao dịch nội bộ (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng III, d.1915–1923) (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 1, cột 6, d.1867–1872).
 

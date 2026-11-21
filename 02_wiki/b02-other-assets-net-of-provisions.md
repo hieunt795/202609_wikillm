@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, other-assets]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-statement-of-financial-position-of-vietnamese-credit-institutions]
 has_part: [b02-receivables, b02-interest-and-fees-receivable, b02-deferred-income-tax-assets, b02-other-assets, b02-provision-for-other-on-balance-sheet-assets]
 related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions, b05-notes-classify-every-credit-risk-asset-into-five-debt-groups, b02-other-liabilities]
@@ -20,7 +22,7 @@ Tài sản Có khác là chỉ tiêu nhóm A.XII, nhóm cuối của phía tài 
 | XII.4 | Tài sản Có khác, trong đó lợi thế thương mại | V.14, V.15 | [[b02-other-assets]] |
 | XII.5 | Dự phòng rủi ro cho các tài sản Có nội bảng khác (*) | V.14.3 | [[b02-provision-for-other-on-balance-sheet-assets]] |
 
-Cột (6) của dòng nhóm và ba dòng con đầu là tổng các khoản mục tương ứng. Dòng XII.4 có cách hợp nhất riêng cho lợi thế thương mại theo VAS 11 (vbhn04_2022_sbv, Mẫu B02/TCTD, A.XII, d.1310–1371). Cộng A.XII với mười một nhóm trước ra tổng tài sản Có (vbhn04_2022_sbv, Mẫu B02/TCTD, Tổng tài sản Có, d.1381–1389).
+Cột (6) của dòng nhóm và ba dòng con đầu là một ô chung, tổng các khoản mục tương ứng. Dòng XII.4 có cách hợp nhất riêng cho lợi thế thương mại theo VAS 11 (vbhn04_2022_sbv, Mẫu B02/TCTD, A.XII, d.1310–1371). Cộng A.XII với mười một nhóm trước ra tổng tài sản Có (vbhn04_2022_sbv, Mẫu B02/TCTD, Tổng tài sản Có, d.1381–1389).
 
 Mục V.14 của [[b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions|Thuyết minh B05]] mở đầu bằng bảng bốn dòng: chi phí xây dựng cơ bản dở dang, các khoản phải thu, tài sản có khác, dự phòng rủi ro cho các tài sản có khác (vbhn04_2022_sbv, Mẫu B05/TCTD, V.14, d.3958–3966). Dòng phải thu ở bảng này không gồm tài sản thuế thu nhập hoãn lại và các khoản phải thu từ giao dịch nội bộ (vbhn04_2022_sbv, Mẫu B05/TCTD, V.14, d.3968).
 

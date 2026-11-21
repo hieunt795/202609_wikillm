@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, investment-securities, banking-book]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-investment-securities-net-of-provisions]
 contrasts: [b02-available-for-sale-investment-securities, vamc-special-bonds]
 related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions, b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-twenty-items]
@@ -12,7 +14,7 @@ related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institution
 
 Chứng khoán đầu tư giữ đến ngày đáo hạn là chỉ tiêu A.VIII.2 của Báo cáo tình hình tài chính B02, nằm trong [[b02-investment-securities-net-of-provisions|nhóm chứng khoán đầu tư A.VIII]] (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VIII.2, d.1112–1119). Báo cáo riêng lấy số dư thuần của bốn tài khoản 161 → 164, có thể cộng dư Nợ TK 121, 122, 123:
 
-$$\text{A.VIII.2} = \sum_{k=161}^{164}\left(\text{DN}_k-\text{DC}_k\right) \;\left[+\sum_{k=121}^{123}\text{DN}_k\right]$$
+$$\text{Chứng khoán đầu tư giữ đến ngày đáo hạn (A.VIII.2)} = \sum_{k=161}^{164}\left(\text{DN}_k-\text{DC}_k\right) \;\left[+\sum_{k=121}^{123}\text{DN}_k\right]$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VIII, d.1095–1103). Dự phòng của nhóm tài khoản này (DC TK 169) nằm ở dòng dự phòng chứng khoán đầu tư A.VIII.3 (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VIII.3, d.1120–1127).
 

@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, off-balance-sheet, accrued-interest, n
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-off-balance-sheet-items]
 contrasts: [b02-interest-and-fees-receivable]
 related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
@@ -12,7 +14,7 @@ related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institution
 
 Lãi cho vay và phí phải thu chưa thu được là chỉ tiêu ngoại bảng số 7 của Báo cáo tình hình tài chính B02, nằm trong [[b02-off-balance-sheet-items|bảng các chỉ tiêu ngoài báo cáo]], thuyết minh ở mục VIII.40a (vbhn04_2022_sbv, Mẫu B02/TCTD, ngoại bảng 7, d.1788–1795). Chỉ tiêu lấy số dư nhóm tài khoản 94:
 
-$$\text{NB.7} = \text{Số dư}_{94}$$
+$$\text{Lãi cho vay và phí phải thu chưa thu được (ngoại bảng 7)} = \text{Số dư}_{94}$$
 
 Chỉ tiêu này không thuộc phạm vi trừ ký quỹ của chú thích (4) (vbhn04_2022_sbv, Chú thích sửa đổi, chú thích (4), d.8281). Báo cáo hợp nhất lấy tổng các khoản mục tương ứng (vbhn04_2022_sbv, Mẫu B02/TCTD, ngoại bảng, cột (6), d.1738–1803).
 

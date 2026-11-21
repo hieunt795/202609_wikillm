@@ -20,7 +20,7 @@ Tiền và các khoản tương đương tiền cuối kỳ (dòng VII của [[b
 
 [[b04-cash-and-cash-equivalents-at-the-beginning-of-the-period|Dòng V]] (đầu kỳ) lấy dòng VII trên báo cáo năm trước. [[b04-effect-of-exchange-rate-changes-on-cash-and-cash-equivalents|Dòng VI]] là ảnh hưởng của thay đổi tỷ giá lên các khoản mục (vbhn04_2022_sbv, Mẫu B04/TCTD, phương pháp trực tiếp, dòng V–VI, d.2550–2565). Lưu chuyển tiền thuần trong kỳ IV vừa bằng tổng ba hoạt động, vừa bằng chênh lệch tiền cuối kỳ và đầu kỳ sau khi bỏ ảnh hưởng tỷ giá (vbhn04_2022_sbv, Mẫu B04/TCTD, phương pháp trực tiếp, dòng IV, d.2542–2549):
 
-$$\text{IV} = \text{I} + \text{II} + \text{III} = \text{VII} - \text{VI} - \text{V}$$
+$$\text{Lưu chuyển tiền thuần trong kỳ (IV)} = \text{I} + \text{II} + \text{III} = \text{VII} - \text{VI} - \text{V}$$
 
 Ngoài danh sách năm khoản mục của biểu, TCTD phải tự nêu khái niệm tiền và tương đương tiền mình dùng ở mục IV.13 của [[b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-twenty-items|phần chính sách kế toán trong Thuyết minh B05]] (vbhn04_2022_sbv, Mẫu B05/TCTD, IV.13, d.3281).
 

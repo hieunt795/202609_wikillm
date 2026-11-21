@@ -13,7 +13,7 @@ related: [the-typical-deposit-money-bank-balance-sheet-groups-assets-by-counterp
 
 Tiền mặt, vàng bạc, đá quý là chỉ tiêu A.I, dòng đầu tiên phía tài sản của [[b02-statement-of-financial-position-of-vietnamese-credit-institutions|Báo cáo tình hình tài chính B02]], thuyết minh ở mục V.01 (vbhn04_2022_sbv, Mẫu B02/TCTD, A.I, d.946–958). Báo cáo riêng lấy tổng dư Nợ bốn tài khoản trên Bảng cân đối tài khoản kế toán:
 
-$$\text{A.I} = \text{DN}_{101} + \text{DN}_{103} + \text{DN}_{104} + \text{DN}_{105}$$
+$$\text{Tiền mặt, vàng bạc, đá quý (A.I)} = \text{DN}_{101} + \text{DN}_{103} + \text{DN}_{104} + \text{DN}_{105}$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng trên báo cáo của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.I, d.946–958). Chỉ tiêu không có dòng con và không có dòng dự phòng đi kèm.
 

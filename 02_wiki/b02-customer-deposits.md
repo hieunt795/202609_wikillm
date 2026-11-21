@@ -5,14 +5,17 @@ tags: [vietnam, financial-reporting, b02, deposits]
 sources: [vbhn04_2022_sbv, imf_macro_accounting, tt50_2026_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-statement-of-financial-position-of-vietnamese-credit-institutions]
-related: [demand-deposits, quasi-money, stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50, b04-change-in-customer-deposits, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
+drives: [b04-change-in-customer-deposits]
+related: [demand-deposits, quasi-money, stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
 contrasts: [b02-entrusted-funds-and-funds-for-lending-at-ci-risk, b02-valuable-papers-issued]
 ---
 
 Tiền gửi của khách hàng là chỉ tiêu B.III của [[b02-statement-of-financial-position-of-vietnamese-credit-institutions|Báo cáo tình hình tài chính B02]], thuyết minh ở mục V.18 (vbhn04_2022_sbv, Mẫu B02/TCTD, B.III, d.1463–1471). Báo cáo riêng lấy dư Có của toàn bộ nhóm tài khoản 42:
 
-$$\text{B.III} = \text{DC}_{42}$$
+$$\text{Tiền gửi của khách hàng (B.III)} = \text{DC}_{42}$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, B.III, d.1463–1471). Dòng không có dòng con.
 

@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, trading-securities]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-trading-securities-net-of-provisions]
 contrasts: [b02-available-for-sale-investment-securities, b02-provision-for-trading-securities]
 related: [b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-twenty-items, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions, b05-notes-classify-every-credit-risk-asset-into-five-debt-groups]
@@ -12,7 +14,7 @@ related: [b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-tw
 
 Chứng khoán kinh doanh (dòng gộp) là chỉ tiêu A.IV.1 của Báo cáo tình hình tài chính B02, nằm trong [[b02-trading-securities-net-of-provisions|nhóm A.IV]] (vbhn04_2022_sbv, Mẫu B02/TCTD, A.IV.1, d.1014–1025). Báo cáo riêng lấy số dư thuần (dư Nợ trừ dư Có) của ba tài khoản, có thể cộng thêm dư Nợ của TK 121, 122, 123:
 
-$$\text{A.IV.1} = \sum_{k\in\{141,142,148\}}\left(\text{DN}_k-\text{DC}_k\right) \;\left[+\sum_{k\in\{121,122,123\}}\text{DN}_k\right]$$
+$$\text{Chứng khoán kinh doanh (A.IV.1)} = \sum_{k\in\{141,142,148\}}\left(\text{DN}_k-\text{DC}_k\right) \;\left[+\sum_{k\in\{121,122,123\}}\text{DN}_k\right]$$
 
 Phần trong ngoặc vuông chỉ áp dụng khi TCTD chọn xếp chứng khoán ở TK 12 vào nhóm kinh doanh. TK 12 hạch toán tín phiếu Chính phủ và giấy tờ có giá ngắn hạn khác đủ điều kiện tái chiết khấu tại NHNN. TCTD có thể xếp các chứng khoán này vào chứng khoán kinh doanh (A.IV.1) hoặc vào [[b02-available-for-sale-investment-securities|chứng khoán đầu tư sẵn sàng để bán]] (A.VIII.1), tùy mục đích kinh doanh (vbhn04_2022_sbv, Chú thích sửa đổi, chú thích (1)(2), d.8227). Nguyên tắc TCTD dùng để phân chứng khoán vào nhóm kinh doanh, sẵn sàng để bán hay giữ đến ngày đáo hạn được nêu ở mục IV.7.1 trong [[b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-twenty-items|phần chính sách kế toán của Thuyết minh B05]] (vbhn04_2022_sbv, Mẫu B05/TCTD, IV.7.1, d.3233). Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.IV, d.1005–1013).
 

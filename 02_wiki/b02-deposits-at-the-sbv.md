@@ -13,7 +13,7 @@ related: [required-reserves, excess-reserves, the-analytical-deposit-money-bank-
 
 Tiền gửi tại NHNN là chỉ tiêu A.II của [[b02-statement-of-financial-position-of-vietnamese-credit-institutions|Báo cáo tình hình tài chính B02]]: số dư tổ chức tín dụng (TCTD) gửi tại Ngân hàng Nhà nước, thuyết minh ở mục V.02 (vbhn04_2022_sbv, Mẫu B02/TCTD, A.II, d.959–967). Báo cáo riêng lấy tổng dư Nợ hai tài khoản:
 
-$$\text{A.II} = \text{DN}_{111} + \text{DN}_{112}$$
+$$\text{Tiền gửi tại NHNN (A.II)} = \text{DN}_{111} + \text{DN}_{112}$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.II, d.959–967). Chỉ tiêu không có dòng dự phòng.
 

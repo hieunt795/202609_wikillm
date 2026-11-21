@@ -13,7 +13,7 @@ contrasts: [b03-non-controlling-interests-in-profit]
 
 Lợi nhuận sau thuế là dòng XIII của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]], bằng [[b03-total-profit-before-tax|tổng lợi nhuận trước thuế XI]] trừ [[b03-corporate-income-tax-expense|chi phí thuế TNDN XII]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng XIII, d.2049–2057):
 
-$$\text{XIII} = \text{XI} - \text{XII}$$
+$$\text{Lợi nhuận sau thuế (XIII)} = \text{XI} - \text{XII}$$
 
 Ô hợp nhất bỏ trống; dòng không có mục thuyết minh (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng XIII, d.2049–2057).
 

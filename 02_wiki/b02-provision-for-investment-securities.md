@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, provisions, investment-securities]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-investment-securities-net-of-provisions]
 contrasts: [b02-available-for-sale-investment-securities, b02-held-to-maturity-investment-securities]
 analogous: [b02-provision-for-trading-securities]
@@ -13,7 +15,7 @@ related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institution
 
 Dự phòng rủi ro chứng khoán đầu tư là chỉ tiêu A.VIII.3 của Báo cáo tình hình tài chính B02, đánh dấu (*), tức ghi số âm trong ngoặc đơn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VIII.3, d.1120–1127) (vbhn04_2022_sbv, Mẫu B02/TCTD, ghi chú cuối biểu, d.1820). Báo cáo riêng lấy dư Có TK 159 và 169, cộng phần dư Có TK 129 ứng với giá trị TK 121, 122, 123 đã xếp vào chứng khoán đầu tư:
 
-$$\text{A.VIII.3} = -\left(\text{DC}_{159} + \text{DC}_{169} + \text{DC}_{129}^{\,\text{phần đầu tư}}\right)$$
+$$\text{Dự phòng rủi ro chứng khoán đầu tư (A.VIII.3)} = -\left(\text{DC}_{159} + \text{DC}_{169} + \text{DC}_{129}^{\,\text{phần đầu tư}}\right)$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VIII, d.1095–1103).
 

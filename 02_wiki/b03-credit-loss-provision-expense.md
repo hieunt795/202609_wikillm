@@ -13,7 +13,7 @@ related: [b03-other-income, b03-net-gain-or-loss-from-investment-securities, b02
 
 Chi phí dự phòng rủi ro tín dụng là dòng X của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng X, d.2004–2012). Báo cáo riêng lấy dư Nợ phần dự phòng rủi ro tín dụng của các TK 8822, 8827, 8829, không gồm dự phòng rủi ro tín dụng cho chứng khoán kinh doanh và chứng khoán đầu tư; cộng chi phí dự phòng trái phiếu đặc biệt do VAMC phát hành trong kỳ; trừ phần hoàn nhập dự phòng rủi ro tín dụng tương ứng đã hạch toán vào thu nhập khác:
 
-$$\text{X} = \text{DN}_{8822,\,8827,\,8829}^{\text{RRTD, trừ chứng khoán}} + \text{Dự phòng}^{\text{TP đặc biệt VAMC}} - \text{Hoàn nhập}^{\text{RRTD}}_{\text{thu nhập khác}}$$
+$$\text{Chi phí dự phòng rủi ro tín dụng (X)} = \text{DN}_{8822,\,8827,\,8829}^{\text{RRTD, trừ chứng khoán}} + \text{Dự phòng}^{\text{TP đặc biệt VAMC}} - \text{Hoàn nhập}^{\text{RRTD}}_{\text{thu nhập khác}}$$
 
 Báo cáo hợp nhất ghi "Như trên", tức theo ô của dòng liền trên, [[b03-operating-expenses|chi phí hoạt động VIII]]: tổng các khoản mục tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VIII và X, cột 6, d.1989–1991, d.2004–2012). Lấy [[b03-operating-profit-before-credit-loss-provisions|lợi nhuận trước dự phòng IX]] trừ dòng X được [[b03-total-profit-before-tax|tổng lợi nhuận trước thuế XI]].
 

@@ -12,7 +12,7 @@ related: [b02-trading-securities-net-of-provisions, b02-provision-for-trading-se
 
 Lãi/lỗ thuần từ mua bán chứng khoán kinh doanh là dòng IV của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]], thuyết minh ở mục VI.28 (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng IV, d.1924–1932). Báo cáo riêng lấy chênh lệch thu chi giữa tài khoản thu nhập 741 và chi phí 841, chỉ phần thuộc chứng khoán kinh doanh, rồi trừ phần tăng (cộng phần giảm) dự phòng rủi ro chứng khoán kinh doanh trong kỳ:
 
-$$\text{IV} = \left(\text{DC}_{741} - \text{DN}_{841}\right)^{\text{CK kinh doanh}} - \Delta\,\text{Dự phòng}^{\text{CK kinh doanh}}$$
+$$\text{Lãi/lỗ thuần từ mua bán chứng khoán kinh doanh (IV)} = \left(\text{DC}_{741} - \text{DN}_{841}\right)^{\text{CK kinh doanh}} - \Delta\,\text{Dự phòng}^{\text{CK kinh doanh}}$$
 
 Báo cáo hợp nhất ghi "Như trên", tức cộng các đơn vị trong tập đoàn và loại trừ giao dịch nội bộ (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng IV, d.1924–1932) (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 1, cột 6, d.1867–1872).
 

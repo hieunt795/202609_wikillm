@@ -12,7 +12,7 @@ related: [net-interest-income-forecast-serves-as-baseline-for-prospective-alm-si
 
 Thu nhập lãi thuần là dòng nhóm I của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]], bằng [[b03-interest-and-similar-income|thu nhập lãi dòng 1]] trừ [[b03-interest-and-similar-expenses|chi phí lãi dòng 2]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng I, d.1882–1889):
 
-$$\text{I} = \sum_{k \in \{701,\dots,706,\,709\}} \text{DC}_k - \sum_{k \in \{801, 802, 803, 805, 809\}} \text{DN}_k$$
+$$\text{Thu nhập lãi thuần (I)} = \sum_{k \in \{701,\dots,706,\,709\}} \text{DC}_k - \sum_{k \in \{801, 802, 803, 805, 809\}} \text{DN}_k$$
 
 Dòng I không có mục thuyết minh riêng; hai dòng thành phần thuyết minh ở VI.24 và VI.25 (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 1–2, d.1861–1881). Báo cáo hợp nhất dùng chung ô cột (6) của dòng 1–2, tức loại trừ lãi từ giao dịch nội bộ tập đoàn (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 1, cột 6, d.1867–1872).
 

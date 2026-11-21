@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, debt-purchase]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-debt-purchases-net-of-provisions]
 contrasts: [b02-provision-for-debt-purchases, b02-loans-to-customers-gross]
 related: [b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-twenty-items, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions, b05-notes-classify-every-credit-risk-asset-into-five-debt-groups]
@@ -12,7 +14,7 @@ related: [b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-tw
 
 Mua nợ (dòng gộp) là chỉ tiêu A.VII.1 của Báo cáo tình hình tài chính B02, nằm trong [[b02-debt-purchases-net-of-provisions|nhóm hoạt động mua nợ A.VII]] (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VII.1, d.1077–1085). Báo cáo riêng lấy tổng dư Nợ hai tài khoản:
 
-$$\text{A.VII.1} = \text{DN}_{371} + \text{DN}_{372}$$
+$$\text{Mua nợ (A.VII.1)} = \text{DN}_{371} + \text{DN}_{372}$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VII.1, d.1077–1085). Nguyên tắc ghi nhận khoản mua nợ, cách phân loại nợ mua và cơ sở trích lập dự phòng cho hoạt động này được TCTD nêu ở mục IV.6.2 trong [[b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-twenty-items|phần chính sách kế toán của Thuyết minh B05]] (vbhn04_2022_sbv, Mẫu B05/TCTD, IV.6.2, d.3223–3229).
 

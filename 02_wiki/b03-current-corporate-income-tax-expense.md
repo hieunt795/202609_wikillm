@@ -12,7 +12,7 @@ related: [b04-direct-income-tax-paid, b05-notes-to-the-financial-statements-of-v
 
 Chi phí thuế thu nhập doanh nghiệp (TNDN) hiện hành là dòng 7 của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 7, d.2022–2030). Báo cáo riêng lấy dư Nợ TK 8331:
 
-$$\text{Dòng 7} = \text{DN}_{8331}$$
+$$\text{Chi phí thuế TNDN hiện hành (7)} = \text{DN}_{8331}$$
 
 Báo cáo hợp nhất ghi "Như trên", tức tổng các khoản mục tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 7, d.2022–2030). Dòng 7 cộng [[b03-deferred-corporate-income-tax-expense|thuế TNDN hoãn lại dòng 8]] ra [[b03-corporate-income-tax-expense|chi phí thuế TNDN XII]].
 

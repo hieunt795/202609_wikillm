@@ -11,7 +11,7 @@ contrasts: [b02-other-assets-net-of-provisions]
 related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
 ---
 
-Các khoản nợ khác là chỉ tiêu nhóm B.VII, nhóm cuối của phần nợ phải trả trên [[b02-statement-of-financial-position-of-vietnamese-credit-institutions|Báo cáo tình hình tài chính B02]], thuyết minh ở mục V.22 (vbhn04_2022_sbv, Mẫu B02/TCTD, B.VII, d.1499–1507). Dòng nhóm là tổng bốn dòng con, mỗi dòng có ô cột (6) là tổng các khoản mục tương ứng (vbhn04_2022_sbv, Mẫu B02/TCTD, B.VII.1–4, d.1508–1553):
+Các khoản nợ khác là chỉ tiêu nhóm B.VII, nhóm cuối của phần nợ phải trả trên [[b02-statement-of-financial-position-of-vietnamese-credit-institutions|Báo cáo tình hình tài chính B02]], thuyết minh ở mục V.22 (vbhn04_2022_sbv, Mẫu B02/TCTD, B.VII, d.1499–1507). Dòng nhóm là tổng bốn dòng con và để trống cột (6). Dòng VII.1 ghi tổng các khoản mục tương ứng, ba dòng VII.2–4 dùng chung một ô "như trên" (vbhn04_2022_sbv, Mẫu B02/TCTD, B.VII.1–4, d.1508–1553):
 
 | Dòng | Chỉ tiêu | TM | Trang |
 |---|---|---|---|

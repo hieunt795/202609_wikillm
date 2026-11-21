@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, interbank]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-deposits-and-borrowings-from-other-credit-institutions]
 contrasts: [b02-deposits-at-other-credit-institutions, b02-borrowings-from-other-credit-institutions]
 related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
@@ -12,7 +14,7 @@ related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institution
 
 Tiền gửi của các TCTD khác là chỉ tiêu B.II.1 của Báo cáo tình hình tài chính B02, nằm trong [[b02-deposits-and-borrowings-from-other-credit-institutions|nhóm B.II]] (vbhn04_2022_sbv, Mẫu B02/TCTD, B.II.1, d.1447–1454). Báo cáo riêng lấy dư Có bốn tài khoản liên tiếp:
 
-$$\text{B.II.1} = \sum_{k=411}^{414}\text{DC}_k$$
+$$\text{Tiền gửi của các TCTD khác (B.II.1)} = \sum_{k=411}^{414}\text{DC}_k$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, B.II, d.1434–1446).
 

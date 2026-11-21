@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, equity, preference-shares]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-capital-of-the-credit-institution]
 contrasts: [b02-charter-capital]
 related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
@@ -12,7 +14,7 @@ related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institution
 
 Cổ phiếu ưu đãi là chỉ tiêu B.VIII.1.e của Báo cáo tình hình tài chính B02, nằm trong [[b02-capital-of-the-credit-institution|vốn của TCTD B.VIII.1]] (vbhn04_2022_sbv, Mẫu B02/TCTD, B.VIII.1.e, d.1615–1622). Báo cáo riêng lấy dư Có toàn bộ nhóm tài khoản 65:
 
-$$\text{B.VIII.1.e} = \text{DC}_{65}$$
+$$\text{Cổ phiếu ưu đãi (B.VIII.1.e)} = \text{DC}_{65}$$
 
 Báo cáo hợp nhất lấy tổng các khoản mục tương ứng (vbhn04_2022_sbv, Mẫu B02/TCTD, B.VIII, d.1562–1574).
 

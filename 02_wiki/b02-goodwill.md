@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b02, goodwill, consolidation]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-other-assets]
 related: [vietnamese-credit-institution-consolidated-statements-eliminate-intragroup-items-and-show-non-controlling-interests-separately, non-controlling-interest, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
 ---

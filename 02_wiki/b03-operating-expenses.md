@@ -12,7 +12,7 @@ related: [b03-other-income, b05-notes-to-the-financial-statements-of-vietnamese-
 
 Chi phí hoạt động là dòng VIII của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]], thuyết minh ở mục VI.32 (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VIII, d.1982–1994). Báo cáo riêng lấy dư Nợ các tài khoản 831, 832, nhóm 85, 86, 87 và TK 883, cộng phần dự phòng không thuộc rủi ro tín dụng của TK 882 sau khi trừ phần hoàn nhập tương ứng đã ghi vào thu nhập khác:
 
-$$\text{VIII} = \text{DN}_{831} + \text{DN}_{832} + \text{DN}_{85} + \text{DN}_{86} + \text{DN}_{87} + \text{DN}_{883} + \left(\text{DN}_{882}^{\text{ngoài RRTD}} - \text{Hoàn nhập}^{\text{ngoài RRTD}}\right)$$
+$$\text{Chi phí hoạt động (VIII)} = \text{DN}_{831} + \text{DN}_{832} + \text{DN}_{85} + \text{DN}_{86} + \text{DN}_{87} + \text{DN}_{883} + \left(\text{DN}_{882}^{\text{ngoài RRTD}} - \text{Hoàn nhập}^{\text{ngoài RRTD}}\right)$$
 
 Ở đây $\text{DN}_{882}^{\text{ngoài RRTD}}$ gồm dư Nợ các TK 8821, 8824, 8825, 8826 và phần chi phí dự phòng không thuộc rủi ro tín dụng của TK 8822, 8827, 8829 (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VIII, d.1982–1994). Báo cáo hợp nhất lấy tổng các khoản mục tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VIII, cột 6, d.1989–1991).
 

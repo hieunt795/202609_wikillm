@@ -4,10 +4,13 @@ type: concept
 tags: [vietnam, financial-reporting, b02, loans, credit]
 sources: [vbhn04_2022_sbv]
 status: draft
-last_updated: 2026-11-20
+last_updated: 2026-11-21
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-loans-to-customers-net-of-provisions]
 contrasts: [b02-provision-for-loans-to-customers, b02-loans-to-other-credit-institutions]
-related: [b04-change-in-loans-to-customers, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions, b05-notes-classify-every-credit-risk-asset-into-five-debt-groups]
+drives: [b04-change-in-loans-to-customers]
+related: [b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions, b05-notes-classify-every-credit-risk-asset-into-five-debt-groups]
 ---
 
 Cho vay khách hàng (dòng gộp) là chỉ tiêu A.VI.1 của Báo cáo tình hình tài chính B02, thuyết minh ở mục V.06.1 (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VI.1, d.1052–1059). Báo cáo riêng lấy tổng dư Nợ chín cụm tài khoản loại 2:
@@ -24,7 +27,7 @@ Cho vay khách hàng (dòng gộp) là chỉ tiêu A.VI.1 của Báo cáo tình 
 | 28 | 281 → 285 |
 | 29 | 291 → 293 |
 
-Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VI, d.1043–1051). Biểu không ghi tên các cụm TK 21–29. Muốn biết cụm nào ứng với loại cho vay nào thì cần hệ thống tài khoản kế toán TCTD, văn bản chưa nạp vào wiki.
+Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VI, d.1043–1051). Biểu chỉ ghi số hiệu, không ghi tên các cụm TK 21–29 (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VI.1, d.1052–1059).
 
 Trên [[b04-change-in-loans-to-customers|Báo cáo lưu chuyển tiền tệ B04]], chênh lệch của dòng này giữa hai kỳ đi vào dòng 12 theo phương pháp trực tiếp (vbhn04_2022_sbv, Mẫu B04/TCTD, phương pháp trực tiếp, dòng 12, d.2241–2252).
 
@@ -41,4 +44,4 @@ Mục V.06.1 của [[b05-notes-to-the-financial-statements-of-vietnamese-credit-
 
 Cùng mục, dư nợ được phân tích theo bốn chiều khác (vbhn04_2022_sbv, Mẫu B05/TCTD, V.06.1, d.3658–3688). Chiều chất lượng dùng [[b05-notes-classify-every-credit-risk-asset-into-five-debt-groups|thang năm nhóm nợ]] chung của phần V. Chiều kỳ hạn chia ngắn, trung và dài hạn. Chiều đối tượng tách tổ chức kinh tế (chi tiết theo loại hình doanh nghiệp của Tổng cục Thống kê), cá nhân và đối tượng khác. Chiều ngành dùng chỉ tiêu ngành kinh tế của Tổng cục Thống kê.
 
-Số hiệu kết thúc bằng 9 trong mỗi cụm (219, 229, …, 299) không có trong công thức này, vì các tài khoản đó thuộc [[b02-provision-for-loans-to-customers|chỉ tiêu dự phòng A.VI.2]] (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VI.2, d.1060–1067). Cho vay TCTD khác (cụm 20) nằm ở [[b02-loans-to-other-credit-institutions|chỉ tiêu A.III.2]] (vbhn04_2022_sbv, Mẫu B02/TCTD, A.III.2, d.989–996). Vì vậy A.VI.1 là dư nợ cho vay khách hàng ngoài hệ thống TCTD, trước dự phòng. Trừ dự phòng thì ra [[b02-loans-to-customers-net-of-provisions|giá trị thuần của nhóm A.VI]].
+Số hiệu kết thúc bằng 9 trong mỗi cụm (219, 229, …, 299) không có trong công thức này, vì các tài khoản đó thuộc [[b02-provision-for-loans-to-customers|chỉ tiêu dự phòng A.VI.2]] (vbhn04_2022_sbv, Mẫu B02/TCTD, A.VI.2, d.1060–1067). Cho vay TCTD khác (cụm 20) nằm ở [[b02-loans-to-other-credit-institutions|chỉ tiêu A.III.2]] (vbhn04_2022_sbv, Mẫu B02/TCTD, A.III.2, d.989–996). Vì vậy A.VI.1 không gồm cho vay các TCTD khác và là số trước dự phòng. Trừ dự phòng thì ra [[b02-loans-to-customers-net-of-provisions|giá trị thuần của nhóm A.VI]].

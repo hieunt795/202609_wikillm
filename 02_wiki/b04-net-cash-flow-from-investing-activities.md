@@ -12,6 +12,6 @@ related: [b04-cash-flow-statement-of-vietnamese-credit-institutions]
 
 Lưu chuyển tiền thuần từ hoạt động đầu tư là dòng II của [[b04-cash-flow-statement-of-vietnamese-credit-institutions|Báo cáo lưu chuyển tiền tệ B04]], bằng tổng chín dòng 01–09 của [[b04-investing-cash-flows-of-vietnamese-credit-institutions|hoạt động đầu tư]] (vbhn04_2022_sbv, Mẫu B04/TCTD, phương pháp trực tiếp, dòng II, d.2471–2478):
 
-$$\text{II} = \sum_{k=01}^{09} \text{Dòng } k$$
+$$\text{Lưu chuyển tiền thuần từ hoạt động đầu tư (II)} = \sum_{k=01}^{09} \text{Dòng } k$$
 
 Dòng II cùng I và III cộng thành [[b04-net-cash-flow-for-the-period|lưu chuyển tiền thuần trong kỳ IV]].

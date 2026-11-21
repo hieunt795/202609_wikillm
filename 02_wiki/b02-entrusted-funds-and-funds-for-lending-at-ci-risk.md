@@ -5,13 +5,16 @@ tags: [vietnam, financial-reporting, b02, entrusted-funds]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-statement-of-financial-position-of-vietnamese-credit-institutions]
-related: [b04-change-in-entrusted-funds-and-funds-for-lending-at-ci-risk, b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-twenty-items, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
+drives: [b04-change-in-entrusted-funds-and-funds-for-lending-at-ci-risk]
+related: [b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-twenty-items, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
 ---
 
 Vốn tài trợ, ủy thác đầu tư, cho vay TCTD chịu rủi ro là chỉ tiêu B.V của [[b02-statement-of-financial-position-of-vietnamese-credit-institutions|Báo cáo tình hình tài chính B02]], thuyết minh ở mục V.19 (vbhn04_2022_sbv, Mẫu B02/TCTD, B.V, d.1481–1489). Báo cáo riêng lấy dư Có hai tài khoản:
 
-$$\text{B.V} = \text{DC}_{441} + \text{DC}_{442}$$
+$$\text{Vốn tài trợ, ủy thác đầu tư, cho vay TCTD chịu rủi ro (B.V)} = \text{DC}_{441} + \text{DC}_{442}$$
 
 Báo cáo hợp nhất lấy tổng chỉ tiêu tương ứng của các đơn vị trong tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, B.V, d.1481–1489). Các hoạt động ủy thác mà TCTD chịu rủi ro có mục chính sách kế toán riêng, IV.19 trong [[b05-accounting-policy-notes-of-vietnamese-credit-institutions-cover-twenty-items|phần chính sách kế toán của Thuyết minh B05]] (vbhn04_2022_sbv, Mẫu B05/TCTD, IV.19, d.3307).
 

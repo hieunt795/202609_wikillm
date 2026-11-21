@@ -13,7 +13,7 @@ contrasts: [b03-credit-loss-provision-expense]
 
 Lợi nhuận thuần từ hoạt động kinh doanh trước chi phí dự phòng rủi ro tín dụng là dòng IX của [[b03-income-statement-of-vietnamese-credit-institutions|Báo cáo kết quả hoạt động B03]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng IX, d.1995–2003). Dòng này cộng bảy dòng kết quả thuần rồi trừ chi phí hoạt động:
 
-$$\text{IX} = \text{I} + \text{II} + \text{III} + \text{IV} + \text{V} + \text{VI} + \text{VII} - \text{VIII}$$
+$$\text{Lợi nhuận thuần từ hoạt động kinh doanh trước chi phí dự phòng rủi ro tín dụng (IX)} = \text{I} + \text{II} + \text{III} + \text{IV} + \text{V} + \text{VI} + \text{VII} - \text{VIII}$$
 
 Bảy dòng cộng là [[b03-net-interest-income|thu nhập lãi thuần I]], [[b03-net-gain-or-loss-from-services|dịch vụ II]], [[b03-net-gain-or-loss-from-foreign-exchange-trading|ngoại hối III]], [[b03-net-gain-or-loss-from-trading-securities|chứng khoán kinh doanh IV]], [[b03-net-gain-or-loss-from-investment-securities|chứng khoán đầu tư V]], [[b03-net-gain-or-loss-from-other-activities|hoạt động khác VI]] và [[b03-income-from-capital-contributions-and-share-purchases|góp vốn, mua cổ phần VII]]; vế trừ là [[b03-operating-expenses|chi phí hoạt động VIII]]. Dòng IX không có mục thuyết minh, ô hợp nhất bỏ trống (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng IX, d.1995–2003). Trừ tiếp [[b03-credit-loss-provision-expense|chi phí dự phòng rủi ro tín dụng X]] ra [[b03-total-profit-before-tax|tổng lợi nhuận trước thuế XI]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng XI, d.2013–2021).
 

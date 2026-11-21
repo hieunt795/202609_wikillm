@@ -5,12 +5,14 @@ tags: [vietnam, financial-reporting, b02, off-balance-sheet, commitments, contin
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b02-statement-of-financial-position-of-vietnamese-credit-institutions]
 has_part: [b02-loan-guarantees, b02-foreign-exchange-commitments, b02-irrevocable-loan-commitments, b02-letter-of-credit-commitments, b02-other-guarantees, b02-other-commitments, b02-unrecovered-interest-and-fees-on-loans, b02-written-off-bad-debts, b02-other-assets-and-documents-held]
 related: [b02-other-provisions-for-contingent-liabilities, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
 ---
 
-Các chỉ tiêu ngoài Báo cáo tình hình tài chính là bảng phụ đi kèm [[b02-statement-of-financial-position-of-vietnamese-credit-institutions|mẫu B02]], ghi chín chỉ tiêu theo dõi trên tài khoản loại 9. Bảng được sửa đổi theo Thông tư 27/2021/TT-NHNN (vbhn04_2022_sbv, Mẫu B02/TCTD, ngoại bảng, d.1713–1737) (vbhn04_2022_sbv, Chú thích sửa đổi, chú thích 88, d.8279). Bảng không có dòng tổng cộng. Bản chuyển đổi ghi tiêu đề cột (5) là "Báo cáo TTHC", đảo chữ của THTC.
+Các chỉ tiêu ngoài Báo cáo tình hình tài chính là bảng phụ đi kèm [[b02-statement-of-financial-position-of-vietnamese-credit-institutions|mẫu B02]], ghi chín chỉ tiêu theo dõi trên tài khoản loại 9. Bảng được sửa đổi theo Thông tư 27/2021/TT-NHNN (vbhn04_2022_sbv, Mẫu B02/TCTD, ngoại bảng, d.1713–1737) (vbhn04_2022_sbv, Chú thích sửa đổi, chú thích 88, d.8279). Bảng không có dòng tổng cộng. Bản chuyển đổi ghi tiêu đề cột (5) là "Báo cáo TTHC", đảo chữ của THTC (vbhn04_2022_sbv, Mẫu B02/TCTD, ngoại bảng, d.1724).
 
 Chỉ tiêu 1–6 lấy số dư tài khoản trừ giá trị khách hàng đã ký quỹ (vbhn04_2022_sbv, Chú thích sửa đổi, chú thích (4), d.8281), và dùng chung mục thuyết minh VIII.39. Chỉ tiêu 7–9 có thuyết minh riêng. Cột (6) của chỉ tiêu 1–8 là tổng các khoản mục tương ứng; riêng chỉ tiêu 9 loại trừ giao dịch nội bộ tập đoàn (vbhn04_2022_sbv, Mẫu B02/TCTD, ngoại bảng 1–9, d.1738–1814).
 
