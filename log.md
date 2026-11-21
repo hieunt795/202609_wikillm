@@ -1855,3 +1855,28 @@ Rà lại bảng cân đối MA/DMB (Box 5.1/5.2/5.5/5.6) và công thức số 
 - 120 công thức trên 112 trang B02, B03, B04: thay "Dòng N", A.x/B.x, NB.x, số La Mã bằng tên chỉ tiêu theo biểu kèm mã trong ngoặc, ví dụ "Chứng khoán đầu tư sẵn sàng để bán (A.VIII.1)"; ngoại bảng ghi "(ngoại bảng N)".
 - Thêm: vế phải "Dòng 5 − Dòng 6" (B03 VI) và "Tổng phụ" (B04 Σ01–08) đổi sang tên chỉ tiêu. Không đổi claim, không nâng last_updated.
 - `--all`: 1247 trang, 0 vấn đề; `--graph`: không đổi link.
+
+## [2026-11-21:22-03-30] review | 5 trang B03 (VBHN 04), lượt 1: lãi và dịch vụ
+- Đạt: interest-and-similar-income, interest-and-similar-expenses, fee-and-commission-income, fee-and-commission-expenses.
+- Đã sửa: net-interest-income (câu ALM không chú thích, nguồn khác khai thiếu; thêm chú thích tata_bank_alm d.1019 và khai vào sources).
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:22-03-56] review | 5 trang B03 (VBHN 04), lượt 2: dòng II–V, dòng 5
+- Đạt: net-gain-or-loss-from-services, net-gain-or-loss-from-foreign-exchange-trading, net-gain-or-loss-from-trading-securities, net-gain-or-loss-from-investment-securities, other-income.
+- Không sửa claim.
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:22-04-28] review | 5 trang B03 (VBHN 04), lượt 3: dòng 6, VI–IX
+- Đạt: other-expenses, net-gain-or-loss-from-other-activities, operating-profit-before-credit-loss-provisions, income-from-capital-contributions-and-share-purchases (sửa chú thích cột (6) d.1976–1979 → d.1969–1981).
+- Đã sửa: operating-expenses (bỏ "TK 882 là tài khoản chi phí dự phòng", nguồn không nói; câu bảo hiểm tiền gửi thêm chú thích VI.32 d.4546).
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:22-04-54] review | 5 trang B03 (VBHN 04), lượt 4: dòng X, XI, thuế 7, 8, XII
+- Đạt: total-profit-before-tax, current-corporate-income-tax-expense, deferred-corporate-income-tax-expense, corporate-income-tax-expense.
+- Đã sửa: credit-loss-provision-expense ("Như trên" theo "dòng liền trên VIII" sai: dòng liền trên là IX để trống, ô có nội dung gần nhất là VIII).
+- Không trang nào bị giữ lại. `--all` sạch.
+
+## [2026-11-21:22-05-22] review | 3 trang B03 (VBHN 04), lượt 5: dòng XIII–XV
+- Đạt: non-controlling-interests-in-profit, basic-earnings-per-share.
+- Đã sửa: profit-after-tax (bỏ suy luận "kết quả kết chuyển nằm ở B.VIII.5", chú thích (3)-2 không nêu TK 69; link sang B02 đổi drives → related).
+- Cụm B03 xong: 24/24 trang reviewed. `--all` sạch.

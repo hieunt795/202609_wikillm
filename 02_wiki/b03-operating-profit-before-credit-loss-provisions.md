@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b03, profit]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b03-income-statement-of-vietnamese-credit-institutions]
 drives: [b03-total-profit-before-tax]
 driven_by: [b03-net-interest-income, b03-net-gain-or-loss-from-services, b03-net-gain-or-loss-from-foreign-exchange-trading, b03-net-gain-or-loss-from-trading-securities, b03-net-gain-or-loss-from-investment-securities, b03-net-gain-or-loss-from-other-activities, b03-income-from-capital-contributions-and-share-purchases, b03-operating-expenses]

@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b03, securities, trading]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b03-income-statement-of-vietnamese-credit-institutions]
 contrasts: [b03-net-gain-or-loss-from-investment-securities]
 related: [b02-trading-securities-net-of-provisions, b02-provision-for-trading-securities, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]

@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b03, income-tax, deferred-tax]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b03-corporate-income-tax-expense]
 contrasts: [b03-current-corporate-income-tax-expense]
 related: [b02-deferred-income-tax-assets, b02-deferred-income-tax-liabilities, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]

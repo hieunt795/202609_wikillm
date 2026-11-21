@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b03, income-tax]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b03-income-statement-of-vietnamese-credit-institutions]
 has_part: [b03-current-corporate-income-tax-expense, b03-deferred-corporate-income-tax-expense]
 drives: [b03-profit-after-tax]

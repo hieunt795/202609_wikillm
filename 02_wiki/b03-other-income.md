@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b03, other-income]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b03-net-gain-or-loss-from-other-activities]
 contrasts: [b03-other-expenses]
 related: [b03-operating-expenses, b03-credit-loss-provision-expense]

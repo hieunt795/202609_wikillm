@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b03, foreign-exchange]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b03-income-statement-of-vietnamese-credit-institutions]
 related: [b02-foreign-exchange-commitments, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
 ---

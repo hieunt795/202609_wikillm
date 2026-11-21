@@ -4,7 +4,9 @@ type: concept
 tags: [vietnam, financial-reporting, b03, operating-expenses, provisions]
 sources: [vbhn04_2022_sbv]
 status: draft
-last_updated: 2026-11-20
+last_updated: 2026-11-21
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b03-income-statement-of-vietnamese-credit-institutions]
 contrasts: [b03-credit-loss-provision-expense]
 related: [b03-other-income, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions, deposit-insurance]
@@ -26,6 +28,6 @@ Mục VI.32 của [[b05-notes-to-the-financial-statements-of-vietnamese-credit-i
 - chi phí dự phòng, không tính dự phòng rủi ro tín dụng và dự phòng chứng khoán;
 - chi phí hoạt động khác.
 
-Nhóm thứ năm là chi phí của TCTD gắn với cơ chế [[deposit-insurance|bảo hiểm tiền gửi]]. Mục 36 của phần VIII thuyết minh thêm thu nhập của cán bộ, nhân viên (vbhn04_2022_sbv, Mẫu B05/TCTD, VIII.36, d.4668–4679). Bảng này gồm tổng số nhân viên, tổng quỹ lương, tiền thưởng, thu nhập khác, tổng thu nhập, tiền lương bình quân và thu nhập bình quân.
+Nhóm thứ năm là phí TCTD nộp cho [[deposit-insurance|bảo hiểm tiền gửi]] của khách hàng (vbhn04_2022_sbv, Mẫu B05/TCTD, VI.32, d.4546). Mục 36 của phần VIII thuyết minh thêm thu nhập của cán bộ, nhân viên (vbhn04_2022_sbv, Mẫu B05/TCTD, VIII.36, d.4668–4679). Bảng này gồm tổng số nhân viên, tổng quỹ lương, tiền thưởng, thu nhập khác, tổng thu nhập, tiền lương bình quân và thu nhập bình quân.
 
-TK 882 là tài khoản chi phí dự phòng mà biểu chia giữa dòng VIII và [[b03-credit-loss-provision-expense|chi phí dự phòng rủi ro tín dụng X]] theo bản chất rủi ro. Ba TK 8822, 8827, 8829 bị tách đôi giữa hai dòng (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VIII, d.1982–1994) (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng X, d.2004–2012). Phần hoàn nhập trừ ở dòng VIII là phần đã loại khỏi [[b03-other-income|thu nhập khác dòng 5]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 5, d.1942–1950) (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VIII, d.1982–1994).
+Biểu chia các tài khoản con của TK 882 giữa dòng VIII và [[b03-credit-loss-provision-expense|chi phí dự phòng rủi ro tín dụng X]] theo bản chất rủi ro. Ba TK 8822, 8827, 8829 bị tách đôi giữa hai dòng (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VIII, d.1982–1994) (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng X, d.2004–2012). Phần hoàn nhập trừ ở dòng VIII là phần đã loại khỏi [[b03-other-income|thu nhập khác dòng 5]] (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng 5, d.1942–1950) (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VIII, d.1982–1994).

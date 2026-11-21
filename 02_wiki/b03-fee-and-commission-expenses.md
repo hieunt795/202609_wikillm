@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b03, fee-expense]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b03-net-gain-or-loss-from-services]
 contrasts: [b03-fee-and-commission-income]
 ---

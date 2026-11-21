@@ -5,6 +5,8 @@ tags: [vietnam, financial-reporting, b03, dividends, equity-investments]
 sources: [vbhn04_2022_sbv]
 status: draft
 last_updated: 2026-11-20
+reviewed: 2026-11-21
+reviewed_by: model
 part_of: [b03-income-statement-of-vietnamese-credit-institutions]
 governed_by: [equity-method-of-accounting]
 related: [b02-capital-contributions-and-long-term-investments-net-of-provisions, b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions]
@@ -14,7 +16,7 @@ Thu nhập từ góp vốn, mua cổ phần là dòng VII của [[b03-income-sta
 
 $$\text{Thu nhập từ góp vốn, mua cổ phần (VII)} = \text{DC}_{78}$$
 
-Báo cáo hợp nhất có cách lấy riêng, gồm hai phần (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VII, cột 6, d.1976–1979). Phần thứ nhất là cổ tức, lợi nhuận được chia từ khoản đầu tư ra ngoài tập đoàn mà tỷ lệ nắm giữ không vượt 11% vốn điều lệ hoặc 11% vốn cổ phần có quyền biểu quyết của công ty nhận vốn. Phần thứ hai là phần sở hữu của tập đoàn trong lãi hoặc lỗ của công ty liên doanh, liên kết hạch toán theo [[equity-method-of-accounting|phương pháp vốn chủ sở hữu]], kể cả điều chỉnh do khác biệt chính sách kế toán.
+Báo cáo hợp nhất có cách lấy riêng, gồm hai phần (vbhn04_2022_sbv, Mẫu B03/TCTD, dòng VII, cột 6, d.1969–1981). Phần thứ nhất là cổ tức, lợi nhuận được chia từ khoản đầu tư ra ngoài tập đoàn mà tỷ lệ nắm giữ không vượt 11% vốn điều lệ hoặc 11% vốn cổ phần có quyền biểu quyết của công ty nhận vốn. Phần thứ hai là phần sở hữu của tập đoàn trong lãi hoặc lỗ của công ty liên doanh, liên kết hạch toán theo [[equity-method-of-accounting|phương pháp vốn chủ sở hữu]], kể cả điều chỉnh do khác biệt chính sách kế toán.
 
 Mục VI.30 của [[b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions|Thuyết minh B05]] tách cổ tức nhận được trong kỳ theo nguồn hạch toán: chứng khoán vốn kinh doanh (TK 14), chứng khoán vốn đầu tư (TK 15), góp vốn và đầu tư dài hạn (TK 34). Báo cáo hợp nhất có thêm dòng phân chia lãi, lỗ theo [[equity-method-of-accounting|phương pháp vốn chủ sở hữu]] của khoản đầu tư vào liên doanh, liên kết. Cuối bảng là các khoản thu nhập khác (vbhn04_2022_sbv, Mẫu B05/TCTD, VI.30, d.4444–4454).
 
