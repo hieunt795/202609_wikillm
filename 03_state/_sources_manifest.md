@@ -35,6 +35,7 @@ Xuất xứ và checksum của các nguồn trong `01_sources/`.
 | `basel_lcr` | `basel/LCR/` | Nguồn dài | `03_state/basel_lcr.md` |
 | `basel_srp50` | `basel/Liquidity/` | Nguồn ngắn | — |
 | `basel_bcbs144` | `basel/Liquidity/` | Nguồn dài | `03_state/basel_bcbs144.md` |
+| `basel_irrbb_cd2026` | `basel/IRRBB/` | Nguồn dài | `03_state/basel_irrbb_cd2026.md` |
 | `vietnam_regulator` | `vietnam-regulator/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `tt50_2026_sbv` | `vietnam-regulator/alm/TT50_2026_SBV/` | Nguồn dài | `03_state/tt50_2026_sbv.md` |
 | `tt83_2025_sbv` | `vietnam-regulator/alm/TT83_2025_SBV/` | Nguồn dài | `03_state/tt83_2025_sbv.md` |
@@ -451,6 +452,24 @@ Cùng thư mục với `basel_srp50`. Mỗi đoạn văn của bản `.md` nằm
 |---|---|---|---|
 | `01_sources/basel/Liquidity/bcbs144-principles-sound-liquidity_normalized.md` | 127.017 | 676 | `02d65b0fb5e1c4e54ab65c54036760230d59c9b43c4624158e7f673d866bda3a` |
 | `01_sources/basel/Liquidity/bcbs144-200809-guidelines-principles-sound-liquidity-risk-management-and-supervision.pdf` | 156.793 | — | `37f3a8babd0a6161fc7cc97988656173506b5d0f18a4360f4dc140a354691dbf` |
+
+## basel_irrbb_cd2026
+
+| | |
+|---|---|
+| Nhan đề | *Interest rate risk in the banking book — Additional Pillar 2 guidance* (Consultative Document) — đề xuất sửa SRP31 và SRP98 của Basel Framework |
+| Tác giả | Basel Committee on Banking Supervision (BCBS) |
+| Xuất bản | Bank for International Settlements, tháng 11/2026; hạn góp ý 9/2/2027 — ISBN 978-92-9279-006-6 (online) — © Bank for International Settlements 2026 |
+| Phân loại | Nguồn dài (`00_schema.md` §10) — 177 KB / 1.396 dòng, 1 file `.md` |
+| Nguồn file | File `.md` chuyển đổi từ PDF và chuẩn hóa ngày 2026-11-29 (báo cáo `Claude outputs/doi-chieu-2026-11-29-irrbb-pillar2-cd.md`), người dùng chép vào `01_sources/basel/IRRBB/` |
+| Tiến độ ingest | `03_state/basel_irrbb_cd2026.md` |
+
+Bản tham vấn, chưa có hiệu lực. Trong Annex, chữ `<ins>…</ins>` là đề xuất thêm, `<del>…</del>` là đề xuất xoá, chữ không đánh dấu là lời SRP31/SRP98 hiện hành. Công thức chép sang LaTeX theo ảnh trang; d.1–7 là khối header và d.1014 là ghi chú mô tả sơ đồ 98.10 của bản chuyển đổi, không phải lời của BCBS. Chuẩn gốc d368 (2016) nằm ở `basel/IRRBB-d368/`; SRP31 hiện hành nằm trong `basel/BaselFramework/BaselFramework.md`. `basel/IRRBB/basel-framework-chapter-SRP-31-81533.pdf` cùng thư mục chưa kê.
+
+| Đường dẫn | Bytes | Dòng | SHA-256 |
+|---|---|---|---|
+| `01_sources/basel/IRRBB/irrbb-pillar2-guidance-cd2026_normalized.md` | 181.105 | 1.396 | `a1666377f21341750ce75b68f7da78e8cc6bd07e187b13f5cd6b171ee7765091` |
+| `01_sources/basel/IRRBB/interest-rate-risk-banking-book-additional-pillar-2-guidance_0.pdf` | 770.642 | — | `5fcc0bcb79a484ae9a3163be32c9de2a5c27eda7b7177fc2e1285c324d57f3a3` |
 
 ## vietnam_regulator
 
