@@ -2,13 +2,14 @@
 title: collateral-position-management
 type: concept
 tags: [vietnam, tt50, liquidity-risk-management, collateral, derivatives]
-sources: [tt50_2026_sbv]
+sources: [tt50_2026_sbv, basel_bcbs144]
 status: draft
-last_updated: 2026-11-14
-reviewed: 2026-11-14
+last_updated: 2026-11-29
+reviewed: 2026-11-29
 reviewed_by: model
 drives: [intraday-liquidity-management]
-related: [high-quality-liquid-assets-hqla, hqla-operational-requirements, collateral-constraint-on-central-bank-credit]
+has_part: [assets-in-tied-hedge-positions-are-adjusted-out-of-available-collateral]
+related: [high-quality-liquid-assets-hqla, hqla-operational-requirements, collateral-constraint-on-central-bank-credit, principles-for-sound-liquidity-risk-management-and-supervision, basel-intraday-liquidity-management-has-two-objectives-and-six-operational-elements, haircut, downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade]
 ---
 
 Quản lý trạng thái tài sản bảo đảm (collateral position management) trong TT50 là yêu cầu ngân hàng biết tài sản nào đang bị cầm cố và tài sản nào còn dùng được để huy động vốn. Ngân hàng phải lập danh sách, xây tiêu chí và theo dõi trạng thái hai nhóm: tài sản đang làm bảo đảm theo thỏa thuận, và tài sản có thể làm bảo đảm để huy động vốn dài hạn, ngắn hạn và trong ngày. Ngân hàng cũng theo dõi điều kiện mà từng loại tài sản phải đáp ứng trong giao dịch với Ngân hàng Nhà nước và với đối tác trên thị trường (tt50_2026_sbv, Điều 14, khoản 7a, d.525).
@@ -16,3 +17,9 @@ Quản lý trạng thái tài sản bảo đảm (collateral position management
 Khi dùng công cụ phái sinh, ngân hàng tính đến khả năng phát sinh yêu cầu bổ sung tài sản bảo đảm theo thỏa thuận. Bốn nguồn gây yêu cầu đó là biến động thị trường, thay đổi xếp hạng tín nhiệm, biến động tình hình tài chính của chính ngân hàng và các sự kiện kích hoạt khác (tt50_2026_sbv, Điều 14, khoản 7b, d.527).
 
 Suy từ hai khoản 6 và 7, nguồn không nói thẳng: kết quả theo dõi này là đầu vào của [[intraday-liquidity-management|quản lý thanh khoản trong ngày]], nơi ngân hàng phải có tài sản bảo đảm dùng được để tiếp cận nguồn thanh khoản. Nó cũng quyết định phần [[high-quality-liquid-assets-hqla|HQLA]] không bị ràng buộc bởi thỏa thuận bảo đảm, một điều kiện ở [[hqla-operational-requirements]]. Với phần vay Ngân hàng Nhà nước, mức vay tối đa bị giới hạn bởi lượng tài sản đủ điều kiện, xem [[collateral-constraint-on-central-bank-credit]].
+
+Yêu cầu của TT50 tương ứng với Principle 9 của bộ [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles]]: ngân hàng chủ động quản lý vị thế tài sản bảo đảm, phân biệt tài sản đã và chưa bị ràng buộc, theo dõi pháp nhân và địa điểm vật lý nơi giữ tài sản và cách huy động nó kịp thời (basel_bcbs144, Principle 9, d.401). Ngân hàng tính được mọi vị thế, gồm tài sản đang cầm cố so với mức bảo đảm yêu cầu và tài sản chưa cầm cố còn đem cầm cố được. Mức tài sản sẵn có được theo dõi theo pháp nhân, khu vực pháp lý và đồng tiền, và hệ thống theo dõi được sự dịch chuyển giữa dùng trong ngày với dùng qua đêm hoặc có kỳ hạn (basel_bcbs144, Principle 9, đoạn 88, d.403). Một tài sản cầm cố tại ngân hàng trung ương có thể bảo đảm cho tín dụng trong ngày, qua đêm hay dài hơn, nhưng mỗi lúc chỉ cho một loại. Vì vậy ngân hàng cần quản lý tài sản bảo đảm hiệu quả khi nhiều nhu cầu cùng cạnh tranh một tài sản (basel_bcbs144, Principle 9, chú thích 12, d.405). Ngân hàng nắm thủ tục và thời gian để lấy tài sản ra, tùy ngân hàng lưu ký hoặc hệ thống quyết toán chứng khoán đang giữ nó (basel_bcbs144, Principle 9, đoạn 88, d.403).
+
+Ngân hàng đánh giá từng loại tài sản lớn có đủ điều kiện cầm cố với ngân hàng trung ương hay không, cho tín dụng trong ngày, nghiệp vụ cho vay qua đêm và có kỳ hạn, và công cụ thường trực, và có được đối tác chính trên thị trường vốn có bảo đảm chấp nhận hay không (basel_bcbs144, Principle 9, đoạn 89, d.407). Ngân hàng đa dạng hóa nguồn tài sản bảo đảm, có xét giới hạn năng lực, tập trung theo tên, độ nhạy giá, [[haircut]] và yêu cầu bảo đảm khi căng thẳng riêng và toàn thị trường, và khả năng vay từ đối tác tư nhân trong các kịch bản căng thẳng (basel_bcbs144, Principle 9, đoạn 89, d.407). Tài sản đang dùng phòng ngừa cho vị thế khác được điều chỉnh khỏi số sẵn có, theo trang [[assets-in-tied-hedge-positions-are-adjusted-out-of-available-collateral]].
+
+Ngân hàng giữ đủ tài sản bảo đảm cho nhu cầu vay dự kiến lẫn bất ngờ và cho mức ký quỹ có thể tăng, qua các khung thời gian từ cấu trúc dài hạn tới ngắn hạn và trong ngày, tùy hồ sơ huy động vốn (basel_bcbs144, Principle 9, đoạn 91, d.413). Phần trong ngày gồm theo dõi yêu cầu bảo đảm và hạn mức tín dụng trong ngày, tính độ bất định về thời điểm dòng tiền và khả năng gián đoạn buộc nộp thêm tài sản, như ở trang [[basel-intraday-liquidity-management-has-two-objectives-and-six-operational-elements]] (basel_bcbs144, Principle 9, đoạn 92, d.415). Với phái sinh, Basel nêu cùng nguồn yêu cầu bổ sung như TT50: thay đổi vị thế thị trường, xếp hạng tín nhiệm hoặc tình hình tài chính của ngân hàng, và các sự kiện kích hoạt khác (basel_bcbs144, Principle 9, đoạn 93, d.417). Phần do hạ xếp hạng được LCR định lượng ở trang [[downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade]]. Basel thêm ví dụ chứng khoán hóa: ngân hàng huy động vốn qua chứng khoán hóa một pool tài sản, như khoản vay thế chấp nhà ở hay khoản phải thu thẻ tín dụng, theo dõi điều khoản kích hoạt buộc nộp thêm tài sản vào pool. Hệ thống thông tin báo được ngân hàng có đủ tài sản chưa bị ràng buộc đúng loại và chất lượng cho tình huống đó hay không (basel_bcbs144, Principle 9, đoạn 93, d.417).

@@ -11,7 +11,7 @@ part_of: [basel-intraday-liquidity-monitoring-tools]
 driven_by: [intraday-liquidity-sources-and-usage]
 ---
 
-Thanh khoản trong ngày sẵn có đầu ngày làm việc, công cụ A(ii) trong [[basel-intraday-liquidity-monitoring-tools|bộ công cụ giám sát của Basel]], là lượng thanh khoản ngân hàng có lúc mở ngày để đáp ứng nhu cầu trong ngày ở điều kiện bình thường. Ngân hàng báo cáo ba mức nhỏ nhất theo ngày trong kỳ, mức trung bình, và cơ cấu các nguồn (basel_srp50, SRP50, 50.69, d.311).
+Thanh khoản trong ngày sẵn có đầu ngày làm việc, công cụ A(ii) trong [[basel-intraday-liquidity-monitoring-tools|bộ công cụ giám sát của Basel]], là lượng thanh khoản ngân hàng có lúc mở ngày để đáp ứng nhu cầu trong ngày ở điều kiện bình thường. Ngân hàng báo cáo ba mức nhỏ nhất theo ngày trong kỳ, mức trung bình, và cơ cấu các nguồn (basel_srp50, SRP50, 50.69, d.311). Khi số liệu tích lũy qua các kỳ, cơ quan giám sát ước lượng được lượng thanh khoản ngân hàng có để trả nghĩa vụ thanh toán và quyết toán trong điều kiện bình thường (basel_srp50, SRP50, 50.71, d.315).
 
 Ngân hàng thảo luận và thống nhất với cơ quan giám sát những nguồn được tính, chọn từ [[intraday-liquidity-sources-and-usage|danh mục nguồn thanh khoản trong ngày]]. Nguồn thanh khoản khác đồng tiền với mức sử dụng, hoặc nằm ở nước khác, có thể được tính khi ngân hàng quản lý tài sản bảo đảm xuyên đồng tiền hay xuyên hệ thống. Điều kiện là ngân hàng chứng minh được tài sản bảo đảm chuyển tự do trong ngày tới hệ thống đang cần (basel_srp50, SRP50, 50.70, d.313).
 

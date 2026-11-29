@@ -2,10 +2,13 @@
 title: hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics
 type: concept
 tags: [lcr, basel-iii, liquidity-regulation, hqla]
-sources: [basel_lcr]
+sources: [basel_lcr, basel_bcbs144]
 status: draft
-last_updated: 2026-10-10
+last_updated: 2026-11-29
+reviewed: 2026-11-29
+reviewed_by: model
 governs: [high-quality-liquid-assets-hqla, level-1-assets, level-2a-assets, level-2b-assets]
+related: [liquidity-cushion, principles-for-sound-liquidity-risk-management-and-supervision]
 analogous: [repo-haircuts-manage-liquidation-volatility-but-generate-asymmetric-wrong-way-risk, microscopic-versus-macroscopic-market-liquidity-separates-trade-breadth-from-balance-sheet-depth]
 ---
 
@@ -27,3 +30,5 @@ Ba đặc tính thị trường:
 3. Là nơi trú ẩn (flight to quality). Trong khủng hoảng hệ thống, nhà đầu tư từng có xu hướng chuyển sang loại tài sản này. Một thước đo đơn giản là tương quan giữa các chỉ báo thanh khoản thị trường và căng thẳng của hệ thống ngân hàng (basel_lcr, LCR30, Market-related characteristics, 30.12, d.153).
 
 Hai thước đo bề rộng và chiều sâu ở đặc tính thị trường thứ nhất trùng với cách phân tầng ở trang [[microscopic-versus-macroscopic-market-liquidity-separates-trade-breadth-from-balance-sheet-depth]].
+
+Bộ [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles]] năm 2008 đã nêu một danh sách tiền thân khi bàn về [[liquidity-cushion|đệm thanh khoản]]. Khả năng bán của từng tài sản có thể khác nhau theo kịch bản và khung thời gian, nhưng năm đặc tính thường làm tài sản thanh khoản hơn: cấu trúc và đặc tính rủi ro minh bạch; định giá dễ và chắc chắn; đủ điều kiện với ngân hàng trung ương, tuy điều này tự nó không đem lại thanh khoản thị trường; thị trường sâu, kể cả lượng ngân hàng nắm giữ so với khối lượng giao dịch thông thường; và tên tuổi, mức hiện diện của ngân hàng trên thị trường liên quan (basel_bcbs144, Principle 12, đoạn 126, d.543). Ngân hàng không được giả định một tài sản có thị trường thanh khoản trong mọi kịch bản căng thẳng chỉ vì nó có thị trường như vậy lúc bình thường (basel_bcbs144, Principle 12, đoạn 126, d.543). Đặc tính thứ năm thuộc về ngân hàng nắm giữ chứ không thuộc về tài sản; danh sách của LCR sau này không giữ đặc tính đó, nhận xét này đến từ việc đặt hai danh sách cạnh nhau.

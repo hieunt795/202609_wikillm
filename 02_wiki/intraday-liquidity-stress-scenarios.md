@@ -10,6 +10,7 @@ reviewed_by: model
 part_of: [basel-intraday-liquidity-monitoring-tools]
 related: [correspondent-banking, daily-maximum-intraday-liquidity-usage, available-intraday-liquidity-at-the-start-of-the-business-day, total-intraday-payments, time-specific-obligations, payments-on-behalf-of-correspondent-banking-customers, intraday-credit-lines-extended-to-customers]
 contrasts: [lcr-stress-scenario-combines-idiosyncratic-and-market-wide-shocks-over-30-days]
+drives: [risk-appetite, contingency-funding-plan]
 ---
 
 Kịch bản căng thẳng thanh khoản trong ngày là bốn tình huống Basel đưa ra để ngân hàng và cơ quan giám sát xét nguồn và nhu cầu trong ngày đổi thế nào so với điều kiện bình thường mà [[basel-intraday-liquidity-monitoring-tools|bảy công cụ giám sát]] đo được. Danh sách mang tính hướng dẫn, không đầy đủ, và ngân hàng thống nhất với cơ quan giám sát kịch bản nào hợp với mô hình kinh doanh của mình (basel_srp50, SRP50, 50.82, d.465). Khác với [[lcr-stress-scenario-combines-idiosyncratic-and-market-wide-shocks-over-30-days|kịch bản 30 ngày của LCR]], đoạn này không gắn hệ số nào cho kịch bản.
@@ -19,7 +20,7 @@ Kịch bản căng thẳng thanh khoản trong ngày là bốn tình huống Bas
 3. Căng thẳng của một ngân hàng khách của ngân hàng đại lý. Các ngân hàng khác có thể hoãn trả cho khách đó, làm ngân hàng đại lý mất thêm thanh khoản (basel_srp50, SRP50, 50.82, d.474).
 4. Căng thẳng tín dụng hoặc thanh khoản toàn thị trường làm giảm giá trị hay xếp hạng tài sản thanh khoản, hạn chế khả năng vay trong ngày từ ngân hàng trung ương hoặc đại lý. Xấu nhất, tài sản mất tư cách đủ điều kiện. Ngân hàng quản lý xuyên đồng tiền xét cả việc thị trường hoán đổi ngoại tệ đóng hoặc trục trặc và nhiều hệ thống cùng căng thẳng (basel_srp50, SRP50, 50.82, d.475–477).
 
-Basel khuyến khích ngân hàng xét thêm reverse stress test và kịch bản khác như thiên tai hay khủng hoảng tiền tệ, và dùng chúng để định khẩu vị rủi ro thanh khoản trong ngày cùng kế hoạch tài trợ dự phòng (basel_srp50, SRP50, 50.82 chú thích 30, d.479).
+Basel khuyến khích ngân hàng xét thêm reverse stress test và kịch bản khác như thiên tai hay khủng hoảng tiền tệ, và dùng chúng để định [[risk-appetite|khẩu vị rủi ro]] thanh khoản trong ngày cùng [[contingency-funding-plan|kế hoạch tài trợ dự phòng]] (basel_srp50, SRP50, 50.82 chú thích 30, d.479).
 
 Phạm vi chỉ tiêu xét theo từng kịch bản (basel_srp50, SRP50, 50.83–50.85, d.483–487):
 

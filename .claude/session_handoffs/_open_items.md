@@ -33,6 +33,9 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `securities-lending-programmes-and-central-bank-collateral-swaps` | "giữa các bên thị trường" không có ở đoạn 40.46 | d.917
 - `unencumbered-assets` | chưa `reviewed`; phiên 2026-11-29 chỉ thêm link sang chỉ tiêu SRP50 | `LCR.md` d.166–196
 - Trang `basel_srp50` (2026-11-29) | `reviewed_by: model` do chính model viết trang; muốn kiểm độc lập thì đọc tay hoặc cho dùng `source-verifier` | `basel/Liquidity/`
+- Khoảng 57 trang mới `basel_bcbs144` (2026-11-29) chưa `reviewed` | 11 trang nhóm Principle 1–4, 11 trang Principle 5, 6 trang Principle 6–7, 4 trang Principle 8–9, 5 trang stress test, 4 trang CFP, 7 trang giám sát; các câu suy luận đã ghi rõ trong trang nhưng chưa ai soát | `03_state/basel_bcbs144.md`
+- So sánh stress test thanh khoản Basel với TT83/TT50 | đọc lại TT83 Đ48 và TT50 Đ14 khoản 9 về trục kịch bản ngắn hạn/kéo dài và stress test trong ngày, rồi mới tạo trang analysis qua `/query` hoặc `/research` | `_inbox.md` 2026-11-29
+- `supervisory-remedial-actions-for-liquidity-weaknesses-…` | chưa so bước leo thang của Basel (đoạn 143) với TT50 Điều 15; kiểm TT50 trước khi viết câu so sánh | bcbs144 d.624; TT50 d.555
 - Trang so sánh TT50–SRP50 | kết luận "TT50 không định nghĩa chỉ tiêu, không nêu báo cáo trong ngày" mới đối chiếu khoản 6 Điều 14, chưa rà phần khác của TT50 | TT50 d.493–521
 
 ## C. Ingest
@@ -48,6 +51,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 
 ## D. Lint và hook
 
+- `_inbox.md` | hai mục 2026-11-29 đã xử lý, chờ lint xoá: `liquidity-cushion` "TT50 chép lại" (đã sửa) và "wiki thiếu Principle 8" (đã có trang `basel-intraday-liquidity-management-…`) | `_inbox.md`
 - `/lint` trọn bộ | chạy `--verify-sources`, `--relations`, `--coverage`; quét `grep -n "chưa nạp\|wiki chỉ\|ngoài nguồn này" 02_wiki/*.md` | —
 - Hook `--style` | thêm cụm cấm "Phần sau là cách đọc của wiki" và "chưa nạp vào wiki"; gộp vào lần sửa hook theo batch | `.claude/hooks/`
 - Link chưa có loại | khoảng 3.800/6.500; tỷ lệ link mạnh khoảng 12%, dưới mục tiêu 15–30%; kiểm "tổng quan nhóm đã cũ" trong `--relations` chưa cài; loại quan hệ là phán đoán của model, chưa ai soát | `--relations`

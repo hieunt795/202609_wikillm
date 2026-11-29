@@ -1923,3 +1923,52 @@ Rà lại bảng cân đối MA/DMB (Box 5.1/5.2/5.5/5.6) và công thức số 
 
 ## [2026-11-29:15-15-53] repo | commit và push lên origin/main
 - Hai commit: nạp và review basel_srp50 (wiki, state, log); skill handoff cùng handoff 2026-11-29 và _open_items.md.
+
+## [2026-11-29:16-23-53] research | intraday liquidity — S1
+- Map: 22 node, 2 sub | Deep: sub S1, đọc 15, enrich 6 (link thêm ở 3 trang khác)
+- 6 claim, 5 link, 0 conflict, 0 analysis (N1 bị từ chối); chặn: bcbs144 Nguyên tắc 8 không có trong 01_sources
+- Báo cáo: Claude outputs/research-map-intraday-liquidity.md
+
+## [2026-11-29:19-32-33] ingest | basel_bcbs144 Introduction, Principle 1–4
+- Đăng ký nguồn mới `basel_bcbs144` (nguồn dài, 1 file `.md` + PDF) và dựng `03_state/basel_bcbs144.md`; chunk d.9–42 và d.95–152 đã phủ.
+- Tạo 11 trang (funding-liquidity-risk, market-liquidity-risk, liquidity-risk-tolerance, liquidity-cushion, ca 2007–08, supervisors-offset…, board-approves…, liquidity-risk-strategy…, centralisation…, independent-liquidity-control…, liquidity-costs…); merge 4 (principles-for-sound…, liquidity-risk, maturity-transformation stub→draft, liquidity-risk-controls…insulated…). --graph: +75 link; principles-for-sound… lên hạng 58.
+- Còn 6 chunk `chua`: Principle 5 đến Principle 17 (d.153–650).
+
+## [2026-11-29:19-48-10] ingest | basel_bcbs144 Principle 5
+- Chunk d.153–298 đã phủ. Tạo 11 trang (liquidity-measurement…, funding-and-market-liquidity-risk-interact…, funding-stickiness, contingent-liquidity-demand…, spv-liquidity-draws…, third-party-guarantees…, foreign-currency-liquidity-mismatches…, no-single-metric…, liquidity-risk-limits…, liquidity-early-warning-indicators, liquidity-management-information-system…); merge 3 (liquidity-risk, non-contractual-contingent-obligations…, correspondent-banking).
+- Chú thích mục con dùng dạng `mục a` thay `(a)` để --coverage đọc được.
+- Còn 5 chunk `chua`: Principle 6 đến Principle 17 (d.299–650).
+
+## [2026-11-29:20-00-10] ingest | basel_bcbs144 Principle 6–7
+- Chunk d.299–361 đã phủ. Tạo 6 trang (reputational-contagion…, intragroup-funding-channels…, funding-strategy-diversifies…, market-access-must-be…, funding-relationships-weaken…, alternative-funding-sources…); merge 3 (liquidity-risk-is-monitored-at-entity…, foreign-currency-liquidity-mismatches…, contingency-funding-plan).
+- Còn 4 chunk `chua`: Principle 8 đến Principle 17 (d.362–650).
+
+## [2026-11-29:20-09-58] ingest | basel_bcbs144 Principle 8–9
+- Chunk d.362–418 đã phủ. Tạo 4 trang (failure-to-make-intraday-payments…, gross-intraday-payment-flows…, basel-intraday-liquidity-management-has-two-objectives…, assets-in-tied-hedge-positions…); merge 3 (time-specific-obligations, correspondent-banking, collateral-position-management); chèn link vào intraday-liquidity.
+- Còn 3 chunk `chua`: Principle 10 đến Principle 17 (d.419–650).
+
+## [2026-11-29:20-14-57] ingest | basel_bcbs144 Principle 10
+- Chunk d.419–484 đã phủ. Tạo 5 trang (liquidity-stress-testing, liquidity-stress-scenarios-combine…, liquidity-stress-test-assumptions…, liquidity-stress-tests-model-the-behavioural-response…, liquidity-stress-test-results-feed…); merge 1 (contingency-funding-plan).
+- Còn 2 chunk `chua`: Principle 11–12 (d.485–548), Principle 13–17 (d.549–650).
+
+## [2026-11-29:20-19-13] ingest | basel_bcbs144 Principle 11–12
+- Chunk d.485–548 đã phủ. Tạo 4 trang CFP theo Basel (…lists-diversified-measures…, …assigns-crisis-roles…, …design-accounts-for…, …tested-reviewed-annually…); merge 3 (contingency-funding-plan, liquidity-cushion, hqla-eligibility-rests-on-…).
+- Còn 1 chunk `chua`: Principle 13–17 (d.549–650).
+
+## [2026-11-29:20-29-25] ingest | basel_bcbs144 Principle 13–17
+- Chunk d.549–650 đã phủ; nạp trọn basel_bcbs144 (8 chunk phu, 3 mien). Tạo 7 trang (basel-public-liquidity-disclosure…, supervisors-comprehensively-assess…, supervisors-review-bank-stress-tests…, supervisors-assess-payment-related…, supervisors-monitor-liquidity…, supervisory-remedial-actions…, supervisors-and-central-banks-share…); merge liquidity-stress-testing; chèn link vào liquidity-risk-tolerance.
+- Thêm 1 mục _inbox.md: so sánh stress test thanh khoản Basel với TT83/TT50.
+
+## [2026-11-29:20-33-24] review | 5 trang
+- Đạt sau khi sửa: liquidity-risk-controls-and-hqla-size-… ("ba nhóm" → bốn yếu tố theo TT50 d.479; "có gốc ở Principle 1" ghi là suy luận), collateral-position-management (chú thích 12: nhu cầu cạnh tranh → cần quản lý hiệu quả), contingency-funding-plan (2 câu không nguồn ghi là suy luận hoặc viết lại), liquidity-risk (câu nối 4 link không nguồn tách lại, dẫn bcbs144 d.11; đoạn PIK bỏ khung "rủi ro thanh khoản ở trung gian phi ngân hàng").
+- Đạt không sửa claim: correspondent-banking (thêm loại related cho link Sound Principles).
+- Ghi _inbox.md: liquidity-cushion còn câu "TT50 chép lại yêu cầu này". Còn chờ review: non-contractual-contingent-obligations-…, hqla-eligibility-…, principles-for-sound-…, liquidity-risk-is-monitored-at-entity-…, time-specific-obligations, maturity-transformation.
+
+## [2026-11-29:20-36-33] review | 5 trang
+- Đạt không sửa claim: non-contractual-contingent-obligations-… (thêm loại related), hqla-eligibility-…, principles-for-sound-… (thêm chú thích ngày 9/2008, d.3).
+- Đạt sau sửa: maturity-transformation (định nghĩa thêm chú thích clippings d.31; câu huy động/bán tài sản ghi là suy luận), liquidity-risk-is-monitored-at-entity-… (đoạn LCR hợp nhất và theo dõi từng pháp nhân ghi là suy luận từ 10.3).
+- Còn chờ review: time-specific-obligations (merge chú thích 10, bcbs144).
+
+## [2026-11-29:20-55-57] review | 2 trang
+- Đạt không sửa claim: time-specific-obligations.
+- Đạt sau sửa: liquidity-cushion (câu "TT50 chép lại" → trùng ý, không dẫn Basel; câu LCR định lượng đệm ghi là nhận xét liên văn bản; bỏ câu "không theo một tỷ lệ chung" không có nguồn; thêm chú thích d.101 cho định nghĩa). Mục _inbox.md 2026-11-29 về liquidity-cushion đã xử lý, chờ lint xoá.

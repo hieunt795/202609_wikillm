@@ -34,6 +34,7 @@ Xuất xứ và checksum của các nguồn trong `01_sources/`.
 | `basel` | `basel/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `basel_lcr` | `basel/LCR/` | Nguồn dài | `03_state/basel_lcr.md` |
 | `basel_srp50` | `basel/Liquidity/` | Nguồn ngắn | — |
+| `basel_bcbs144` | `basel/Liquidity/` | Nguồn dài | `03_state/basel_bcbs144.md` |
 | `vietnam_regulator` | `vietnam-regulator/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `tt50_2026_sbv` | `vietnam-regulator/alm/TT50_2026_SBV/` | Nguồn dài | `03_state/tt50_2026_sbv.md` |
 | `tt83_2025_sbv` | `vietnam-regulator/alm/TT83_2025_SBV/` | Nguồn dài | `03_state/tt83_2025_sbv.md` |
@@ -432,6 +433,24 @@ Chương SRP50 cũng nằm trong `01_sources/basel/BaselFramework/BaselFramework
 |---|---|---|---|
 | `01_sources/basel/Liquidity/basel-framework-SRP50_normalized.md` | 64.461 | 584 | `7685d3fc41491db6f7e38409caa16a6d769bcbeb69208ebbdc8c2b3171df4ca4` |
 | `01_sources/basel/Liquidity/basel-framework-chapter-SRP-50-81531.pdf` | 187.398 | — | `b81d83e61126c4c8196e0ed3fa836750a39f3d0580f9b6a1fae91e349661f335` |
+
+## basel_bcbs144
+
+| | |
+|---|---|
+| Nhan đề | *Principles for Sound Liquidity Risk Management and Supervision* (bcbs144, gọi tắt Sound Principles) — 17 nguyên tắc quản trị và giám sát rủi ro thanh khoản |
+| Tác giả | Basel Committee on Banking Supervision (BCBS), Working Group on Liquidity |
+| Xuất bản | Bank for International Settlements, tháng 9/2008 — ISBN web 92-9197-767-5 — © Bank for International Settlements 2008 |
+| Phân loại | Nguồn dài (`00_schema.md` §10) — 124 KB / 676 dòng, 1 file `.md` |
+| Nguồn file | File `.md` chuyển đổi từ PDF và chuẩn hóa ngày 2026-11-29 (báo cáo `Claude outputs/doi-chieu-2026-11-29-bcbs144.md`), người dùng chép vào `01_sources/basel/Liquidity/` |
+| Tiến độ ingest | `03_state/basel_bcbs144.md` |
+
+Cùng thư mục với `basel_srp50`. Mỗi đoạn văn của bản `.md` nằm trên một dòng, nên chú thích §7 luật 5 ghi số đoạn kèm số dòng. d.3–5 là khối header của bản chuyển đổi, không phải lời của BCBS.
+
+| Đường dẫn | Bytes | Dòng | SHA-256 |
+|---|---|---|---|
+| `01_sources/basel/Liquidity/bcbs144-principles-sound-liquidity_normalized.md` | 127.017 | 676 | `02d65b0fb5e1c4e54ab65c54036760230d59c9b43c4624158e7f673d866bda3a` |
+| `01_sources/basel/Liquidity/bcbs144-200809-guidelines-principles-sound-liquidity-risk-management-and-supervision.pdf` | 156.793 | — | `37f3a8babd0a6161fc7cc97988656173506b5d0f18a4360f4dc140a354691dbf` |
 
 ## vietnam_regulator
 

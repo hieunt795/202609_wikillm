@@ -2,15 +2,16 @@
 title: contingency-funding-plan
 type: concept
 tags: [liquidity-regulation, liquidity-risk-management, lcr]
-sources: [basel_lcr, tt50_2026_sbv, tt83_2025_sbv]
+sources: [basel_lcr, tt50_2026_sbv, tt83_2025_sbv, basel_bcbs144]
 status: draft
-last_updated: 2026-11-18
-reviewed: 2026-11-14
+last_updated: 2026-11-29
+reviewed: 2026-11-29
 reviewed_by: model
-related: [vietnamese-banks-must-set-liquidity-reserve-limits-for-seasonal-peaks]
+related: [vietnamese-banks-must-set-liquidity-reserve-limits-for-seasonal-peaks, reputational-contagion-can-spread-a-local-liquidity-problem-to-the-whole-group, alternative-funding-sources-differ-in-availability-and-lead-time-under-stress]
 governed_by: [principles-for-sound-liquidity-risk-management-and-supervision, collateral-constraint-on-central-bank-credit]
+has_part: [contingency-funding-plan-lists-diversified-measures-with-amounts-escalation-procedures-and-lead-times, contingency-funding-plan-assigns-crisis-roles-decision-rules-and-a-communication-plan, contingency-funding-plan-design-accounts-for-asset-sale-limits-second-round-effects-transfers-and-central-bank-lending, contingency-funding-plans-are-tested-reviewed-annually-and-kept-operational-under-business-continuity-arrangements]
 drives: [supervisory-response-to-an-lcr-below-100-percent-is-proportionate-to-the-shortfall]
-driven_by: [tt83-liquidity-stress-tests-run-idiosyncratic-system-wide-and-combined-scenarios]
+driven_by: [liquidity-stress-testing, liquidity-stress-test-results-feed-limits-strategy-and-the-contingency-funding-plan, tt83-liquidity-stress-tests-run-idiosyncratic-system-wide-and-combined-scenarios, funding-relationships-weaken-in-widespread-stress-and-depend-on-the-banks-capital-cushion]
 part_of: [tt83-annual-risk-report-repeats-one-template-per-risk-type-and-requires-stress-tests-for-four]
 ---
 
@@ -20,8 +21,14 @@ Yêu cầu lập CFP đến từ bộ [[principles-for-sound-liquidity-risk-mana
 
 CFP xuất hiện ở hai chỗ trong cách cơ quan giám sát xử lý [[supervisory-response-to-an-lcr-below-100-percent-is-proportionate-to-the-shortfall|LCR dưới 100%]]. Nguồn tài trợ dự phòng sẵn có, như vốn vay ngân hàng trung ương, là một yếu tố khi cân nhắc mức phản ứng (basel_lcr, LCR20, 20.6, d.83). Yêu cầu ngân hàng cải thiện CFP là một trong các biện pháp cơ quan giám sát có thể áp dụng (basel_lcr, LCR20, 20.6, d.86–88).
 
-Phần vốn vay ngân hàng trung ương trong CFP phụ thuộc vào lượng tài sản ngân hàng có thể đem thế chấp, tức [[collateral-constraint-on-central-bank-credit|ràng buộc tài sản bảo đảm đối với tín dụng ngân hàng trung ương]].
+Suy luận, các nguồn trên không nói thẳng: phần vốn vay ngân hàng trung ương trong CFP phụ thuộc vào lượng tài sản ngân hàng có thể đem thế chấp, tức [[collateral-constraint-on-central-bank-credit|ràng buộc tài sản bảo đảm đối với tín dụng ngân hàng trung ương]].
 
 TT50 yêu cầu ngân hàng Việt Nam lập kế hoạch truyền thông tới các đối tượng cần thiết theo quy định nội bộ, lập kế hoạch tài trợ dự phòng, giữ các khoản dự trữ thanh khoản và đa dạng hóa nguồn tài trợ khi có vấn đề thanh khoản, để giảm khả năng lan truyền do rủi ro danh tiếng (tt50_2026_sbv, Điều 14, khoản 3, d.481). Thông tư dùng đúng cụm "kế hoạch tài trợ dự phòng về thanh khoản" nhưng không nêu nội dung bắt buộc của kế hoạch như đoạn Sound Principles mà Basel trích. Phần dự trữ cho các giai đoạn nhu cầu tăng cao nằm ở [[vietnamese-banks-must-set-liquidity-reserve-limits-for-seasonal-peaks]].
 
 Nội dung bắt buộc nằm ở TT83. Ngân hàng lập kế hoạch dự phòng từ kết quả [[tt83-liquidity-stress-tests-run-idiosyncratic-system-wide-and-combined-scenarios|kiểm tra sức chịu đựng về thanh khoản]], cho trường hợp không đáp ứng được yêu cầu thanh khoản, với năm nội dung tối thiểu (tt83_2025_sbv, Điều 48, khoản 4, d.1355–1365). Kế hoạch nhận diện khủng hoảng thanh khoản và các sự kiện kích hoạt kế hoạch. Kế hoạch chỉ rõ ai có thẩm quyền kích hoạt, cùng vai trò và trách nhiệm của từng cá nhân, bộ phận khi thực hiện. Kế hoạch liệt kê các nguồn dự phòng tài chính, mỗi nguồn kèm lượng vốn huy động được, mức sẵn có, điều kiện sử dụng, mức tin cậy và thời gian huy động dự kiến. Kế hoạch quy định cách báo cáo và trao đổi thông tin trong và ngoài ngân hàng, kể cả với Ngân hàng Nhà nước và cơ quan có thẩm quyền khác. Kế hoạch được rà soát định kỳ và điều chỉnh khi cần. Kế hoạch dự phòng cũng là một nội dung riêng của phần thanh khoản trong [[tt83-annual-risk-report-repeats-one-template-per-risk-type-and-requires-stress-tests-for-four|báo cáo quản lý rủi ro năm gửi Ngân hàng Nhà nước]] (tt83_2025_sbv, Phụ lục II, mục II.4, điểm đ, d.2161).
+
+Principle 6 và 7 của Sound Principles đặt thêm ba yêu cầu cho CFP. CFP ở cấp toàn tập đoàn là một trong các biện pháp giảm [[reputational-contagion-can-spread-a-local-liquidity-problem-to-the-whole-group|lây lan danh tiếng]] từ một pháp nhân ra cả nhóm (basel_bcbs144, Principle 6, đoạn 62, d.313). Kịch bản stress test và CFP giả định nguồn vốn có thể cạn và thị trường có thể đóng, vì bên cấp vốn đáng tin lúc bình thường có thể rút khi căng thẳng lan rộng, như trang [[funding-relationships-weaken-in-widespread-stress-and-depend-on-the-banks-capital-cushion]] trình bày (basel_bcbs144, Principle 7, Managing market access, đoạn 72, d.341). CFP cũng xét tác động của lỗ và phần vốn bị giảm theo lên khả năng giữ quan hệ cấp vốn (basel_bcbs144, Principle 7, Managing market access, đoạn 73, d.345). Danh sách nguồn vốn thay thế mà Principle 7 yêu cầu ngân hàng nhận diện nằm ở trang [[alternative-funding-sources-differ-in-availability-and-lead-time-under-stress]].
+
+Theo Principle 10, kết quả [[liquidity-stress-testing|stress test thanh khoản]] định hình CFP cùng chiến lược và chiến thuật đối phó căng thẳng. Vì vậy văn bản coi hai việc này gắn chặt với nhau (basel_bcbs144, Principle 10, đoạn 94, d.423). Khi thâm hụt dự phóng từ stress test vượt mức mà mức chấp nhận rủi ro thanh khoản ngụ ý, ban điều hành cân nhắc chỉnh trạng thái thanh khoản hoặc củng cố CFP, có tham vấn hội đồng quản trị, theo trang [[liquidity-stress-test-results-feed-limits-strategy-and-the-contingency-funding-plan]] (basel_bcbs144, Principle 10, Utilisation of results, đoạn 109, d.483).
+
+Principle 11 của Sound Principles định nghĩa CFP là tập hợp chính sách, thủ tục và kế hoạch hành động để đối phó khi khả năng tài trợ một phần hay toàn bộ hoạt động của ngân hàng đúng hạn và với chi phí hợp lý bị gián đoạn nghiêm trọng (basel_bcbs144, Principle 11, đoạn 110, d.489). Nội dung chi tiết theo Basel được tách thành bốn trang: [[contingency-funding-plan-lists-diversified-measures-with-amounts-escalation-procedures-and-lead-times|bộ biện pháp, lượng tiền, thủ tục leo thang và thời gian cần]], [[contingency-funding-plan-assigns-crisis-roles-decision-rules-and-a-communication-plan|vai trò, quy trình quyết định và kế hoạch truyền thông]], [[contingency-funding-plan-design-accounts-for-asset-sale-limits-second-round-effects-transfers-and-central-bank-lending|các yếu tố khi thiết kế]], và [[contingency-funding-plans-are-tested-reviewed-annually-and-kept-operational-under-business-continuity-arrangements|thử, cập nhật hằng năm và duy trì hoạt động liên tục]].

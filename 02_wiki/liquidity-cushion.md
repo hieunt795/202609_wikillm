@@ -1,0 +1,24 @@
+---
+title: liquidity-cushion
+type: concept
+tags: [liquidity-risk-management, bcbs, hqla]
+sources: [basel_bcbs144]
+status: draft
+last_updated: 2026-11-29
+reviewed: 2026-11-29
+reviewed_by: model
+part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
+related: [liquidity-stress-testing, hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics, collateral-constraint-on-central-bank-credit, high-quality-liquid-assets-hqla, liquidity-risk-controls-and-hqla-size-are-insulated-from-competitive-and-earnings-pressure-in-stress, board-approves-liquidity-strategy-annually-while-senior-management-develops-and-runs-it]
+---
+
+Đệm thanh khoản (liquidity cushion) là lượng tài sản dễ bán mà ngân hàng giữ để sống sót qua một giai đoạn căng thẳng thanh khoản (basel_bcbs144, Principle 1, đoạn 8, d.101). Theo Principle 1 của bộ [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles]], phần cốt lõi của đệm là tài sản thanh khoản chất lượng cao chưa bị cầm cố (basel_bcbs144, Principle 1, d.99). Khung quản lý rủi ro thanh khoản giữ đệm này để chịu được nhiều loại sự kiện căng thẳng, kể cả khi nguồn vốn có bảo đảm lẫn không bảo đảm bị mất hoặc suy giảm (basel_bcbs144, Principle 1, đoạn 8, d.101).
+
+Ngân hàng chứng minh đệm tương xứng với bốn yếu tố: độ phức tạp của hoạt động nội bảng và ngoại bảng, mức thanh khoản của tài sản và nợ, độ lớn của chênh lệch kỳ hạn huy động và cho vay, và mức đa dạng của cơ cấu kinh doanh và chiến lược huy động vốn (basel_bcbs144, Principle 1, đoạn 8, d.101). Giả định về khả năng bán tài sản và tiếp cận nguồn vốn trong căng thẳng được đặt ở mức thận trọng (basel_bcbs144, Principle 1, đoạn 8, d.101).
+
+Bộ nguyên tắc yêu cầu áp lực cạnh tranh không làm suy yếu đệm thanh khoản, các chức năng kiểm soát và hệ thống hạn mức (basel_bcbs144, Principle 1, đoạn 8, d.101). TT50 Điều 14 khoản 2 có yêu cầu trùng ý, không dẫn Basel, ở trang [[liquidity-risk-controls-and-hqla-size-are-insulated-from-competitive-and-earnings-pressure-in-stress]]. Hội đồng quản trị được báo ngay khi lớp tài sản chưa cầm cố, có thanh khoản cao trong đệm giảm đáng kể, theo [[board-approves-liquidity-strategy-annually-while-senior-management-develops-and-runs-it|quy trình báo cáo lên hội đồng quản trị]] (basel_bcbs144, Principle 3, đoạn 18, d.139). Chuẩn mực LCR ra đời sau định lượng một lớp đệm tương tự thành kho [[high-quality-liquid-assets-hqla|HQLA]] đủ cho 30 ngày căng thẳng; mối nối giữa hai văn bản là nhận xét của trang, bcbs144 không nói tới LCR.
+
+Principle 12 dành riêng cho đệm thanh khoản: ngân hàng giữ đệm tài sản thanh khoản chất lượng cao chưa bị ràng buộc như một khoản bảo hiểm trước nhiều kịch bản căng thẳng, kể cả kịch bản mất hoặc suy giảm nguồn vốn không bảo đảm và nguồn có bảo đảm thường có. Không có trở ngại pháp lý, quy định hay vận hành nào khi dùng các tài sản này để huy động vốn (basel_bcbs144, Principle 12, d.533). Quy mô đệm gắn rõ với ước tính nhu cầu thanh khoản khi căng thẳng. Ước tính đó gồm dòng tiền theo hợp đồng và ngoài hợp đồng, kể cả khả năng tiền bị rút, và giả định ngân hàng không vay được vốn không bảo đảm và mất hoặc suy giảm khả năng vay có bảo đảm bằng tài sản kém an toàn hơn loại an toàn, thanh khoản nhất (basel_bcbs144, Principle 12, đoạn 123, d.537). Phần ước tính này dựa trên [[liquidity-stress-testing|stress test]].
+
+Quy mô đệm khớp với mức chấp nhận rủi ro của ngân hàng. Ba giả định then chốt là quy mô chênh lệch dòng tiền, thời gian và mức độ căng thẳng, và giá trị thanh lý hoặc giá trị vay được của tài sản khi căng thẳng (basel_bcbs144, Principle 12, đoạn 124, d.539). Đệm đủ để ngân hàng chịu được căng thẳng bất ngờ trong khi vẫn trả đúng hạn nghĩa vụ thanh toán và quyết toán hằng ngày suốt thời gian căng thẳng, có tính các công cụ khác dùng để quản lý rủi ro trong ngày (basel_bcbs144, Principle 12, đoạn 124, d.539).
+
+Về cơ cấu, phần lõi của đệm là tài sản thanh khoản đáng tin cậy nhất, như tiền mặt và trái phiếu chính phủ chất lượng cao hoặc công cụ tương tự, để chống kịch bản nặng nhất. Với căng thẳng nhẹ hơn nhưng kéo dài, ngân hàng có thể mở rộng sang tài sản thanh khoản chưa bị ràng buộc khác bán hoặc repo được mà không chịu lỗ hay chiết khấu quá mức (basel_bcbs144, Principle 12, đoạn 125, d.541). Đặc tính làm một tài sản dễ bán được trình bày ở trang [[hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics]]. Ngân hàng sẵn sàng dùng đệm khi căng thẳng nặng, nhưng đệm là tuyến chặn cuối, không phải tuyến phòng thủ đầu tiên (basel_bcbs144, Principle 12, đoạn 126, d.543). Ngân hàng ước tính thực tế lượng tiền vay được từ ngân hàng trung ương bằng tài sản đủ điều kiện, theo [[collateral-constraint-on-central-bank-credit|ràng buộc tài sản bảo đảm]], và không trông vào việc ngân hàng trung ương thay đổi lượng hay điều kiện cấp thanh khoản (basel_bcbs144, Principle 12, đoạn 127, d.545).

@@ -8,13 +8,14 @@ last_updated: 2026-11-29
 reviewed: 2026-11-29
 reviewed_by: model
 governs: [intraday-liquidity]
+part_of: [basel-liquidity-monitoring-metrics]
 has_part: [daily-maximum-intraday-liquidity-usage, available-intraday-liquidity-at-the-start-of-the-business-day, total-intraday-payments, time-specific-obligations, payments-on-behalf-of-correspondent-banking-customers, intraday-credit-lines-extended-to-customers, intraday-throughput]
 related: [liquidity-coverage-ratio-lcr, large-value-payment-system-lvps, intraday-liquidity-monitoring-is-reported-by-system-currency-and-legal-entity, intraday-liquidity-stress-scenarios, combining-intraday-monitoring-tools-reveals-a-banks-resilience-to-intraday-liquidity-shocks]
 ---
 
-Bộ công cụ giám sát thanh khoản trong ngày của Basel gồm bảy chỉ tiêu trong chương SRP50 để cơ quan giám sát theo dõi rủi ro [[intraday-liquidity|thanh khoản trong ngày]]. Ủy ban lập bảy chỉ tiêu vì không một chỉ tiêu đơn lẻ nào đủ thông tin để nhận diện rủi ro này (basel_srp50, SRP50, 50.51, d.222). Các công cụ trong SRP50 chỉ để giám sát. Ngân hàng hoạt động quốc tế phải áp dụng, còn mức áp dụng cho ngân hàng khác trong nước do cơ quan giám sát quốc gia quyết định (basel_srp50, SRP50, 50.4, d.24).
+Bộ công cụ giám sát thanh khoản trong ngày của Basel gồm bảy chỉ tiêu trong chương SRP50 để cơ quan giám sát theo dõi rủi ro [[intraday-liquidity|thanh khoản trong ngày]]. Ủy ban lập bảy chỉ tiêu vì không một chỉ tiêu đơn lẻ nào đủ thông tin để nhận diện rủi ro này (basel_srp50, SRP50, 50.51, d.222). Các công cụ trong SRP50 chỉ để giám sát. Ngân hàng hoạt động quốc tế phải áp dụng, còn mức áp dụng cho ngân hàng khác trong nước do cơ quan giám sát quốc gia quyết định (basel_srp50, SRP50, 50.4, d.24). Bộ công cụ là một trong sáu nhóm của [[basel-liquidity-monitoring-metrics|bộ chỉ tiêu giám sát thanh khoản SRP50]], nên dùng chung các quy định về trách nhiệm báo cáo của chương này.
 
-Ngân hàng báo cáo công cụ trong ngày hằng tháng, cùng nhịp báo cáo [[liquidity-coverage-ratio-lcr|LCR]], và thỏa thuận với cơ quan giám sát về phạm vi áp dụng cùng cách báo cáo giữa nước nhà và nước sở tại (basel_srp50, SRP50, 50.5, d.34).
+Ngân hàng báo cáo công cụ trong ngày hằng tháng, cùng nhịp báo cáo [[liquidity-coverage-ratio-lcr|LCR]], và thỏa thuận với cơ quan giám sát về phạm vi áp dụng cùng cách báo cáo giữa nước nhà và nước sở tại (basel_srp50, SRP50, 50.5, d.34). Ban điều hành ngân hàng chịu trách nhiệm tập hợp số liệu và nộp cho cơ quan giám sát, và có thể phải phối hợp với đơn vị vận hành hệ thống thanh toán cùng ngân hàng đại lý để lấy số liệu (basel_srp50, SRP50, 50.3, d.20). Tùy thỏa thuận trong từng nước, cơ quan giám sát hệ thống thanh toán có thể thu số liệu thay cơ quan giám sát ngân hàng (basel_srp50, SRP50, 50.3 chú thích 2, d.22). Yêu cầu báo cáo này không phải công bố công khai (basel_srp50, SRP50, 50.3, d.20).
 
 Bảy công cụ chia ba nhóm theo đối tượng áp dụng (basel_srp50, SRP50, 50.51, d.226–240):
 

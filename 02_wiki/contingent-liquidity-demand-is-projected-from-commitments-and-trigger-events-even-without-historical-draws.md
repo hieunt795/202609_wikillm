@@ -1,0 +1,21 @@
+---
+title: contingent-liquidity-demand-is-projected-from-commitments-and-trigger-events-even-without-historical-draws
+type: concept
+tags: [liquidity-risk-management, bcbs, off-balance-sheet, contingent-liabilities]
+sources: [basel_bcbs144]
+status: draft
+last_updated: 2026-11-29
+part_of: [liquidity-measurement-projects-cash-flows-over-intraday-short-medium-and-long-horizons-under-normal-and-stress-conditions]
+has_part: [spv-liquidity-draws-count-against-the-bank-but-spv-surplus-is-not-a-liquidity-source, non-contractual-contingent-obligations-arise-from-reputational-pressure-to-support-sold-or-sponsored-products]
+related: [committed-credit-and-liquidity-facilities, downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade, third-party-guarantees-lose-value-when-guarantor-credit-is-correlated-with-the-guaranteed-assets]
+---
+
+Theo Principle 5 của bộ Sound Principles, ngân hàng nhận dạng, đo lường, theo dõi và kiểm soát dòng tiền tiềm năng từ cam kết ngoại bảng và các khoản nợ tiềm tàng khác, một mảng của [[liquidity-measurement-projects-cash-flows-over-intraday-short-medium-and-long-horizons-under-normal-and-stress-conditions|khung dự phóng dòng tiền]] (basel_bcbs144, Principle 5, mục b, đoạn 31, d.192). Khung này dự phóng hệ quả của việc [[committed-credit-and-liquidity-facilities|hạn mức chưa giải ngân]] bị rút, dựa trên bản chất cam kết, uy tín tín dụng của đối tác, và mức tập trung theo ngành và vùng địa lý, vì đối tác cùng ngành có thể cùng chịu căng thẳng một lúc (basel_bcbs144, Principle 5, mục b, đoạn 31, d.192).
+
+Ngân hàng phát hành chứng khoán hóa theo dõi suốt vòng đời giao dịch ba nguồn rủi ro: điều khoản truy đòi trong bán tài sản, hạn mức thanh khoản cấp cho chương trình chứng khoán hóa, và điều khoản kích hoạt trả nợ sớm (basel_bcbs144, Principle 5, mục b, đoạn 32, d.194). Quy trình đo còn xét [[non-contractual-contingent-obligations-arise-from-reputational-pressure-to-support-sold-or-sponsored-products|nghĩa vụ ngoài hợp đồng]] (basel_bcbs144, Principle 5, mục b, đoạn 33, d.196). Văn bản xếp ba nhóm khoản mục ngoại bảng vào diện quản lý đặc biệt vì phổ biến và khó đánh giá: phương tiện mục đích đặc biệt (SPV), phái sinh, và bảo lãnh cùng cam kết (basel_bcbs144, Principle 5, mục b, đoạn 35, d.202). Với SPV, quy tắc nằm ở trang [[spv-liquidity-draws-count-against-the-bank-but-spv-surplus-is-not-a-liquidity-source]].
+
+Sự kiện kích hoạt là sự kiện cho phép rút cam kết và do đó tạo nhu cầu thanh khoản. Ví dụ gồm thay đổi biến số kinh tế, hạ xếp hạng tín nhiệm, rủi ro quốc gia, gián đoạn một thị trường cụ thể như thương phiếu, và thay đổi hợp đồng do hệ thống pháp lý, kế toán hoặc thuế (basel_bcbs144, Principle 5, mục b, chú thích 6, d.200). Hợp đồng ngoại bảng thường được thiết kế riêng, và vì vậy sự kiện kích hoạt khó mô hình hóa. Bộ phận kinh doanh khởi tạo rủi ro và bộ phận quản lý rủi ro thanh khoản vẫn dựng hệ thống phân tích cách thay đổi của yếu tố rủi ro dẫn tới rút vốn, kể cả khi chưa từng có tiền lệ rút, với giả định về hành vi của cả ngân hàng lẫn đối tác (basel_bcbs144, Principle 5, mục b, đoạn 34, d.198).
+
+Với phái sinh, ngân hàng đưa vào phân tích dòng tiền từ định giá lại, thực hiện và đáo hạn hợp đồng, kể cả khả năng đối tác đòi thêm tài sản bảo đảm khi xếp hạng hoặc uy tín tín dụng của ngân hàng giảm, hoặc khi giá tài sản cơ sở giảm (basel_bcbs144, Principle 5, Financial derivatives, đoạn 40, d.220). Phần do hạ xếp hạng được LCR định lượng ở trang [[downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade]]. Xác nhận kịp thời giao dịch phái sinh OTC là điều kiện của phân tích này, vì giao dịch chưa xác nhận làm sai số đo mức phơi nhiễm tiềm năng (basel_bcbs144, Principle 5, Financial derivatives, đoạn 40, d.220).
+
+Với cam kết cho vay chưa rút, thư tín dụng và bảo lãnh tài chính, ngân hàng có thể xác định mức chi "bình thường" rồi ước lượng mức tăng khi căng thẳng; một đợt căng thẳng thị trường có thể làm lượng thư tín dụng bị rút tăng mạnh (basel_bcbs144, Principle 5, Guarantees and commitments, đoạn 41, d.224). Chiều ngược lại, khi chính ngân hàng dựa vào bảo lãnh của bên khác, rủi ro được trình bày ở trang [[third-party-guarantees-lose-value-when-guarantor-credit-is-correlated-with-the-guaranteed-assets]].

@@ -1,0 +1,18 @@
+---
+title: spv-liquidity-draws-count-against-the-bank-but-spv-surplus-is-not-a-liquidity-source
+type: concept
+tags: [liquidity-risk-management, bcbs, securitisation, off-balance-sheet]
+sources: [basel_bcbs144]
+status: draft
+last_updated: 2026-11-29
+part_of: [contingent-liquidity-demand-is-projected-from-commitments-and-trigger-events-even-without-historical-draws]
+related: [asset-backed-securitization-achieves-bankruptcy-remoteness-via-true-sale-and-non-recourse-spvs, structured-financing-facilities-require-look-through-to-spe-debt-and-liquidity-puts, non-contractual-contingent-obligations-arise-from-reputational-pressure-to-support-sold-or-sponsored-products]
+---
+
+Bộ Sound Principles đặt một quy tắc bất đối xứng cho phương tiện mục đích đặc biệt (special purpose vehicle, SPV): ngân hàng tính phần SPV có thể rút từ mình vào trạng thái thanh khoản, nhưng không tính phần thanh khoản dư của SPV (basel_bcbs144, Principle 5, Special purpose vehicles, đoạn 37, d.210). Quy tắc thuộc phần [[contingent-liquidity-demand-is-projected-from-commitments-and-trigger-events-even-without-historical-draws|cầu thanh khoản tiềm tàng]] của Principle 5.
+
+Ngân hàng hiểu chi tiết mức phơi nhiễm thanh khoản tiềm tàng và sự kiện kích hoạt từ mọi quan hệ với SPV, theo hợp đồng lẫn ngoài hợp đồng. SPV là nguồn hay nơi sử dụng thanh khoản được xác định theo xác suất xảy ra khi ngân hàng hoặc SPV gặp khó khăn thanh khoản, bất kể SPV có được hợp nhất trên báo cáo kế toán hay không (basel_bcbs144, Principle 5, Special purpose vehicles, đoạn 36, d.206). Như vậy cấu trúc [[asset-backed-securitization-achieves-bankruptcy-remoteness-via-true-sale-and-non-recourse-spvs|bán đứt và tách biệt phá sản]] của chứng khoán hóa không tự loại SPV khỏi phân tích thanh khoản.
+
+Khi ngân hàng cấp hạn mức thanh khoản theo hợp đồng cho SPV, hoặc có thể phải đỡ SPV khi bất lợi, ngân hàng theo dõi dòng vào (tài sản đáo hạn) và dòng ra (nợ đáo hạn) của SPV trong kế hoạch thanh khoản và stress test của chính mình (basel_bcbs144, Principle 5, Special purpose vehicles, đoạn 37, d.210). Ba ví dụ dẫn tới việc phải hỗ trợ: khách hàng dùng SPV liên kết để tài trợ tài sản và ngân hàng phải tài trợ thay khi SPV đổ vỡ; ngân hàng đã chào bán chứng khoán của SPV cho khách và mua lại để giữ quan hệ; ngân hàng dùng SPV chứng khoán hóa tài sản của mình, và khủng hoảng ở SPV cắt nguồn vốn này (basel_bcbs144, Principle 5, Special purpose vehicles, chú thích 7, d.212). Hỗ trợ vì lý do danh tiếng là một dạng [[non-contractual-contingent-obligations-arise-from-reputational-pressure-to-support-sold-or-sponsored-products|nghĩa vụ ngoài hợp đồng]]. Ngân hàng đang gặp khó khăn thanh khoản thường mất luôn khả năng tiếp cận thị trường chứng khoán hóa, và dự phóng thanh khoản phản ánh điều đó (basel_bcbs144, Principle 5, Special purpose vehicles, đoạn 38, d.214).
+
+Văn bản nêu hai lý do không tính phần dư của SPV. Thứ nhất, khi ngân hàng căng thẳng nặng, tiền dư của SPV có thể không còn sẵn, ví dụ người quản lý SPV giảm phơi nhiễm với ngân hàng bằng cách gửi tiền sang ngân hàng khác. Thứ hai, căng thẳng thanh khoản của ngân hàng và của SPV do nó bảo trợ thường tương quan cao, vì lo ngại về một bên kéo áp lực sang bên kia (basel_bcbs144, Principle 5, Special purpose vehicles, đoạn 39, d.216). Nếu SPV đã gửi tiền dư tại ngân hàng, việc rút khoản gửi đó được mô hình hóa như một nguồn hao hụt thanh khoản theo xác suất xảy ra (basel_bcbs144, Principle 5, Special purpose vehicles, đoạn 39, d.216). Chuẩn mực LCR định lượng phần nợ của các cấu trúc này ở trang [[structured-financing-facilities-require-look-through-to-spe-debt-and-liquidity-puts]].
