@@ -1880,3 +1880,46 @@ Rà lại bảng cân đối MA/DMB (Box 5.1/5.2/5.5/5.6) và công thức số 
 - Đạt: non-controlling-interests-in-profit, basic-earnings-per-share.
 - Đã sửa: profit-after-tax (bỏ suy luận "kết quả kết chuyển nằm ở B.VIII.5", chú thích (3)-2 không nêu TK 69; link sang B02 đổi drives → related).
 - Cụm B03 xong: 24/24 trang reviewed. `--all` sạch.
+
+## [2026-11-29:14-47-57] ingest | basel_srp50 thanh khoản trong ngày (50.47–50.92)
+- Tạo 12 trang (bảy công cụ A–C, trang trục, nguồn và sử dụng, phạm vi báo cáo, kịch bản stress, ghép công cụ); merge intraday-liquidity, correspondent-banking (stub → draft), sửa kết luận trang so sánh TT50–Basel.
+- Stub mới: large-value-payment-system-lvps. `--graph`: +13 trang, +76 link, -0 link; nhóm TT50 Điều 14 <-> Thanh khoản và nguồn vốn 21 -> 32.
+- Còn lại: 50.6–50.46 (maturity mismatch, concentration, unencumbered assets, LCR theo đồng tiền, market tools). `--all` sạch.
+
+## [2026-11-29:14-53-42] ingest | basel_srp50 công cụ giám sát thanh khoản (50.1–50.3, 50.6–50.46)
+- Tạo 11 trang (trang trục, maturity mismatch, tập trung nguồn vốn, đồng tiền trọng yếu, unencumbered assets, LCR ngoại tệ, chỉ báo thị trường); merge LCR theo đồng tiền, unencumbered-assets, Sound Principles (stub → draft).
+- `--graph`: +11 trang, +125 link, -0 link; điểm nối duy nhất: b05-liquidity-risk-note-… giữa Thanh khoản và nguồn vốn <-> Thuyết minh B05.
+- Nguồn basel_srp50 đã nạp trọn. `--all` sạch.
+
+## [2026-11-29:14-57-13] review | 5 trang (basel_srp50, basel_lcr, tt50)
+- Đạt: correspondent-banking, basel-intraday-liquidity-monitoring-tools, sound-principles, lcr-is-met-in-one-currency.
+- Đã sửa: bỏ sót "dịch vụ khác" của ngân hàng đại lý; thiếu điều kiện ở ba mẫu báo cáo; CFP gán nhầm vào Principle 6/d.23; câu swap line không nguồn.
+- Giữ lại: tt50-requires-intraday-…-does-not-cover (title không phủ phần so với SRP50, ghi _inbox). `--all` sạch.
+
+## [2026-11-29:14-59-00] review | 5 trang (basel_srp50), lượt 2
+- Đạt: basel-liquidity-monitoring-metrics, concentration-of-funding-metric, intraday-liquidity, time-specific-obligations, available-intraday-liquidity-….
+- Đã sửa: mất tính "có thể" ở định nghĩa rủi ro trong ngày; phạm vi "không phủ" là kịch bản LCR; "nguồn thanh khoản" bị viết thành "tài sản bảo đảm" (50.70); thiếu điều kiện của hai mẫu báo cáo; bổ sung chú thích.
+- `--all` sạch.
+
+## [2026-11-29:15-01-01] review | 5 trang (basel_srp50), lượt 3: nguồn và sử dụng, A(i), B(i), B(ii), C(i)
+- Đạt cả 5. Đã sửa: "nguồn tự có và nguồn khác là cơ sở tính A(ii)" quá nguồn (50.70: chọn và thống nhất); câu đối chiếu A(i)–A(ii) không có ở 50.68, dẫn lại 50.87.
+- Bổ sung chú thích cho quan hệ nguồn/sử dụng của B(ii), công thức throughput (ghi rõ cách tính theo bảng ví dụ). `--all` sạch.
+
+## [2026-11-29:15-03-34] review | 5 trang (basel_srp50), lượt 4: phạm vi báo cáo, stress, ghép công cụ, maturity mismatch (2)
+- Đạt cả 5. Đã sửa: quy tắc gộp số liệu viết quá chặt; thiếu điều kiện ở 50.54 và 50.59; "lệch múi giờ" → chênh lệch thời điểm; stress sót việc đối tác hoãn trả.
+- Bỏ quan hệ nhân quả không có ở 50.12, ghi rõ liên hệ suy ra với kế hoạch dự phòng. `--all` sạch.
+
+## [2026-11-29:15-04-55] review | 5 trang (basel_srp50), lượt 5: unencumbered, giới hạn tập trung, LCR ngoại tệ, chỉ báo thị trường, đồng tiền trọng yếu
+- Đạt cả 5. Đã sửa: foreign-currency-lcr đảo nghĩa chú thích 11 (đồng tiền được phòng hộ); loại tài sản ở ngân hàng trung ương thiếu nội dung báo cáo (50.29); "forwards" dịch thành "kỳ hạn".
+- `--all` sạch.
+
+## [2026-11-29:15-07-14] review | 3 trang (basel_srp50), lượt 6: đối tác và công cụ tài trợ trọng yếu, tổng thanh toán
+- Đạt cả 3, không sửa claim; bổ sung 2 chú thích.
+- Trang mới của basel_srp50 đã review hết (trừ stub LVPS). `--all` sạch.
+
+## [2026-11-29:15-07-39] review | 1 trang: đổi title trang so sánh TT50–Basel (người dùng duyệt)
+- tt50-requires-intraday-liquidity-management-…-does-not-cover → tt50-sets-intraday-liquidity-duties-while-basel-srp50-sets-supervisory-measurement-tools; đạt, đặt reviewed.
+- Sửa link ở index.md và 2 trang; bỏ mục _inbox đã xử lý. `--graph` báo 7 link "mất" là tên cũ. `--all` sạch.
+
+## [2026-11-29:15-15-53] repo | commit và push lên origin/main
+- Hai commit: nạp và review basel_srp50 (wiki, state, log); skill handoff cùng handoff 2026-11-29 và _open_items.md.

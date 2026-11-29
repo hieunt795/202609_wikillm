@@ -33,6 +33,7 @@ Xuất xứ và checksum của các nguồn trong `01_sources/`.
 | `alm_book` | `alm book/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `basel` | `basel/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `basel_lcr` | `basel/LCR/` | Nguồn dài | `03_state/basel_lcr.md` |
+| `basel_srp50` | `basel/Liquidity/` | Nguồn ngắn | — |
 | `vietnam_regulator` | `vietnam-regulator/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `tt50_2026_sbv` | `vietnam-regulator/alm/TT50_2026_SBV/` | Nguồn dài | `03_state/tt50_2026_sbv.md` |
 | `tt83_2025_sbv` | `vietnam-regulator/alm/TT83_2025_SBV/` | Nguồn dài | `03_state/tt83_2025_sbv.md` |
@@ -413,6 +414,24 @@ Chương LCR cũng nằm trong `01_sources/basel/BaselFramework/BaselFramework.m
 | Đường dẫn | Bytes | Dòng | SHA-256 |
 |---|---|---|---|
 | `01_sources/basel/LCR/LCR.md` | 274.583 | 1.421 | `5ce7314e121d84c291b0bb10f7cbdbd718c025e0cd1624fc8a4976935c634f84` |
+
+## basel_srp50
+
+| | |
+|---|---|
+| Nhan đề | *SRP50 — Liquidity monitoring metrics* (chương SRP50 trong Basel Framework, hiệu lực từ 15/12/2019) |
+| Tác giả | Basel Committee on Banking Supervision (BCBS) |
+| Xuất bản | Bank for International Settlements; PDF xuất từ Basel Framework trên www.bis.org ngày 29/11/2026 — © Bank for International Settlements 2026 |
+| Phân loại | Nguồn ngắn (`00_schema.md` §10) — 63 KB / 584 dòng, 1 file `.md`; không cần file trạng thái |
+| Nguồn file | File `.md` chuyển đổi từ PDF và chuẩn hóa ngày 2026-11-29 (báo cáo `Claude outputs/doi-chieu-2026-11-29-basel-framework-SRP50.md`), người dùng chép vào `01_sources/basel/Liquidity/` |
+| Tiến độ ingest | 2026-11-29: đã nạp trọn 50.1–50.92 (2 lượt) |
+
+Chương SRP50 cũng nằm trong `01_sources/basel/BaselFramework/BaselFramework.md` (d.18791 trở đi). Chú thích của wiki trỏ tới file `Liquidity/`. Bản `.md` thiếu Figure 1 (50.65, PDF không hiển thị hình); d.299 và d.390 có ghi chú của bản chuyển đổi, không phải lời của BCBS.
+
+| Đường dẫn | Bytes | Dòng | SHA-256 |
+|---|---|---|---|
+| `01_sources/basel/Liquidity/basel-framework-SRP50_normalized.md` | 64.461 | 584 | `7685d3fc41491db6f7e38409caa16a6d769bcbeb69208ebbdc8c2b3171df4ca4` |
+| `01_sources/basel/Liquidity/basel-framework-chapter-SRP-50-81531.pdf` | 187.398 | — | `b81d83e61126c4c8196e0ed3fa836750a39f3d0580f9b6a1fae91e349661f335` |
 
 ## vietnam_regulator
 

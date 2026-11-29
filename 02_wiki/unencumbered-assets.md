@@ -9,7 +9,7 @@ part_of: [hqla-operational-requirements]
 governs: [high-quality-liquid-assets-hqla]
 contrasts: [asset-encumbrance-and-subordination-of-unsecured-creditors]
 analogous: [collateral-rehypothecation-chains-amplify-cascading-settlement-delays-across-counterparties]
-related: [total-expected-cash-outflows]
+related: [total-expected-cash-outflows, available-unencumbered-assets-metric]
 ---
 
 Tài sản không bị ràng buộc (unencumbered assets) là tài sản không chịu hạn chế pháp lý, quy định, hợp đồng hay hạn chế nào khác đối với khả năng ngân hàng thanh lý, bán, chuyển nhượng hoặc chuyển giao nó (basel_lcr, LCR30, Operational requirements, 30.16, d.166).
@@ -30,4 +30,4 @@ Chuẩn mực nêu các trường hợp ở vùng ranh giới:
 
 6. Tài sản bảo đảm nhận từ giao dịch phái sinh, không bị tách riêng và được phép tái thế chấp, được tính nếu ngân hàng ghi một dòng tiền ra tương ứng trong [[total-expected-cash-outflows|tổng dòng ra dự kiến]] (basel_lcr, LCR30, Operational requirements, 30.25, d.196).
 
-Trường hợp 5 và 6 nối khái niệm này với [[collateral-rehypothecation-chains-amplify-cascading-settlement-delays-across-counterparties|chuỗi tái thế chấp tài sản bảo đảm]]: cùng một chứng khoán chỉ là thanh khoản của bên giữ được nó khi căng thẳng. Trang [[asset-encumbrance-and-subordination-of-unsecured-creditors]] xét mặt còn lại của ràng buộc tài sản, tức tác động lên chủ nợ không có bảo đảm.
+Trường hợp 5 và 6 nối khái niệm này với [[collateral-rehypothecation-chains-amplify-cascading-settlement-delays-across-counterparties|chuỗi tái thế chấp tài sản bảo đảm]]: cùng một chứng khoán chỉ là thanh khoản của bên giữ được nó khi căng thẳng. Trang [[asset-encumbrance-and-subordination-of-unsecured-creditors]] xét mặt còn lại của ràng buộc tài sản, tức tác động lên chủ nợ không có bảo đảm. Lượng tài sản không bị ràng buộc còn dùng được để vay được báo cáo cho cơ quan giám sát qua [[available-unencumbered-assets-metric|một chỉ tiêu riêng của SRP50]].

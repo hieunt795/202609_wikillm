@@ -931,10 +931,34 @@
 - [[consolidated-lcr-applies-home-parameters-except-host-rules-for-retail-and-small-business-deposits]] — tham số nước nhà, trừ tiền gửi bán lẻ và doanh nghiệp nhỏ theo nước sở tại; 3 trường hợp quay lại nước nhà
 - [[liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr]] — HQLA dư không chuyển được bị loại khỏi LCR hợp nhất
 - [[lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency]] — LCR báo cáo một đồng tiền, nhu cầu theo dõi theo từng đồng tiền trọng yếu
-- [[principles-for-sound-liquidity-risk-management-and-supervision]] — stub: bộ Sound Principles của Ủy ban Basel
-- [[intraday-liquidity]] — stub: thanh khoản trong ngày cho nghĩa vụ thanh toán và quyết toán; kịch bản LCR không phủ
+- [[principles-for-sound-liquidity-risk-management-and-supervision]] — Sound Principles (bcbs144): các nguyên tắc mà LCR và SRP50 dẫn chiếu
+- [[basel-liquidity-monitoring-metrics]] — SRP50: sáu nhóm chỉ tiêu giám sát thanh khoản, vai trò và trách nhiệm báo cáo
+- [[contractual-maturity-mismatch-profile]] — chênh lệch kỳ hạn theo hợp đồng: dải kỳ hạn và bốn giả định dòng tiền
+- [[contractual-maturity-data-exclude-behaviour-so-banks-run-their-own-going-concern-mismatch-analysis]] — số hợp đồng không có hành vi, ngân hàng tự phân tích và giải trình cách lấp khoảng thiếu
+- [[concentration-of-funding-metric]] — tập trung nguồn vốn theo đối tác, công cụ, đồng tiền và năm dải kỳ hạn
+- [[significant-funding-counterparty]] — đối tác tài trợ trọng yếu: hơn 1% tổng bảng cân đối
+- [[significant-funding-instrument]] — công cụ tài trợ trọng yếu: hơn 1% tổng bảng cân đối
+- [[concentration-of-funding-metrics-can-understate-risk-and-ignore-replacement-difficulty]] — giới hạn của chỉ tiêu: không rõ người nắm nợ, bầy đàn, khó thay thế
+- [[significant-currency]] — đồng tiền trọng yếu: ngưỡng 5% trên hai mẫu số khác nhau
+- [[available-unencumbered-assets-metric]] — tài sản chưa ràng buộc sẵn có: hai loại, haircut, giá trị tiền, nơi giữ
+- [[foreign-currency-lcr]] — LCR theo ngoại tệ: công thức, không có ngưỡng quốc tế
+- [[market-related-liquidity-monitoring-tools]] — chỉ báo thị trường ba cấp làm cảnh báo sớm
+- [[intraday-liquidity]] — thanh khoản trong ngày: định nghĩa Basel, ngày làm việc, rủi ro khi không trả đúng giờ
+- [[basel-intraday-liquidity-monitoring-tools]] — bảy công cụ SRP50, ba nhóm đối tượng, báo cáo hằng tháng
+- [[intraday-liquidity-sources-and-usage]] — nguồn tự có, tiền nhận về và năm loại sử dụng thanh khoản trong ngày
+- [[daily-maximum-intraday-liquidity-usage]] — A(i): vị thế ròng tích lũy âm lớn nhất trong ngày
+- [[available-intraday-liquidity-at-the-start-of-the-business-day]] — A(ii): thanh khoản đầu ngày, ba mức nhỏ nhất và cơ cấu nguồn
+- [[total-intraday-payments]] — A(iii): tổng tiền gửi đi và nhận về theo ngày
+- [[time-specific-obligations]] — A(iv): nghĩa vụ phải quyết toán đúng giờ và cách đo
+- [[payments-on-behalf-of-correspondent-banking-customers]] — B(i): giá trị ngân hàng đại lý trả thay khách
+- [[intraday-credit-lines-extended-to-customers]] — B(ii): hạn mức tín dụng trong ngày cấp cho khách và mức dùng đỉnh
+- [[intraday-throughput]] — C(i): tỷ lệ giá trị đã trả theo từng mốc giờ
+- [[intraday-liquidity-monitoring-is-reported-by-system-currency-and-legal-entity]] — cơ sở báo cáo: hệ thống, đại lý, đồng tiền, pháp nhân, nước nhà và sở tại
+- [[intraday-liquidity-stress-scenarios]] — bốn kịch bản căng thẳng trong ngày và chỉ tiêu cần xét
+- [[combining-intraday-monitoring-tools-reveals-a-banks-resilience-to-intraday-liquidity-shocks]] — năm cách ghép chỉ tiêu để đánh giá sức chịu đựng
+- [[large-value-payment-system-lvps]] — stub: hệ thống thanh toán giá trị lớn, RTGS
 - [[run-off-rate]] — stub: tỷ lệ run-off, phần của một khoản nợ mà LCR giả định bị rút trong 30 ngày căng thẳng
-- [[correspondent-banking]] — stub: ngân hàng đại lý, giữ tiền gửi của ngân hàng khác để quyết toán giao dịch ngoại tệ
+- [[correspondent-banking]] — ngân hàng đại lý: giữ tiền gửi để quyết toán; khoản trả nội bộ hóa và thanh khoản trong ngày
 - [[prime-brokerage]] — stub: gói dịch vụ bù trừ, lưu ký, tài trợ và cho vay chứng khoán cho quỹ phòng hộ
 - [[public-sector-entity-pse]] — stub: tổ chức khu vực công ngoài chính phủ trung ương và ngân hàng trung ương
 
@@ -1222,7 +1246,7 @@
 - [[tt50-binds-the-solo-vnd-equivalent-lcr-while-basel-applies-a-consolidated-ratio-in-one-reporting-currency]] — khác: cấp riêng lẻ và quy VNĐ so với hợp nhất và một đồng tiền chung
 - [[tt50-and-basel-hqla-operational-requirements-overlap-closely-except-for-the-periodic-monetisation-test]] — HQLA: mười điểm khớp, hai điểm khác (thử bán định kỳ, tài sản bị ràng buộc một phần)
 - [[tt50-hqla-tiers-differ-from-basel-on-vietnam-government-debt-covered-bonds-and-committed-facilities]] — cấu phần HQLA: hệ số trùng Basel; khác ở phép thử giá cấp 1, covered bond, hạn mức cam kết, nợ chính phủ trong nước
-- [[tt50-requires-intraday-liquidity-management-that-the-basel-lcr-stress-scenario-does-not-cover]] — thanh khoản trong ngày: Basel chỉ nhắc LCR không phủ, TT50 đặt yêu cầu quản lý có nội dung tối thiểu
+- [[tt50-sets-intraday-liquidity-duties-while-basel-srp50-sets-supervisory-measurement-tools]] — thanh khoản trong ngày: TT50 nặng về nghĩa vụ quản lý nội bộ, SRP50 nặng về đo lường để giám sát
 
 **Chế độ báo cáo tài chính của TCTD Việt Nam (QĐ 16/2007, VBHN 04/2022 — Chương I–III)**
 - [[decision-16-2007-qd-nhnn-financial-reporting-regime-for-credit-institutions]] — QĐ 16/2007/QĐ-NHNN qua VBHN 04/2022: ba lần sửa đổi (TT49/2014, TT22/2017, TT27/2021), ba chương, mốc áp dụng chậm 2008–2009, kiểm toán và lưu trữ dẫn chiếu luật chung
