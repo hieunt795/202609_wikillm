@@ -7,7 +7,7 @@ status: draft
 last_updated: 2026-11-17
 part_of: [circular-83-2025-tt-nhnn-internal-control-systems-of-banks]
 driven_by: [asset-liability-committee-alco]
-related: [funds-transfer-pricing-ftp-allocates-margins-and-centralizes-balance-sheet-risks, vietnamese-banks-may-measure-irrbb-by-delta-nii-or-delta-eve-alone-until-end-2027, three-lines-of-defence]
+related: [funds-transfer-pricing-ftp-allocates-margins-and-centralizes-balance-sheet-risks, vietnamese-banks-may-measure-irrbb-by-delta-nii-or-delta-eve-alone-until-end-2027, three-lines-of-defence, does-an-alm-unit-that-measures-irrbb-meet-tt83-independence-requirements]
 contrasts: [tt83-irrbb-is-measured-quarterly-by-an-independent-unit-and-per-currency-above-a-5-percent-share]
 ---
 
@@ -18,3 +18,5 @@ Nguyên tắc giá điều chuyển vốn nội bộ là phần quy định củ
 Với thanh khoản và IRRBB, TT83 chỉ giao cho bộ phận ALM việc kiểm soát tuân thủ hạn mức. Bộ phận quản lý rủi ro mới là nơi xây dựng và phân bổ hạn mức, theo dõi trạng thái rủi ro so với hạn mức để cảnh báo sớm, xây phương pháp đo lường và lập kịch bản kiểm tra sức chịu đựng (tt83_2025_sbv, Điều 25, khoản 5, d.773–793). Năm mảng quản lý thanh khoản ở Điều 46 (trong ngày, tài sản thanh khoản cao, nguồn vốn huy động, dòng tiền, nguồn thanh khoản) được giao cho ngân hàng nói chung, không giao đích danh cho bộ phận ALM (tt83_2025_sbv, Điều 46, khoản 2, d.1293–1305). TT83 cũng không xếp bộ phận ALM vào tuyến nào trong [[three-lines-of-defence|ba tuyến bảo vệ]] (tt83_2025_sbv, Điều 4, khoản 2, d.199–207). Riêng với IRRBB, [[tt83-irrbb-is-measured-quarterly-by-an-independent-unit-and-per-currency-above-a-5-percent-share|bộ phận đo lường IRRBB phải độc lập]] với bộ phận kinh doanh phát sinh rủi ro (tt83_2025_sbv, Điều 54, khoản 1, điểm b, d.1479).
 
 Quy định này chỉ áp cho ngân hàng thương mại. Ở chi nhánh ngân hàng nước ngoài, Tổng giám đốc thực hiện chức năng quản lý rủi ro theo quy định của ngân hàng mẹ, và TT83 không có khoản riêng về ALM (tt83_2025_sbv, Điều 25, khoản 7, d.803–811).
+
+Vì bộ phận này vừa định khung lãi suất, cấu trúc bảng cân đối vừa kiểm soát hạn mức IRRBB, việc nó có được đo IRRBB theo yêu cầu độc lập của Điều 54 hay không là một câu hỏi mở, ở trang [[does-an-alm-unit-that-measures-irrbb-meet-tt83-independence-requirements]].

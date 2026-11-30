@@ -2029,3 +2029,11 @@ Rà lại bảng cân đối MA/DMB (Box 5.1/5.2/5.5/5.6) và công thức số 
 
 ## [2026-11-30:20-33-45] repo | commit và push: SRP31 (phiên trước) và basel_irrbb_cd2026
 - Một commit gộp thay đổi chưa commit của phiên 2026-11-30 (SRP31 convert + ingest; 7 lượt basel_irrbb_cd2026; hai handoff; _open_items.md); push lên origin/main.
+
+## [2026-11-30:20-53-02] lint | 1375 trang
+- Báo cáo `Claude outputs/lint-2026-11-30-1375.md`: K7, C1, S4 (S1–S4), L4, R16, G2, I28; 0 lệch nguồn, 11 file chưa kê, 0 OCR thật.
+- Đã sửa K7, S1, S3 (stub `tier-1-capital`, `hedge-accounting`), L1–L4, R1–R8, I1–I28 (I17 merge so sánh 40.52; I21 bỏ 2 source id; I22 trang câu hỏi ALM/Điều 54; inbox trống, việc còn sống chuyển `_open_items.md`). Chưa duyệt: K1–K6, C1, S2, S4, R9–R16, G1.
+- --graph: +3 trang, +14 link, 0 link mất, 8 đổi loại (đúng các mã R); 0 cặp lệch còn lại.
+
+## [2026-11-30:20-54-07] repo | commit và push lượt lint 2026-11-30
+- Commit các sửa K7, S1, S3, L1–L4, R1–R8, I1–I28 cùng log, inbox, _open_items.md, ảnh chụp đồ thị; push lên origin/main.

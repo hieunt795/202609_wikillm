@@ -8,12 +8,12 @@ last_updated: 2026-11-30
 part_of: [basel-irrbb-principles]
 driven_by: [basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes]
 drives: [supervisors-require-weak-or-outlier-irrbb-banks-to-cut-exposure-raise-capital-or-improve-management]
-related: [economic-value-of-equity-eve-measures-net-present-value-of-banking-book-cash-flows]
+related: [economic-value-of-equity-eve-measures-net-present-value-of-banking-book-cash-flows, tier-1-capital]
 analogous: [supervisory-outlier-test-applies-six-interest-rate-shock-scenarios-against-tier-one-capital]
 contrasts: [irrbb-short-and-medium-term-earnings-indicators-supplement-the-outlier-test]
 ---
 
-Principle 12 của [[basel-irrbb-principles|SRP31]] bắt cơ quan giám sát công bố tiêu chí xác định ngân hàng ngoại lệ (outlier bank) theo các phép thử ngoại lệ hay phép thử trọng yếu (outlier/materiality test) mình dùng, và áp tối thiểu một phép thử so ΔEVE lớn nhất dưới [[basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes|sáu kịch bản sốc lãi suất chuẩn]] với 15% vốn cấp 1 (Tier 1) của ngân hàng (basel_srp31, SRP31, 31.82, d.356). ΔEVE ở đây tính theo đúng yêu cầu công bố thông tin của Principle 8, tức mức giảm [[economic-value-of-equity-eve-measures-net-present-value-of-banking-book-cash-flows|giá trị kinh tế của vốn chủ sở hữu]].
+Principle 12 của [[basel-irrbb-principles|SRP31]] bắt cơ quan giám sát công bố tiêu chí xác định ngân hàng ngoại lệ (outlier bank) theo các phép thử ngoại lệ hay phép thử trọng yếu (outlier/materiality test) mình dùng, và áp tối thiểu một phép thử so ΔEVE lớn nhất dưới [[basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes|sáu kịch bản sốc lãi suất chuẩn]] với 15% [[tier-1-capital|vốn cấp 1 (Tier 1)]] của ngân hàng (basel_srp31, SRP31, 31.82, d.356). ΔEVE ở đây tính theo đúng yêu cầu công bố thông tin của Principle 8, tức mức giảm [[economic-value-of-equity-eve-measures-net-present-value-of-banking-book-cash-flows|giá trị kinh tế của vốn chủ sở hữu]].
 
 Cơ quan giám sát có thể đặt thêm phép thử, miễn áp cùng một dạng cho cả nước (basel_srp31, SRP31, 31.83, d.358). Phép thử bổ sung có thể dùng thước đo vốn khác, như vốn cấp 1 thường (CET1) hay phần vốn vượt yêu cầu tối thiểu, hoặc đo IRRBB so với thu nhập. Ngưỡng của phép thử bổ sung phải ít nhất chặt bằng 15% vốn cấp 1. Ngân hàng bị xếp ngoại lệ theo tiêu chí của cơ quan giám sát được coi là có thể mang IRRBB quá mức và phải bị rà soát (basel_srp31, SRP31, 31.84, d.360); rà soát đó dẫn tới [[supervisors-require-weak-or-outlier-irrbb-banks-to-cut-exposure-raise-capital-or-improve-management|các hành động giám sát của Principle 12]].
 

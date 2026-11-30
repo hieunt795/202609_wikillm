@@ -890,6 +890,7 @@
 - [[interest-rates-decompose-into-five-components-split-between-irrbb-and-csrbb]] — SRP98.7–98.10: lãi suất phi rủi ro, chênh lệch kỳ hạn, thanh khoản, tín dụng chung, tín dụng riêng; phần nào thuộc IRRBB, phần nào thuộc CSRBB
 - [[bank-loan-rates-combine-a-funding-or-reference-rate-with-a-credit-margin]] — SRP98.8: lãi suất cho vay = lãi suất vốn (FTP) hoặc tham chiếu + biên vốn, cộng biên tín dụng; lệch giữa lãi suất vốn và tham chiếu là rủi ro cơ sở
 - [[amortised-cost-and-fair-value-accounting-determine-whether-economic-value-losses-reach-capital]] — SRP98.3–98.6, 98.16: giá gốc phân bổ và giá trị hợp lý, lỗ giá trị kinh tế không tự thành lỗ kế toán, rủi ro không đạt kế toán phòng ngừa
+- [[hedge-accounting]] — *(stub)* kế toán phòng ngừa; rủi ro phòng ngừa đạt hiệu quả kinh tế nhưng không đạt kế toán phòng ngừa (SRP98.16)
 - [[earnings-based-irrbb-measures-project-nii-over-one-to-three-years-from-a-going-concern-view]] — SRP98: NII 1–3 năm (tối đa 5), góc nhìn tiếp tục hoạt động, kịch bản cơ sở theo kế hoạch kinh doanh, mục tiêu cổ tức ổn định và chi phí vốn thấp
 - [[earnings-based-irrbb-measures-miss-losses-beyond-the-horizon-and-revaluation-of-available-for-sale-portfolios]] — SRP98.24, 98.65: bốn giả định dự phóng, bỏ qua rủi ro sau chân trời và vị thế cấu trúc, không thấy lỗ đánh giá lại AFS
 - [[banks-cannot-eliminate-economic-value-and-earnings-risk-at-the-same-time]] — ví dụ 100 USD vốn của SRP98, vị thế cấu trúc, kỳ hạn danh mục đối ứng là thoả hiệp giữa thu nhập và EVE
@@ -926,6 +927,7 @@
 - [[supervisors-collect-comparable-irrbb-information-and-may-request-eight-additional-items]] — Principle 10: thông tin so sánh được giữa các ngân hàng, tám loại thông tin bổ sung, báo cáo phục vụ giám sát từ xa
 - [[supervisors-assess-irrbb-management-against-eleven-factors-and-peer-banks]] — Principle 11: rà soát IMS và đầu ra, mười một yếu tố đánh giá, so sánh với nhóm tương đồng, chuyên gia và hợp tác xuyên biên giới
 - [[basel-outlier-test-compares-maximum-delta-eve-under-six-shocks-with-15-percent-of-tier-1-capital]] — Principle 12: phép thử ngoại lệ bắt buộc ΔEVE lớn nhất so với 15% vốn cấp 1, phép thử bổ sung ít nhất chặt bằng
+- [[tier-1-capital]] — *(stub)* vốn cấp 1, mẫu số của phép thử ngoại lệ ΔEVE 15% và tỷ số ΔNII/Tier 1
 - [[supervisors-require-weak-or-outlier-irrbb-banks-to-cut-exposure-raise-capital-or-improve-management]] — Principle 12: hai yếu tố đánh giá (ΔEVE, độ ổn định thu nhập), ΔNII quá mức, bốn hành động bắt buộc có thời hạn
 - [[basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes]] — sáu kịch bản sốc chuẩn, Table 2 hiện hành cho 21 đồng tiền (dữ liệu 1/2000–12/2023), sàn sau sốc không lớn hơn 0
 - [[basel-shock-sizes-are-the-99-9th-percentile-of-six-month-rate-changes-over-2000-2023]] — SRP98.66–98.70: chuỗi lãi suất hằng ngày chín kỳ hạn, thay đổi 6 tháng, bình quân theo kịch bản, phân vị 99,9; khác cách bình quân × 60/85/40% của TT83
@@ -1190,6 +1192,7 @@
 - [[tt83-annual-risk-report-repeats-one-template-per-risk-type-and-requires-stress-tests-for-four]] — Phụ lục II mục II: khung chung cho sáu loại rủi ro, stress test chỉ ở tín dụng, thị trường, thanh khoản, IRRBB; nội dung riêng của rủi ro hoạt động, thanh khoản, mô hình
 - [[tt83-annual-internal-audit-report-is-approved-by-the-supervisory-board-and-sent-within-60-days]] — Điều 9, Phụ lục IV: báo cáo kiểm toán nội bộ năm, Ban kiểm soát duyệt, hạn 60 ngày, báo cáo đột xuất 07 ngày làm việc; năm mục
 - [[tt83-alm-unit-runs-the-balance-sheet-funding-plans-ftp-and-pricing-and-polices-liquidity-and-irrbb-limits]] — Đ25.K3: bộ phận ALM quản lý bảng cân đối, kế hoạch vốn, nguyên tắc FTP, khung lãi suất và khung giá, kiểm soát tuân thủ hạn mức thanh khoản, IRRBB, RWA_IRRBB
+- [[does-an-alm-unit-that-measures-irrbb-meet-tt83-independence-requirements]] — câu hỏi mở: Đ54.K1.b đòi bộ phận đo IRRBB độc lập, Đ25.K3 giao ALM quản lý bảng cân đối và kiểm soát hạn mức, Đ4.K2 không xếp ALM vào tuyến nào
 - [[asset-liability-committee-alco]] — Hội đồng ALCO: tham mưu Tổng giám đốc về ALM, chủ tịch là Tổng giám đốc hoặc người điều hành khác, họp ít nhất hằng quý; đối chiếu Hội đồng rủi ro, Hội đồng quản lý vốn
 - [[three-lines-of-defence]] — ba tuyến bảo vệ theo Đ4.K2: bộ phận tạo rủi ro, tuân thủ và quản lý rủi ro, kiểm toán nội bộ
 - [[tt83-risk-limits-are-set-by-the-ceo-reviewed-annually-and-the-stricter-limit-applies]] — Điều 20: Tổng giám đốc ban hành hạn mức, năm yêu cầu (hạn mức cho mỗi rủi ro trọng yếu, khớp khẩu vị rủi ro và RWA phân bổ), rà soát hằng năm, nới lỏng báo cáo sau, áp hạn mức thận trọng hơn

@@ -5,7 +5,6 @@ tags: [lcr, basel-iii, liquidity-regulation, stress-testing]
 sources: [basel_lcr]
 status: draft
 last_updated: 2026-10-13
-part_of: [liquidity-coverage-ratio-lcr]
 governs: [liquidity-coverage-ratio-lcr, total-net-cash-outflows]
 drives: [lcr-is-a-minimum-that-banks-supplement-with-longer-horizon-internal-liquidity-stress-tests]
 driven_by: [mechanics-of-liquidity-crises-and-feedback-loops]

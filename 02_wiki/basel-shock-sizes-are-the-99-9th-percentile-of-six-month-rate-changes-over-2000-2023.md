@@ -5,8 +5,7 @@ tags: [basel, irrbb, interest-rate-shocks, calibration, formula]
 sources: [basel_irrbb_cd2026]
 status: draft
 last_updated: 2026-11-30
-drives: [basel-shock-sizes-are-floored-at-100-bp-capped-at-400-500-300-bp-and-rounded-to-25-bp]
-part_of: [basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes]
+drives: [basel-shock-sizes-are-floored-at-100-bp-capped-at-400-500-300-bp-and-rounded-to-25-bp, basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes]
 contrasts: [tt83-shock-sizes-come-from-a-currency-table-or-a-16-year-average-rate-scaled-by-60-85-and-40-percent]
 related: [current-basel-shock-table-calibrated-on-2000-2023-differs-from-the-2019-table-for-most-currencies, irrbb-stress-testing-uses-severe-plausible-scenarios-and-reverse-stress-tests]
 ---

@@ -6,9 +6,9 @@ sources: [basel_irrbb_cd2026]
 status: draft
 last_updated: 2026-11-30
 driven_by: [basel-shock-sizes-are-the-99-9th-percentile-of-six-month-rate-changes-over-2000-2023]
-part_of: [basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes]
 analogous: [tt83-shock-sizes-come-from-a-currency-table-or-a-16-year-average-rate-scaled-by-60-85-and-40-percent, maturity-dependent-linear-rate-floor-bounds-post-shock-yield-curves-under-irrbb]
 related: [current-basel-shock-table-calibrated-on-2000-2023-differs-from-the-2019-table-for-most-currencies, irrbb-model-validation-assesses-shock-floors-discount-curves-option-scenarios-overlays-and-recalibration-needs]
+drives: [basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes]
 ---
 
 Theo SRP98 hiện hành, cỡ cú sốc thô $S_{i,c}$ tính từ [[basel-shock-sizes-are-the-99-9th-percentile-of-six-month-rate-changes-over-2000-2023|phân vị 99,9 của thay đổi lãi suất 6 tháng]] bị chặn dưới ở 100 bp và chặn trên ở 400 bp cho cú sốc song song, 500 bp cho cú sốc ngắn hạn và 300 bp cho cú sốc dài hạn, rồi làm tròn tới bội số gần nhất của 25 bp (basel_irrbb_cd2026, SRP98, Derivation of the interest rate shocks, 98.71–98.72, d.1310–1316). BCBS nêu hai lý do cho sàn và trần: bảo đảm mức thận trọng tối thiểu và giữ sân chơi bình đẳng giữa các nước. Bước 5 viết thành công thức:

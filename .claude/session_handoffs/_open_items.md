@@ -43,6 +43,12 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `supervisory-remedial-actions-for-liquidity-weaknesses-…` | chưa so bước leo thang của Basel (đoạn 143) với TT50 Điều 15; kiểm TT50 trước khi viết câu so sánh | bcbs144 d.624; TT50 d.555
 - Trang so sánh TT50–SRP50 | kết luận "TT50 không định nghĩa chỉ tiêu, không nêu báo cáo trong ngày" mới đối chiếu khoản 6 Điều 14, chưa rà phần khác của TT50 | TT50 d.493–521
 
+- `tt50-binds-the-solo-vnd-equivalent-lcr-…` | so TT50 Đ14.K4 (đồng tiền trọng yếu, khả năng hoán đổi khi căng thẳng) với LCR30 30.27; chuyển từ `_inbox.md` lint 2026-11-30 | TT50 Đ14
+- Trang so sánh TT50–SRP50 / bcbs144 | so TT50 Đ14 khoản 5b (hạn mức mùa cao điểm) và khoản 7 (quản lý tài sản bảo đảm) với bcbs144; chuyển từ `_inbox.md` | TT50 Đ14
+- Trang dòng ra, dòng vào TT50 | so hệ số run-off, inflow (gồm trần 75% Điều 21, phái sinh, cam kết ngoại bảng, "other contractual obligations") với Basel LCR40 cụm A; tạo trang analysis; chuyển từ `_inbox.md` | `basel_lcr` d.701–1185
+- `contractual-disbursement-obligations-…-in-tt50` | khoản 2.2 mục V Phần B: tổng dòng vào là số gộp hay sau hệ số thu tiền; Phần C không trả lời | TT50 Phụ lục I
+- `net-stable-funding-ratio-nsfr` | bổ sung công thức NSFR, định nghĩa ASF, RSF; dòng A.3 ô dưới 6 tháng để trống trong bảng RSF, xem lại cùng Điều 24 | TT50 Phụ lục II
+
 ## C. Ingest
 
 - `19_VBHN_NHNN_2026_He_thong_tai_khoan_ke_toan.pdf` | đăng ký manifest và ingest để có tên tài khoản cho node B02, B03; có dòng TK 486 ở `_inbox.md` | `01_sources/vietnam-regulator/accounting/`
