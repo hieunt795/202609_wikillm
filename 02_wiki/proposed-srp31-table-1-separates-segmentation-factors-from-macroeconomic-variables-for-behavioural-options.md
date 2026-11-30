@@ -1,0 +1,21 @@
+---
+title: proposed-srp31-table-1-separates-segmentation-factors-from-macroeconomic-variables-for-behavioural-options
+type: concept
+tags: [basel, irrbb, behavioral-modeling, segmentation, prepayment, non-maturity-deposits, pillar-2]
+sources: [basel_irrbb_cd2026]
+status: draft
+last_updated: 2026-11-30
+part_of: [basel-irrbb-additional-pillar-2-guidance-consultation-2026]
+governs: [irrbb-behavioural-optionality-in-four-retail-products-drives-key-modelling-assumptions]
+related: [irrbb-behavioural-models-use-time-series-covering-at-least-one-full-rate-cycle, nmd-models-need-empirical-depositor-segmentation-beyond-standardised-caps, deposit-beta, mortgage-prepayments-combine-demographic-attrition-economic-refinancing-and-burn-out-effects]
+---
+
+Bản tham vấn [[basel-irrbb-additional-pillar-2-guidance-consultation-2026|Pillar 2 bổ sung về IRRBB của BCBS năm 2026]] đề xuất thay Table 1 của SRP31 bằng một bảng mới, trong đó yếu tố ảnh hưởng tới mỗi quyền chọn hành vi được chia thành hai nhóm: yếu tố phân khúc (đặc điểm sản phẩm và đặc điểm khách hàng) và biến vĩ mô cùng biến khác (basel_irrbb_cd2026, SRP31, Principle 5, Table 1, d.375–388). Bảng cũ, liệt kê chung mọi chiều trong một ô cho mỗi sản phẩm, bị đề xuất xoá (basel_irrbb_cd2026, SRP31, Principle 5, Table 1, d.362–371). Nội dung bảng cũ nằm ở trang [[irrbb-behavioural-optionality-in-four-retail-products-drives-key-modelling-assumptions]]. Đề xuất chưa có hiệu lực.
+
+Cách chia này đi cùng hai đề xuất khác. Đoạn 31.43 được sửa để yêu cầu phân khúc thận trọng khi mô hình hoá và gọi Table 1 là ví dụ về dữ liệu đầu vào và cấu phần của mô hình (basel_irrbb_cd2026, SRP31, Principle 5, 31.43, d.360). Ở SRP98, ngân hàng xét yếu tố phân khúc và biến vĩ mô với [[irrbb-behavioural-models-use-time-series-covering-at-least-one-full-rate-cycle|chuỗi thời gian phù hợp]] (basel_irrbb_cd2026, SRP98, Key considerations and assumptions, 98.38, d.1166). Nhóm phân khúc quyết định chia khách hàng và sản phẩm thành phân khúc nào. Nhóm vĩ mô quyết định hành vi của mỗi phân khúc thay đổi ra sao khi điều kiện kinh tế thay đổi.
+
+Với khoản vay lãi suất cố định có rủi ro trả trước, yếu tố phân khúc gồm loại khoản vay (thế chấp nhà ở hay thương mại, tiêu dùng hay doanh nghiệp), kỳ hạn gốc và kỳ hạn còn lại, cấu trúc phí trả trước, quy mô khoản vay, thời gian đã vay, loại đối tác (bán lẻ hay bán buôn), tỷ lệ cho vay trên giá trị tài sản và vị trí địa lý (basel_irrbb_cd2026, SRP31, Principle 5, Table 1, d.381–382). Biến vĩ mô gồm chênh lệch giữa lãi suất hợp đồng và lãi suất thị trường hiện tại, thất nghiệp, chỉ số chứng khoán, GDP, lạm phát và giá nhà. Chênh lệch lãi suất là biến mới so với bảng cũ, và là động cơ tái cấp vốn ở trang [[mortgage-prepayments-combine-demographic-attrition-economic-refinancing-and-burn-out-effects]].
+
+Với cam kết cho vay lãi suất cố định, bảng mới thêm kênh phân phối (trực tiếp hay qua môi giới) và quy mô khoản vay cơ sở; biến vĩ mô là điều kiện thị trường, kể cả lãi suất, tác động lên động cơ rút vốn của người vay (basel_irrbb_cd2026, SRP31, Principle 5, Table 1, d.383–384). Với tiền gửi có kỳ hạn, bảng mới thêm quy mô và cấu trúc phí rút trước hạn, và tách đặc điểm người gửi thành loại đối tác (bán lẻ hay bán buôn) và vị trí địa lý; biến vĩ mô thêm chi phí cơ hội giữa lãi suất đã khoá và lãi suất thị trường hiện tại (basel_irrbb_cd2026, SRP31, Principle 5, Table 1, d.385–386).
+
+Hàng NMD thay đổi nhiều nhất (basel_irrbb_cd2026, SRP31, Principle 5, Table 1, d.387–388). Đặc điểm sản phẩm gồm phân loại số dư ổn định hay không ổn định, tài khoản giao dịch hay phi giao dịch, có trả lãi hay không, số dư, đồng tiền, phạm vi bảo hiểm tiền gửi và việc khách hàng dùng sản phẩm chéo. Đặc điểm người gửi gồm loại đối tác, vị trí địa lý, ngành, mức độ dùng kênh số và đặc điểm nhân khẩu học khác. Biến vĩ mô gồm độ phản ứng với lãi suất thị trường, mặt bằng lãi suất, mức truyền dẫn lãi suất ([[deposit-beta]]) với thời điểm và tính bất đối xứng của nó qua chu kỳ, độ nhạy theo chiều, độ lớn và tốc độ thay đổi lãi suất, môi trường cạnh tranh và vị thế thị trường. Phạm vi bảo hiểm tiền gửi và mức độ dùng kênh số là hai yếu tố không có trong bảng cũ. Cách dùng các yếu tố này khi phân khúc NMD nằm ở trang [[nmd-models-need-empirical-depositor-segmentation-beyond-standardised-caps]].

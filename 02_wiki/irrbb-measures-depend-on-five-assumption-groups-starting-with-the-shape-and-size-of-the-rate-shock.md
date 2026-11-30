@@ -1,0 +1,19 @@
+---
+title: irrbb-measures-depend-on-five-assumption-groups-starting-with-the-shape-and-size-of-the-rate-shock
+type: concept
+tags: [basel, irrbb, assumptions, interest-rate-shocks, scenario-design]
+sources: [basel_irrbb_cd2026]
+status: draft
+last_updated: 2026-11-30
+has_part: [own-equity-is-assigned-a-behavioural-investment-term-like-non-maturity-deposits, amortised-cost-and-fair-value-accounting-determine-whether-economic-value-losses-reach-capital, automatic-options-are-valued-on-rational-exercise-while-behavioural-options-need-behavioural-assumptions, core-deposits-are-matched-with-a-fixed-rate-asset-book-whose-maturity-trades-earnings-stability-against-eve-risk]
+analogous: [irrbb-behavioural-optionality-in-four-retail-products-drives-key-modelling-assumptions]
+related: [interest-rate-basis-risk-arises-from-imperfect-correlation-between-benchmarks, basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes, irrbb-stress-testing-uses-severe-plausible-scenarios-and-reverse-stress-tests]
+---
+
+Theo SRP98 của Basel Framework, cả thước đo giá trị kinh tế lẫn thước đo thu nhập của IRRBB chịu tác động lớn của năm nhóm giả định: dải cú sốc vào mức, độ dốc và hình dạng đường cong lợi suất cùng các kịch bản căng thẳng kinh tế tương ứng; kỳ vọng về việc ngân hàng và khách hàng thực hiện quyền chọn; cách xử lý số dư và dòng lãi của tiền gửi không kỳ hạn (NMD); kỳ đầu tư ngầm mà ngân hàng tự xác định cho vốn chủ sở hữu; và hệ quả của thông lệ kế toán đã chọn (basel_irrbb_cd2026, SRP98, Key considerations and assumptions, 98.36, d.1150–1160). Lời này nằm trong phần SRP98 hiện hành.
+
+Danh sách của SRP98 dài hơn danh sách bốn nhóm ở Principle 5 của SRP31, trang [[irrbb-behavioural-optionality-in-four-retail-products-drives-key-modelling-assumptions]], đúng một nhóm: thiết kế cú sốc lãi suất. Ba nhóm còn lại của SRP31 tương ứng với quyền chọn, NMD và kế toán; nhóm vốn chủ sở hữu ở SRP31 nói về cách xử lý vốn trong thước đo giá trị kinh tế, còn SRP98 nói về kỳ đầu tư của vốn. Từng nhóm có trang riêng: [[automatic-options-are-valued-on-rational-exercise-while-behavioural-options-need-behavioural-assumptions|quyền chọn tự động và hành vi]], [[core-deposits-are-matched-with-a-fixed-rate-asset-book-whose-maturity-trades-earnings-stability-against-eve-risk|tiền gửi lõi và sổ tài sản đối ứng]], [[own-equity-is-assigned-a-behavioural-investment-term-like-non-maturity-deposits|kỳ đầu tư hành vi của vốn]], và [[amortised-cost-and-fair-value-accounting-determine-whether-economic-value-losses-reach-capital|giá gốc phân bổ so với giá trị hợp lý]].
+
+Về nhóm đầu, SRP98 giải thích vì sao thiết kế cú sốc là giả định (basel_irrbb_cd2026, SRP98, Key considerations and assumptions, 98.37, d.1162). Để ra một ước lượng định lượng của IRRBB, phải giả định một cú sốc vào mức lãi suất hiện tại, từ đó tính được thay đổi giá trị kinh tế hoặc thu nhập và cuối cùng là tác động lên vốn. Cỡ và hình dạng cú sốc quyết định kết quả đo, nên có thể cần một dải cú sốc để thấy hết các mặt của IRRBB. Ví dụ của SRP98: cú sốc chỉ dịch song song mọi đường cong cùng một mức sẽ không bắt được [[interest-rate-basis-risk-arises-from-imperfect-correlation-between-benchmarks|rủi ro cơ sở]]. Thiết kế kịch bản thay đổi lãi suất vừa sát hoạt động kinh doanh vừa đủ căng thẳng là một yếu tố then chốt của quản lý IRRBB.
+
+Basel xử lý nhóm giả định này theo hai tầng. Tầng chuẩn là [[basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes|sáu kịch bản sốc chuẩn]] với cỡ cú sốc riêng từng đồng tiền, gồm cả kịch bản xoay để bắt rủi ro phi song song. Tầng nội bộ là kịch bản do ngân hàng tự dựng trong [[irrbb-stress-testing-uses-severe-plausible-scenarios-and-reverse-stress-tests|khung stress test IRRBB]], nơi SRP31 yêu cầu kịch bản đủ rộng để bắt cả rủi ro cơ sở và rủi ro quyền chọn.

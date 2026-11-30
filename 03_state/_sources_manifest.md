@@ -36,6 +36,7 @@ Xuất xứ và checksum của các nguồn trong `01_sources/`.
 | `basel_srp50` | `basel/Liquidity/` | Nguồn ngắn | — |
 | `basel_bcbs144` | `basel/Liquidity/` | Nguồn dài | `03_state/basel_bcbs144.md` |
 | `basel_irrbb_cd2026` | `basel/IRRBB/` | Nguồn dài | `03_state/basel_irrbb_cd2026.md` |
+| `basel_srp31` | `basel/IRRBB/` | Nguồn ngắn | — |
 | `vietnam_regulator` | `vietnam-regulator/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `tt50_2026_sbv` | `vietnam-regulator/alm/TT50_2026_SBV/` | Nguồn dài | `03_state/tt50_2026_sbv.md` |
 | `tt83_2025_sbv` | `vietnam-regulator/alm/TT83_2025_SBV/` | Nguồn dài | `03_state/tt83_2025_sbv.md` |
@@ -464,12 +465,30 @@ Cùng thư mục với `basel_srp50`. Mỗi đoạn văn của bản `.md` nằm
 | Nguồn file | File `.md` chuyển đổi từ PDF và chuẩn hóa ngày 2026-11-29 (báo cáo `Claude outputs/doi-chieu-2026-11-29-irrbb-pillar2-cd.md`), người dùng chép vào `01_sources/basel/IRRBB/` |
 | Tiến độ ingest | `03_state/basel_irrbb_cd2026.md` |
 
-Bản tham vấn, chưa có hiệu lực. Trong Annex, chữ `<ins>…</ins>` là đề xuất thêm, `<del>…</del>` là đề xuất xoá, chữ không đánh dấu là lời SRP31/SRP98 hiện hành. Công thức chép sang LaTeX theo ảnh trang; d.1–7 là khối header và d.1014 là ghi chú mô tả sơ đồ 98.10 của bản chuyển đổi, không phải lời của BCBS. Chuẩn gốc d368 (2016) nằm ở `basel/IRRBB-d368/`; SRP31 hiện hành nằm trong `basel/BaselFramework/BaselFramework.md`. `basel/IRRBB/basel-framework-chapter-SRP-31-81533.pdf` cùng thư mục chưa kê.
+Bản tham vấn, chưa có hiệu lực. Trong Annex, chữ `<ins>…</ins>` là đề xuất thêm, `<del>…</del>` là đề xuất xoá, chữ không đánh dấu là lời SRP31/SRP98 hiện hành. Công thức chép sang LaTeX theo ảnh trang; d.1–7 là khối header và d.1014 là ghi chú mô tả sơ đồ 98.10 của bản chuyển đổi, không phải lời của BCBS. Chuẩn gốc d368 (2016) nằm ở `basel/IRRBB-d368/`; SRP31 hiện hành nằm trong `basel/BaselFramework/BaselFramework.md`. `basel/IRRBB/basel-framework-chapter-SRP-31-81533.pdf` cùng thư mục đã kê dưới `basel_srp31` (2026-11-30).
 
 | Đường dẫn | Bytes | Dòng | SHA-256 |
 |---|---|---|---|
 | `01_sources/basel/IRRBB/irrbb-pillar2-guidance-cd2026_normalized.md` | 181.105 | 1.396 | `a1666377f21341750ce75b68f7da78e8cc6bd07e187b13f5cd6b171ee7765091` |
 | `01_sources/basel/IRRBB/interest-rate-risk-banking-book-additional-pillar-2-guidance_0.pdf` | 770.642 | — | `5fcc0bcb79a484ae9a3163be32c9de2a5c27eda7b7177fc2e1285c324d57f3a3` |
+
+## basel_srp31
+
+| | |
+|---|---|
+| Nhan đề | *SRP31 — Interest rate risk in the banking book* (chương SRP31 trong Basel Framework, hiệu lực từ 15/12/2019): 12 nguyên tắc về IRRBB, sáu kịch bản sốc lãi suất chuẩn và khung chuẩn hoá đo ΔEVE |
+| Tác giả | Basel Committee on Banking Supervision (BCBS) |
+| Xuất bản | Bank for International Settlements; PDF xuất từ Basel Framework trên www.bis.org ngày 29/11/2026 — © Bank for International Settlements 2026 |
+| Phân loại | Nguồn ngắn (`00_schema.md` §10) — 90 KB / 671 dòng, 1 file `.md`; không cần file trạng thái |
+| Nguồn file | File `.md` chuyển đổi từ PDF và chuẩn hóa ngày 2026-11-30 (báo cáo `Claude outputs/doi-chieu-2026-11-30-basel-framework-SRP31.md`), người dùng chép vào `01_sources/basel/IRRBB/` |
+| Tiến độ ingest | 2026-11-30: đã nạp trọn 31.1–31.129 (4 lượt) |
+
+Chương SRP31 cũng nằm trong `01_sources/basel/BaselFramework/BaselFramework.md` (d.17609–18229), và lời SRP31 hiện hành có trong Annex của `basel_irrbb_cd2026` với số đoạn khác. Chú thích của wiki trỏ tới file này. Mỗi đoạn đánh số nằm trên một dòng; chú thích ghi `(basel_srp31, SRP31, <số đoạn>, d.<dòng>)`. Công thức là ảnh trong PDF, chép sang LaTeX theo ảnh trang; d.3–8 là khối header của bản chuyển đổi.
+
+| Đường dẫn | Bytes | Dòng | SHA-256 |
+|---|---|---|---|
+| `01_sources/basel/IRRBB/basel-framework-SRP31_normalized.md` | 91.730 | 671 | `5993f63c54e5810dc603a7fd061369311999cd6f0fefcf82689bef8dfda2d09c` |
+| `01_sources/basel/IRRBB/basel-framework-chapter-SRP-31-81533.pdf` | 351.737 | — | `883adc588b5f9613437247dc577c47618eabdc0ce8834389b931eb03a7978999` |
 
 ## vietnam_regulator
 

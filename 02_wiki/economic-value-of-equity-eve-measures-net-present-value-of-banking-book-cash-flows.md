@@ -2,15 +2,16 @@
 title: economic-value-of-equity-eve-measures-net-present-value-of-banking-book-cash-flows
 type: concept
 tags: [alm, irrbb, eve, valuation, discount-rate]
-sources: [tata_bank_alm]
+sources: [tata_bank_alm, basel_irrbb_cd2026]
 status: stable
-last_updated: 2026-10-12
+last_updated: 2026-11-30
 reviewed: 2026-10-12
 reviewed_by: model
 governs: [interest-rate-risk-in-the-banking-book-irrbb]
 governed_by: [repricing-gap-analysis-allocates-cash-flows-into-time-bands-by-next-reset-date, duration-gap-analysis-quantifies-balance-sheet-mismatch-scaled-by-asset-base, supervisory-outlier-test-applies-six-interest-rate-shock-scenarios-against-tier-one-capital]
 contrasts: [held-to-maturity-gaap-accounting-masks-unrealized-economic-value-losses-in-banking-books]
-related: [economic-value-and-earnings-perspectives-complement-each-other-in-alm, silicon-valley-bank-collapse-epitomizes-unhedged-duration-mismatches-and-uninsured-deposit-runs]
+related: [economic-value-and-earnings-perspectives-complement-each-other-in-alm, silicon-valley-bank-collapse-epitomizes-unhedged-duration-mismatches-and-uninsured-deposit-runs, earnings-adjusted-economic-value-includes-equity-at-the-term-of-the-assets-it-funds, economic-value-at-risk-evar]
+driven_by: [measuring-the-economic-value-of-a-whole-banking-book-gives-way-to-the-change-in-npv-of-its-relevant-items]
 ---
 
 Giá trị kinh tế của vốn chủ sở hữu (Economic Value of Equity — EVE) là thước đo định lượng dài hạn cốt lõi trong quản trị [[interest-rate-risk-in-the-banking-book-irrbb]], phản ánh giá trị hiện tại ròng ($NPV$) của toàn bộ các dòng tiền kỳ vọng phát sinh từ các công cụ tài chính nhạy cảm với lãi suất thuộc sổ ngân hàng cho đến khi tất toán hoàn toàn (*run-off*) (tata_bank_alm, Ch.2, Economic Value Measures, d.818–822). Giá trị kinh tế ($EV$) của một vị thế nội bảng hoặc ngoại bảng có thể khác giá trị ghi sổ kế toán (accounting value); ví dụ, một khoản cho vay có thể được ghi nhận theo mệnh giá 100% trên bảng cân đối kế toán nhưng lại sở hữu giá trị kinh tế cao hơn nếu lãi suất danh nghĩa ký kết cao hơn mặt bằng lãi suất chiết khấu thị trường hiện hành (tata_bank_alm, Ch.2, Economic Value Measures, d.824).
@@ -22,3 +23,7 @@ Giá trị kinh tế của từng công cụ đơn lẻ được tính toán d�
 Mức thay đổi $\Delta EVE$ trước một thay đổi lãi suất cho trước được ước lượng qua [[repricing-gap-analysis-allocates-cash-flows-into-time-bands-by-next-reset-date]] hoặc [[duration-gap-analysis-quantifies-balance-sheet-mismatch-scaled-by-asset-base]]. Kết hợp với góc nhìn thu nhập theo [[economic-value-and-earnings-perspectives-complement-each-other-in-alm]], biến thiên $\Delta EVE$ được giám sát chặt chẽ nhằm bảo đảm không làm xói mòn quá 15% vốn cấp 1 (Tier 1) trong khuôn khổ [[supervisory-outlier-test-applies-six-interest-rate-shock-scenarios-against-tier-one-capital]] (tata_bank_alm, Ch.2, Economic Value of Equity, d.843–848).
 
 Sự phân kỳ sống còn giữa giá trị kinh tế EVE và giá trị sổ sách kế toán đã được bộc lộ trong vụ sụp đổ [[silicon-valley-bank-collapse-epitomizes-unhedged-duration-mismatches-and-uninsured-deposit-runs]]: trong khi chuẩn mực kế toán ghi nhận danh mục 95 tỷ USD theo giá gốc phân bổ giúp che giấu khoản lỗ 15,2 tỷ USD theo [[held-to-maturity-gaap-accounting-masks-unrealized-economic-value-losses-in-banking-books]], góc nhìn giá trị kinh tế EVE định giá theo giá thị trường cho thấy toàn bộ 12 tỷ USD vốn tự có của ngân hàng đã bị xóa sổ hoàn toàn từ cuối năm 2022 trước khi cuộc tháo chạy tiền gửi chính thức diễn ra (tata_bank_alm, Ch.4, 4.3.1 At a Glance: GAAP vs. Non-GAAP, d.2587–2591).
+
+Chương SRP98 hiện hành của Basel định nghĩa EVE theo cùng cách loại vốn: EVE đo thay đổi lý thuyết của giá trị hiện tại ròng của bảng cân đối không tính vốn chủ sở hữu, nên cho thấy thay đổi giá trị vốn do cú sốc lãi suất (basel_irrbb_cd2026, SRP98, Quantifying IRRBB: economic value, 98.55–98.56, d.1246–1252). Giá trị vốn dưới các kịch bản căng thẳng được so với giá trị dưới kịch bản cơ sở; mọi dòng tiền nhạy lãi suất trong và ngoài bảng của sổ ngân hàng có thể được đưa vào, và không có giả định nào về độ nhạy lãi suất của vốn. Biến thể đưa vốn vào với kỳ hạn của tài sản nó tài trợ là [[earnings-adjusted-economic-value-includes-equity-at-the-term-of-the-assets-it-funds|giá trị kinh tế điều chỉnh theo thu nhập]].
+
+Độ chính xác của EVE phụ thuộc rất nhiều vào độ chính xác của dòng tiền và lãi suất chiết khấu, và dòng tiền kỳ vọng phải tính tới khả năng quy mô, thời điểm thay đổi giữa các kịch bản theo hành vi khách hàng (basel_irrbb_cd2026, SRP98, Quantifying IRRBB: economic value, 98.57, d.1254). Tuỳ thiết kế, EVE bắt được mọi loại độ nhạy lãi suất (basel_irrbb_cd2026, SRP98, Quantifying IRRBB: economic value, 98.58–98.59, d.1256–1258). Rủi ro chênh lệch song song và phi song song được bắt tuỳ đường cong dùng trong kịch bản; quyền chọn tự động thường được định giá lại đầy đủ dưới mỗi kịch bản; quyền chọn hành vi được bắt khi kịch bản dùng giả định hành vi căng thẳng; rủi ro cơ sở được đo bằng kịch bản cho các lãi suất cơ sở mà ngân hàng nhạy cảm tách nhau ra. Lý do ngân hàng đo thay đổi EVE thay vì giá trị tổng của sổ nằm ở trang [[measuring-the-economic-value-of-a-whole-banking-book-gives-way-to-the-change-in-npv-of-its-relevant-items]], và [[economic-value-at-risk-evar|EVaR]] là một kỹ thuật thay thế dựa trên phân phối.

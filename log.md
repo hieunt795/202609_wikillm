@@ -1972,3 +1972,60 @@ Rà lại bảng cân đối MA/DMB (Box 5.1/5.2/5.5/5.6) và công thức số 
 ## [2026-11-29:20-55-57] review | 2 trang
 - Đạt không sửa claim: time-specific-obligations.
 - Đạt sau sửa: liquidity-cushion (câu "TT50 chép lại" → trùng ý, không dẫn Basel; câu LCR định lượng đệm ghi là nhận xét liên văn bản; bỏ câu "không theo một tỷ lệ chung" không có nguồn; thêm chú thích d.101 cho định nghĩa). Mục _inbox.md 2026-11-29 về liquidity-cushion đã xử lý, chờ lint xoá.
+
+## [2026-11-30:18-31-38] ingest | basel_srp31 định nghĩa, 12 nguyên tắc, Principle 1–4 (31.1–31.38)
+- Đăng ký nguồn ngắn basel_srp31; tạo 6 trang (basel-irrbb-principles, quản trị, kiểm soát nội bộ, hạn mức, IMS bốn loại kịch bản, stress test IRRBB); merge 9 trang (IRRBB, gap, basis, option, CSRBB, ALCO, risk-appetite, EV/thu nhập, ba góc nhìn bảng cân đối).
+- --graph: +6 trang, +52 link, 0 link mất; nhóm index mới "Nguyên tắc IRRBB của Basel (SRP31)"; điểm nối duy nhất icaap sang nhóm ICAAP TT83.
+- Còn lại: Principle 5–9, Principle 10–12, kịch bản sốc chuẩn, khung chuẩn hoá (31.39–31.129), 3 lượt.
+
+## [2026-11-30:18-37-32] ingest | basel_srp31 Principle 5–9 (31.39–31.70)
+- Tạo 6 trang (quyền chọn hành vi bốn sản phẩm và Table 1, kiểm tra và rà soát giả định, đo lường nhiều phương pháp và dữ liệu, kiểm định mô hình IRRBB, báo cáo cho hội đồng quản trị, vốn IRRBB trong ICAAP); merge 4 trang (IMS: 31.43 đa tiền tệ; model-risk; icaap; basel-irrbb-principles thêm link).
+- --graph: +6 trang, +94 link, 0 link mất; basel-irrbb-principles lên hạng 191 → 102; điểm nối duy nhất sang nhóm Tiền gửi và mô hình hành vi, và sang nhóm ABS/RMBS.
+- Còn lại: Principle 10–12, kịch bản sốc chuẩn (31.71–31.93), khung chuẩn hoá (31.94–31.129), 2 lượt.
+
+## [2026-11-30:18-42-18] ingest | basel_srp31 Principle 10–12, kịch bản sốc chuẩn (31.71–31.93)
+- Tạo 6 trang (thu thập thông tin giám sát, đánh giá 11 yếu tố, phép thử ngoại lệ 15% Tier 1, hành động giám sát, sáu kịch bản và Table 2, công thức sốc); chèn link ở basel-irrbb-principles và trang IMS.
+- ⚠️ Conflict mới: IDR dài hạn 300 bp (SRP31 Table 2) vs 350 bp (TT83 Bảng 5), ghi ở trang sáu kịch bản sốc. --graph: +6 trang, +132 link, 0 link mất.
+- Còn lại: khung chuẩn hoá (31.94–31.129), 1 lượt.
+
+## [2026-11-30:18-46-14] ingest | basel_srp31 khung chuẩn hoá (31.94–31.129)
+- Tạo 8 trang (năm bước ΔEVE, ba nhóm vị thế, 19 khung kỳ hạn, NMD lõi Table 4, CPR Table 5, TDRR Table 6, phụ phí KAO, tổng hợp ΔEVE); chèn link ở basel-irrbb-principles. Nguồn basel_srp31 đã nạp trọn 31.1–31.129 sau 4 lượt.
+- --graph: +8 trang, +187 link, 0 link mất; độ mạnh nhóm SRP31 với nhóm IRRBB TT83 10 → 28. Không có Conflict mới; tham số và hệ số Table 3–6 khớp TT83.
+- Còn lại: không; ⚠️ Conflict IDR (lượt 3) chờ người dùng; 32 trang mới chưa review.
+
+## [2026-11-30:19-01-59] ingest | basel_irrbb_cd2026 Main text 1–3 và các đoạn đề xuất mới liên quan trong Annex (lượt 1/2)
+- Tạo 10 trang (trang trục bản tham vấn, lỗ tiềm ẩn, capital headroom, giám sát lỗ tiềm ẩn, chỉ báo thu nhập, sáu điểm kiểm định, backtest, thông tin giám sát, nhóm tham chiếu, phân tích xu hướng); merge 5 trang (basel-irrbb-principles, basel-outlier-test, irrbb-stress-testing, irrbb-models-are-validated, supervisors-assess-…-peer-banks); nhóm index mới.
+- --graph: +10 trang, +279 link, 0 link mất; nhóm mới nối SRP31 (độ mạnh 60), IRRBB (13), SVB (6), tiền gửi (6).
+- Còn lại: lượt 2 (98.35–98.49, Table 1 mới, NMD, pass-through rate); chunk Principle 5 và Principle 12 ở trạng thái do; lời SRP98 hiện hành chưa nạp.
+
+## [2026-11-30:19-07-09] ingest | basel_irrbb_cd2026 đề xuất về giả định hành vi và NMD (98.35–98.49, Table 1 mới, 31.43) (lượt 2/2)
+- Tạo 3 trang (chuỗi thời gian mô hình hành vi, Table 1 đề xuất, phân khúc NMD); deposit-beta từ stub thành draft; merge 3 trang (irrbb-behavioural-optionality, irrbb-behavioural-assumptions-are-sensitivity-tested, basel-standardised-nmd-treatment-caps).
+- --graph: +3 trang, +314 link, 0 link mất; nhóm bản tham vấn nối SRP31 60→76, tiền gửi 6→22; điểm nối duy nhất mortgage-prepayments… sang nhóm RMBS.
+- Còn lại: Principle 12 (chunk Principle 7–12 ở trạng thái do); 7 chunk chưa đọc, chủ yếu lời SRP31/SRP98 hiện hành.
+
+## [2026-11-30:19-51-48] ingest | basel_irrbb_cd2026 cú sốc lãi suất hiện hành: SRP31.94–31.97 và SRP98.66–98.73 (lượt A)
+- Tạo 3 trang (phân vị 99,9 thay đổi 6 tháng 2000–2023; sàn, trần, làm tròn; đối chiếu bảng 2019 với bảng hiện hành); đổi title trang sáu kịch bản (bỏ "calibrated-on-2000-2015-data", sửa link ở 9 trang, index, _open_items.md) và thay Table 2 hiện hành; merge tt83-shock-sizes, basel-short-rate-shock.
+- ⚠️ Conflict IDR chuyển sang trang đối chiếu; TT83 khớp bảng Basel 2019, không khớp bảng hiện hành. --graph: +3 trang, +335 link, 0 link mất; nhóm TT83 ↔ SRP31 28→38.
+- Còn lại: lượt B (98.1–98.16, 98.39–98.43), C (98.17–98.65), D (98.36–98.51), E (ghi bỏ qua chunk SRP31 trùng).
+
+## [2026-11-30:19-55-49] ingest | basel_irrbb_cd2026 SRP98 hiện hành: định nghĩa IRRBB và quyền chọn (98.3–98.16, 98.38–98.43) (lượt B)
+- Tạo 5 trang (năm thành phần lãi suất và ranh giới IRRBB/CSRBB; lãi suất cho vay = lãi suất vốn hoặc tham chiếu + biên tín dụng; giá gốc phân bổ và giá trị hợp lý; quyền chọn tự động và hành vi; trả trước và rủi ro lồi); merge 3 trang (gap risk, basis risk, CSRBB); chèn link vào interest-rate-option-risk và embedded-gains-and-losses.
+- Còn lại: lượt C (98.17–98.29, 98.44, 98.52–98.65), D (98.36–98.37, 98.46–98.51), E (ghi bỏ qua chunk SRP31 trùng).
+- --graph: +5 trang, +366 link, 0 link mất; nhóm bản tham vấn ↔ IRRBB 15→25; điểm nối duy nhất mới: credit-spread (đường cong ↔ IRRBB), prepayment-options… (IRRBB ↔ RMBS).
+
+## [2026-11-30:20-01-44] ingest | basel_irrbb_cd2026 SRP98 hiện hành: đo lường EV và thu nhập (98.17–98.29, 98.44, 98.52–98.65) (lượt C)
+- Tạo 6 trang (thước đo thu nhập 1–3 năm; giới hạn của thước đo thu nhập; không triệt tiêu cùng lúc rủi ro EV và thu nhập; earnings-adjusted EV; đo thay đổi NPV thay vì giá trị cả sổ; EVaR) + 1 stub (vốn chủ sở hữu có kỳ đầu tư hành vi); merge 3 trang (EVE, repricing gap/PV01, ba trạng thái bảng cân đối).
+- --graph: +7 trang, +399 link, 0 link mất; nhóm bản tham vấn ↔ IRRBB 25→31.
+- Còn lại: lượt D (98.36–98.37, 98.46–98.51, viết stub vốn chủ sở hữu), E (ghi bỏ qua chunk SRP31 trùng).
+
+## [2026-11-30:20-31-35] ingest | basel_irrbb_cd2026 SRP98 hiện hành: giả định, NMD lõi và vốn chủ sở hữu (98.36–98.37, 98.46–98.51) (lượt D)
+- Tạo 2 trang (tiền gửi lõi và sổ tài sản đối ứng; năm nhóm giả định và thiết kế cú sốc); stub vốn chủ sở hữu thành draft; merge rolling-portfolios (chú thích 8, ví dụ 1/60).
+- --graph: +2 trang, +419 link, 0 link mất; nhóm bản tham vấn ↔ tiền gửi 22→30; repurchase-agreement vào top 25.
+- Còn lại: lượt E (ghi bỏ qua chunk SRP31 trùng: d.140–187, d.188–261, d.686–946, Principle 12).
+
+## [2026-11-30:20-32-20] ingest | basel_irrbb_cd2026 chốt nguồn: ghi bỏ qua các chunk SRP31 trùng basel_srp31 (lượt E)
+- 03_state/basel_irrbb_cd2026.md: d.140–187, d.188–261, d.686–946 ghi "bỏ qua, không tạo trang"; Principle 12 ghi "bỏ qua:" — lời SRP31 hiện hành trùng basel_srp31 (đã so từng dòng), khác biệt Table 2 đã nạp ở lượt A.
+- --coverage: 17 chunk, phu 11, mien 6; nguồn basel_irrbb_cd2026 nạp trọn. Không ghi trang wiki.
+
+## [2026-11-30:20-33-45] repo | commit và push: SRP31 (phiên trước) và basel_irrbb_cd2026
+- Một commit gộp thay đổi chưa commit của phiên 2026-11-30 (SRP31 convert + ingest; 7 lượt basel_irrbb_cd2026; hai handoff; _open_items.md); push lên origin/main.

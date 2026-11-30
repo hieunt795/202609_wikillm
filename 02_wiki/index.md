@@ -884,7 +884,20 @@
 - [[interest-rate-gap-risk-stems-from-repricing-timing-mismatches]] — rủi ro khoảng chênh lệch lãi suất: bất cân xứng thời điểm và khối lượng định giá lại qua các dải kỳ hạn, phân tích khe hở tái định giá
 - [[interest-rate-basis-risk-arises-from-imperfect-correlation-between-benchmarks]] — rủi ro cơ sở lãi suất: tương quan không hoàn hảo giữa các chỉ số tham chiếu EURIBOR, OIS, RFR và Repo trên các công cụ cùng kỳ hạn
 - [[interest-rate-option-risk-combines-automatic-and-embedded-behavioural-options]] — rủi ro quyền chọn lãi suất: quyền chọn tự động caps/floors/swaptions và quyền chọn hành vi ngầm định tiền gửi không kỳ hạn/trả trước nợ
+- [[automatic-options-are-valued-on-rational-exercise-while-behavioural-options-need-behavioural-assumptions]] — SRP98: quyền chọn tự động định giá theo thực hiện hợp lý (đưa thẳng vào EV và NII), quyền chọn hành vi cần giả định vì khách hàng không luôn hợp lý
+- [[prepayment-options-create-convexity-risk-that-requires-frequently-updated-behavioural-models-and-hedges]] — SRP98.42–98.43: ba nguồn phức tạp của quyền trả trước, rủi ro lồi hai chiều, mô hình dễ sai phải cập nhật để chỉnh phòng ngừa
 - [[credit-spread-risk-in-the-banking-book-csrbb]] — rủi ro chênh lệch tín dụng sổ ngân hàng: biến động giá thị trường đối với rủi ro tín dụng và thanh khoản tách biệt khỏi đường cong lãi suất phi rủi ro
+- [[interest-rates-decompose-into-five-components-split-between-irrbb-and-csrbb]] — SRP98.7–98.10: lãi suất phi rủi ro, chênh lệch kỳ hạn, thanh khoản, tín dụng chung, tín dụng riêng; phần nào thuộc IRRBB, phần nào thuộc CSRBB
+- [[bank-loan-rates-combine-a-funding-or-reference-rate-with-a-credit-margin]] — SRP98.8: lãi suất cho vay = lãi suất vốn (FTP) hoặc tham chiếu + biên vốn, cộng biên tín dụng; lệch giữa lãi suất vốn và tham chiếu là rủi ro cơ sở
+- [[amortised-cost-and-fair-value-accounting-determine-whether-economic-value-losses-reach-capital]] — SRP98.3–98.6, 98.16: giá gốc phân bổ và giá trị hợp lý, lỗ giá trị kinh tế không tự thành lỗ kế toán, rủi ro không đạt kế toán phòng ngừa
+- [[earnings-based-irrbb-measures-project-nii-over-one-to-three-years-from-a-going-concern-view]] — SRP98: NII 1–3 năm (tối đa 5), góc nhìn tiếp tục hoạt động, kịch bản cơ sở theo kế hoạch kinh doanh, mục tiêu cổ tức ổn định và chi phí vốn thấp
+- [[earnings-based-irrbb-measures-miss-losses-beyond-the-horizon-and-revaluation-of-available-for-sale-portfolios]] — SRP98.24, 98.65: bốn giả định dự phóng, bỏ qua rủi ro sau chân trời và vị thế cấu trúc, không thấy lỗ đánh giá lại AFS
+- [[banks-cannot-eliminate-economic-value-and-earnings-risk-at-the-same-time]] — ví dụ 100 USD vốn của SRP98, vị thế cấu trúc, kỳ hạn danh mục đối ứng là thoả hiệp giữa thu nhập và EVE
+- [[earnings-adjusted-economic-value-includes-equity-at-the-term-of-the-assets-it-funds]] — SRP98.19, 98.55–98.56: hai cách xử lý vốn chủ sở hữu, EVE loại vốn, earnings-adjusted EV gán vốn kỳ hạn của tài sản nó tài trợ
+- [[measuring-the-economic-value-of-a-whole-banking-book-gives-way-to-the-change-in-npv-of-its-relevant-items]] — SRP98.26–98.29: ba hệ quả của định giá theo giá trị hiện tại, năm trở ngại khi định giá cả sổ, chuyển sang đo thay đổi NPV
+- [[economic-value-at-risk-evar]] — EVaR: định nghĩa, ba kỹ thuật VaR, ma trận phương sai–hiệp phương sai, không bắt rủi ro đuôi
+- [[own-equity-is-assigned-a-behavioural-investment-term-like-non-maturity-deposits]] — SRP98.50–98.51: vốn chủ sở hữu là nguồn lợi suất endowment, phần vốn đủ điều kiện xử lý hành vi, đệm ngắn hạn, cơ quan quản lý tập trung vào rủi ro EVE
+- [[irrbb-measures-depend-on-five-assumption-groups-starting-with-the-shape-and-size-of-the-rate-shock]] — SRP98.36–98.37: năm nhóm giả định (cú sốc, quyền chọn, NMD, vốn, kế toán), so với bốn nhóm của SRP31, cú sốc song song không bắt rủi ro cơ sở
 - [[supervisory-outlier-test-applies-six-interest-rate-shock-scenarios-against-tier-one-capital]] — bài kiểm tra ngoại lệ giám sát SOT: 6 kịch bản sốc lãi suất theo CRD IV/EU 2024/856 và ngưỡng cảnh báo sớm 15% EVE, 5% NII theo vốn Tier 1
 - [[key-rate-duration-isolates-interest-rate-sensitivity-to-non-parallel-yield-curve-shifts]] — độ nhạy lãi suất điểm then chốt: cô lập độ nhạy giá trước cú sốc tại một điểm kỳ hạn, khắc phục giả định dịch chuyển song song để đo lường biến dạng đường cong
 - [[economic-value-of-equity-eve-measures-net-present-value-of-banking-book-cash-flows]] — giá trị kinh tế của vốn chủ sở hữu EVE: hiện giá thuần NPV của toàn bộ dòng tiền sổ ngân hàng và nguyên tắc cấm kỵ vốn tự có trong mô hình
@@ -897,6 +910,53 @@
 - [[receiver-interest-rate-swaps-stabilize-falling-rate-nii-while-magnifying-eve-duration-risk]] — phòng hộ NII bằng Receiver Swap: ổn định thu nhập khi lãi suất giảm, bẫy "too good to be true" khi giữ nguyên lãi suất và nghịch lý khuếch đại rủi ro EVE
 - [[monitoring-market-value-changes-outside-nii-horizon-prevents-deferred-interest-rate-losses]] — giám sát biến động giá trị thị trường ngoài chân trời NII: đo lường Delta MV cho các vị thế Fair Value theo CDR (EU) 2024/857 chống che giấu tổn thất dài hạn
 
+**Nguyên tắc IRRBB của Basel (SRP31)**
+- [[basel-irrbb-principles]] — chương SRP31: 12 nguyên tắc chia ba nhóm (ngân hàng, công bố và ICAAP, giám sát), nguồn gốc IRRBB, áp dụng tương xứng quy mô
+- [[the-governing-body-oversees-irrbb-and-may-delegate-its-management]] — Principle 2: hội đồng quản trị duyệt chiến lược, chính sách, nhận báo cáo ít nhất 6 tháng/lần, ủy quyền cho ban điều hành hoặc ALCO, tách chức năng đo và kiểm soát
+- [[irrbb-internal-controls-are-reviewed-regularly-and-audited-independently]] — Principle 2: kiểm soát nội bộ, rà soát định kỳ bởi đơn vị độc lập, kiểm toán độc lập, báo cáo kiểm toán sẵn cho cơ quan giám sát
+- [[irrbb-policy-limits-apply-at-consolidated-and-affiliate-level-and-breaches-escalate-without-delay]] — Principle 3: hạn mức tổng ở cấp hợp nhất và công ty con, hạn mức con, duyệt trước sáng kiến phòng ngừa, báo vượt hạn mức ngay
+- [[irrbb-internal-measurement-systems-compute-economic-value-and-earnings-under-four-scenario-types]] — Principle 4: IMS tính giá trị kinh tế và thu nhập dưới bốn loại kịch bản (nội bộ, căng thẳng, sáu kịch bản chuẩn, giám sát yêu cầu)
+- [[irrbb-stress-testing-uses-severe-plausible-scenarios-and-reverse-stress-tests]] — Principle 4: khung stress test IRRBB, sáu điểm khi dựng kịch bản, lãi suất âm, kịch bản hướng tới tương lai, reverse stress test
+- [[irrbb-behavioural-optionality-in-four-retail-products-drives-key-modelling-assumptions]] — Principle 5: bốn nhóm giả định, bốn sản phẩm có quyền chọn hành vi (trả trước, cam kết cho vay, rút trước hạn, NMD), Table 1 các chiều ảnh hưởng
+- [[irrbb-behavioural-assumptions-are-sensitivity-tested-documented-and-reviewed-at-least-annually]] — Principle 5: kiểm tra giả định (so với khung chuẩn hoá), phân tích độ nhạy trên EV và thu nhập, rà soát ít nhất hằng năm
+- [[irrbb-measurement-uses-several-methods-automated-data-and-stable-slotting-criteria]] — Principle 6: nhiều phương pháp đo, MIS, dữ liệu tự động hoá, tiêu chí xếp dòng tiền ổn định qua các kỳ
+- [[irrbb-models-are-validated-independently-before-use-and-reviewed-by-internal-audit]] — Principle 6: chính sách kiểm định mô hình, ba phần của khung kiểm định, sự kiện kích hoạt ngoại lệ, mô hình mua ngoài, kiểm toán nội bộ hằng năm
+- [[irrbb-reports-to-the-governing-body-compare-exposures-with-limits-and-cover-five-items]] — Principle 7: báo cáo so với hạn mức, so dự báo với thực tế, năm nội dung tối thiểu
+- [[irrbb-capital-in-the-icaap-covers-economic-value-risk-while-earnings-risk-calls-for-buffers]] — Principle 9: vốn cho rủi ro giá trị kinh tế, vùng đệm cho rủi ro thu nhập, chín yếu tố khi đánh giá mức đủ vốn
+- [[supervisors-collect-comparable-irrbb-information-and-may-request-eight-additional-items]] — Principle 10: thông tin so sánh được giữa các ngân hàng, tám loại thông tin bổ sung, báo cáo phục vụ giám sát từ xa
+- [[supervisors-assess-irrbb-management-against-eleven-factors-and-peer-banks]] — Principle 11: rà soát IMS và đầu ra, mười một yếu tố đánh giá, so sánh với nhóm tương đồng, chuyên gia và hợp tác xuyên biên giới
+- [[basel-outlier-test-compares-maximum-delta-eve-under-six-shocks-with-15-percent-of-tier-1-capital]] — Principle 12: phép thử ngoại lệ bắt buộc ΔEVE lớn nhất so với 15% vốn cấp 1, phép thử bổ sung ít nhất chặt bằng
+- [[supervisors-require-weak-or-outlier-irrbb-banks-to-cut-exposure-raise-capital-or-improve-management]] — Principle 12: hai yếu tố đánh giá (ΔEVE, độ ổn định thu nhập), ΔNII quá mức, bốn hành động bắt buộc có thời hạn
+- [[basel-six-interest-rate-shock-scenarios-use-currency-specific-shock-sizes]] — sáu kịch bản sốc chuẩn, Table 2 hiện hành cho 21 đồng tiền (dữ liệu 1/2000–12/2023), sàn sau sốc không lớn hơn 0
+- [[basel-shock-sizes-are-the-99-9th-percentile-of-six-month-rate-changes-over-2000-2023]] — SRP98.66–98.70: chuỗi lãi suất hằng ngày chín kỳ hạn, thay đổi 6 tháng, bình quân theo kịch bản, phân vị 99,9; khác cách bình quân × 60/85/40% của TT83
+- [[basel-shock-sizes-are-floored-at-100-bp-capped-at-400-500-300-bp-and-rounded-to-25-bp]] — SRP98.71–98.73: sàn 100 bp, trần 400/500/300 bp, làm tròn 25 bp, quyền nâng sàn hoặc trần, cận dưới 0 hoặc âm cho lãi suất sau sốc
+- [[current-basel-shock-table-calibrated-on-2000-2023-differs-from-the-2019-table-for-most-currencies]] — bảng 2019 (2000–2015) so với bảng hiện hành (2000–2023): 15/21 đồng tiền đổi, cú sốc dài hạn tăng ở 11 đồng tiền; TT83 khớp bảng 2019; ⚠️ IDR dài hạn lệch TT83
+- [[basel-short-rate-shock-decays-exponentially-with-tenor-and-rotation-shocks-combine-short-and-long-shocks]] — công thức sốc song song, ngắn, dài và hai kịch bản xoay, x = 4, ví dụ 41,7 bp, +25,4 bp, −1,6 bp
+- [[basel-standardised-framework-measures-irrbb-delta-eve-in-five-steps]] — khung chuẩn hoá: năm bước tính ΔEVE, ai dùng, phạm vi tài sản và nợ (loại khoản trừ CET1, tài sản cố định, vốn cổ phần)
+- [[basel-standardised-framework-sorts-positions-into-amenable-less-amenable-and-not-amenable-groups]] — ba nhóm vị thế: chuẩn hoá được, khó chuẩn hoá (quyền chọn tự động), không chuẩn hoá được (NMD, trả trước, rút trước hạn); quyền chọn hành vi bán buôn sang quyền chọn tự động
+- [[basel-standardised-framework-slots-notional-repricing-cash-flows-into-19-time-buckets-or-their-midpoints]] — Table 3: 19 khung kỳ hạn và điểm giữa, ba loại dòng tiền định giá lại, quy tắc cố định và thả nổi, biên thương mại
+- [[basel-standardised-nmd-treatment-caps-core-deposits-at-90-70-and-50-percent-with-average-maturity-caps]] — Table 4: NMD bán lẻ giao dịch, phi giao dịch, bán buôn; trần lõi 90/70/50%, kỳ hạn bình quân 5/4,5/4 năm; dữ liệu 10 năm
+- [[basel-standardised-prepayment-rates-scale-by-0-8-or-1-2-under-each-shock-scenario]] — Table 5: CPR theo kịch bản = min(1, γ × CPR cơ sở), γ 0,8 hoặc 1,2, dòng tiền trả trước theo dư nợ khung trước
+- [[basel-standardised-term-deposit-redemption-rates-scale-by-1-2-or-0-8-and-fall-in-the-overnight-bucket]] — Table 6: điều kiện coi tiền gửi có kỳ hạn là nợ cố định, TDRR = min(1, u × TDRR cơ sở), phần rút trước vào khung qua đêm
+- [[basel-automatic-option-add-on-kao-revalues-sold-options-under-each-shock-with-25-percent-higher-volatility]] — phụ phí KAO: định giá lại quyền chọn đã bán theo kịch bản với biến động hàm ý +25%, trừ quyền chọn đã mua
+- [[basel-standardised-delta-eve-is-the-largest-sum-of-material-currency-losses-across-six-shocks]] — tổng hợp ΔEVE: đồng tiền trên 5%, chiết khấu lãi kép liên tục, cộng KAO, chỉ cộng đồng tiền lỗ, lấy kịch bản lớn nhất
+
+**Bản tham vấn Pillar 2 bổ sung về IRRBB của Basel (2026)**
+- [[basel-irrbb-additional-pillar-2-guidance-consultation-2026]] — bản tham vấn BCBS 2026 (chưa hiệu lực, góp ý tới 9/2/2027): lý do từ lạm phát và lãi suất tăng mạnh, SRP98 chuyển sang MIR20, năm mảng cho ngân hàng và hai công cụ cho giám sát
+- [[embedded-gains-and-losses-in-the-banking-book]] — lãi, lỗ tiềm ẩn: chênh giá sổ sách và giá thị trường, trọng tâm chứng khoán theo giá gốc phân bổ, bốn nội dung theo dõi (98.34), nối case SVB
+- [[capital-headroom]] — phần vốn dư trên mọi yêu cầu tối thiểu và vùng đệm (31.69 đề xuất), theo dõi tổng thể gắn với lỗ tiềm ẩn
+- [[supervisors-escalate-monitoring-when-embedded-losses-may-rapidly-escalate-under-stress]] — 31.80(11) và 98.78: đánh giá tác động lên vốn và thanh khoản, stress test bổ sung, theo dõi sát, làm việc với ban điều hành
+- [[irrbb-short-and-medium-term-earnings-indicators-supplement-the-outlier-test]] — ba tỷ số ΔNII, bốn loại thông tin thu nhập, pass-through rate; SOT trên bảng cân đối tất toán có thể che rủi ro thu nhập ngắn hạn
+- [[irrbb-model-validation-assesses-shock-floors-discount-curves-option-scenarios-overlays-and-recalibration-needs]] — 98.75: sáu điểm kiểm định, override và overlay khi hoàn cảnh ngoại lệ, sửa 31.61
+- [[irrbb-backtesting-targets-material-behavioural-models-and-uses-challenger-models]] — 98.74, 98.76, 31.60: backtest NMD, trả trước, định giá tiền gửi; năm bước; mô hình thách thức; mô hình mua ngoài
+- [[irrbb-supervisory-information-covers-modelling-stress-testing-controls-embedded-losses-and-earnings]] — thông tin giám sát: bốn tác dụng, Bảng 12 năm nhóm, ban điều hành xem trước khi nộp (31.64), hạn mức kèm lý do
+- [[supervisors-compare-banks-within-reference-groups-on-static-operational-and-idiosyncratic-dimensions]] — 98.79 Bảng 13 và 31.81: nhóm tham chiếu theo chiều tĩnh, vận hành, đặc thù; thông tin định lượng và định tính dùng để so
+- [[supervisors-use-trend-analysis-of-historical-supervisory-information-across-rate-cycles]] — 98.80: chỉ số tiến gần hạn mức hoặc xấu dần, thay đổi giả định và phòng ngừa, kiểm tra kỳ hạn mô hình hoá
+- [[irrbb-behavioural-models-use-time-series-covering-at-least-one-full-rate-cycle]] — 98.35, 98.38, 98.41, 31.43: chuỗi thời gian phủ ít nhất một chu kỳ lãi suất, tính đại diện (số hoá, cạnh tranh, chế độ lãi suất), điều chỉnh hướng tới tương lai, giả định riêng từng thị trường
+- [[proposed-srp31-table-1-separates-segmentation-factors-from-macroeconomic-variables-for-behavioural-options]] — Table 1 đề xuất: yếu tố phân khúc và biến vĩ mô cho bốn quyền chọn hành vi; điểm mới so với bảng cũ (chênh lệch lãi suất, bảo hiểm tiền gửi, kênh số)
+- [[nmd-models-need-empirical-depositor-segmentation-beyond-standardised-caps]] — 98.38, 98.45, 98.49: phân khúc NMD theo bằng chứng thực nghiệm, năm thực hành, hiệu chỉnh pass-through rate, trần chuẩn hoá có thể chưa đủ thận trọng
+- [[core-deposits-are-matched-with-a-fixed-rate-asset-book-whose-maturity-trades-earnings-stability-against-eve-risk]] — SRP98.46–98.48: NMD ổn định và rẻ, tiền gửi lõi có kỳ hạn hành vi, sổ tài sản đối ứng lãi suất cố định, kỳ hạn là thoả hiệp giữa thu nhập và EVE
+
 **Tiền gửi và mô hình hành vi**
 - [[non-maturity-deposit-modelling-runs-from-behavioural-options-through-replicating-portfolios-to-unstable-deposit-betas]] — *(tổng quan nhóm)* hai hồ sơ của sản phẩm không kỳ hạn, quyền chọn hành vi, chuỗi mô hình tái tạo, giới hạn từ deposit beta, bối cảnh TT1 Việt Nam và các điểm nối sang IRRBB, FTP, thanh khoản
 - [[behavioral-modeling-of-tt1-liabilities-distorts-when-banks-actively-intervene-on-pricing-and-sales]] — mô hình rollover và runoff của nguồn TT1: tỷ lệ tái tục lịch sử đã chứa can thiệp của ngân hàng về giá và bán hàng; ví dụ nhóm khách hàng tái tục 70%
@@ -908,7 +968,7 @@
 - [[rolling-portfolios-smooth-deposit-margins-through-moving-average-market-rates]] — danh mục cuốn chiếu: 80% tiền gửi ở lại tới 5 năm, 20% thay hằng tháng; lãi suất cơ hội bình quân trượt làm lãi suất FTP cho bộ phận tiền gửi
 - [[replicating-portfolio-calibration-optimizes-margin-sharpe-ratios-across-key-rates]] — hiệu chuẩn danh mục tái tạo: ba tiêu chí mục tiêu (độ lệch chuẩn của biên nhỏ nhất, biên kỳ vọng lớn nhất, tỷ số Sharpe của biên lớn nhất)
 - [[dynamic-replication-hedges-deposit-volume-fluctuations-at-prevailing-market-rates]] — tái tạo động: tính tới thay đổi khối lượng trong danh mục tái tạo; ba góc nhìn run-off, tĩnh, động về bảng cân đối
-- [[deposit-beta]] — deposit beta: tỷ lệ thay đổi lãi suất tiền gửi so với thay đổi lãi suất thị trường
+- [[deposit-beta]] — deposit beta: phần thay đổi lãi suất phi rủi ro truyền sang lãi suất tiền gửi (Tata), pass-through rate trong bản tham vấn BCBS 2026 và bốn chỗ dùng nó
 - [[sticky-deposit-rates-and-unstable-deposit-betas-challenge-replication-models]] — phê phán mô hình tái tạo: lãi suất thị trường chỉ truyền 9% trong ngắn hạn sang tiền gửi thanh toán (Hoffmann và cộng sự 2023); deposit beta không ổn định
 
 **Thanh khoản và nguồn vốn**
@@ -1122,7 +1182,7 @@
 - [[tt83-retail-prepayment-rates-scale-by-0-8-or-1-2-under-each-shock-scenario]] — CPR cá nhân = min(1, γ × CPR cơ sở), γ bằng 0,8 hoặc 1,2 theo kịch bản; khoản vay tổ chức do ngân hàng tự xác định
 - [[tt83-retail-term-deposit-early-redemption-rates-scale-by-1-2-or-0-8-and-fall-in-the-overnight-bucket]] — TDRR cá nhân = min(1, u × TDRR cơ sở), phần rút trước vào thang qua đêm
 - [[tt83-delta-nii-is-the-larger-one-year-nii-loss-under-parallel-up-and-down-shocks]] — Phụ lục V phần B: một năm, bảng cân đối không đổi, hai kịch bản song song, không có công thức
-- [[tt83-shock-sizes-come-from-a-currency-table-or-a-16-year-average-rate-scaled-by-60-85-and-40-percent]] — tham số cú sốc: bảng 21 đồng tiền (không có VND), bình quân 16 năm × 60/85/40%, sàn 100 bp, trần 400/500/300 bp, hoặc theo BCBS d578
+- [[tt83-shock-sizes-come-from-a-currency-table-or-a-16-year-average-rate-scaled-by-60-85-and-40-percent]] — tham số cú sốc: bảng 21 đồng tiền (không có VND), bình quân 16 năm × 60/85/40%, sàn 100 bp, trần 400/500/300 bp, hoặc theo BCBS d578; bảng khớp bảng Basel 2019, không khớp bảng hiện hành 2000–2023
 - [[tt83-six-shock-scenarios-combine-parallel-short-and-long-shocks-with-a-4-year-exponential-decay]] — sáu kịch bản: cú sốc ngắn hạn tắt dần e^(−t/4), dốc = −0,65|ngắn| + 0,9|dài|, phẳng = +0,8|ngắn| − 0,6|dài|, không có sàn sau sốc
 
 **Quản trị ALM và kiểm soát nội bộ theo TT83/2025 (Điều 4, 6, 9, 25; Phụ lục II, IV)**

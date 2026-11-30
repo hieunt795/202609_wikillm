@@ -2,13 +2,14 @@
 title: balance-sheet-evolution-assumptions-differentiate-run-off-static-and-dynamic-views
 type: concept
 tags: [alm, irrbb, balance-sheet, nii, modeling]
-sources: [tata_bank_alm]
+sources: [tata_bank_alm, basel_srp31, basel_irrbb_cd2026]
 status: stable
-last_updated: 2026-10-12
+last_updated: 2026-11-30
 reviewed: 2026-10-12
 reviewed_by: model
 drives: [net-interest-income-forecast-serves-as-baseline-for-prospective-alm-simulations]
-related: [net-interest-income-planning-integrates-volume-run-off-and-margin-beta-across-horizons]
+related: [net-interest-income-planning-integrates-volume-run-off-and-margin-beta-across-horizons, earnings-based-irrbb-measures-miss-losses-beyond-the-horizon-and-revaluation-of-available-for-sale-portfolios]
+part_of: [economic-value-and-earnings-perspectives-complement-each-other-in-alm]
 ---
 
 Trong kỹ thuật xây dựng mô hình dự báo [[net-interest-income-forecast-serves-as-baseline-for-prospective-alm-simulations]], sự tiến hóa về quy mô và cấu trúc của các vị thế bảng cân đối khi các khoản tiền gửi, nợ vay hoặc hợp đồng phái sinh đáo hạn được định hình thông qua ba góc nhìn giả định: góc nhìn tất toán dần (*run-off view*), góc nhìn tĩnh (*static view*) và góc nhìn động (*dynamic view*) (tata_bank_alm, Ch.2, Assumptions About the Future Balance Sheet, d.1035).
@@ -18,3 +19,7 @@ Góc nhìn tất toán dần (Run-off view) là góc nhìn đơn giản nhất v
 Góc nhìn tĩnh (Static view) phổ biến hơn góc nhìn tất toán dần và cũng là yêu cầu quy định đối với báo cáo NII (tata_bank_alm, Ch.2, Assumptions About the Future Balance Sheet, d.1038–1040). Góc nhìn này vận hành trên giả định hoạt động liên tục (*going concern*): toàn bộ các vị thế hợp đồng đáo hạn — ngoại trừ các vị thế phái sinh phòng hộ của ALM — đều được thay thế tức thì bằng các hợp đồng mới tương đương về loại công cụ, khối lượng số dư, kỳ hạn gốc và biên độ thương mại (*commercial margin*) (tata_bank_alm, Ch.2, Assumptions About the Future Balance Sheet, d.1038–1040). Mức lãi suất của các vị thế thay thế được thiết lập dựa trên mặt bằng lãi suất thị trường hiện hành tại thời điểm tái định giá (cộng hoặc trừ biên độ thương mại ban đầu), giữ cho quy mô và cấu trúc bảng cân đối không đổi theo thời gian (tata_bank_alm, Ch.2, Assumptions About the Future Balance Sheet, d.1040).
 
 Góc nhìn động (Dynamic view) là cấp độ mô hình hóa phức tạp nhất, đưa vào các kịch bản thay đổi chủ động trong tương lai dựa trên kế hoạch kinh doanh (*business plan*) của ngân hàng, gồm thay đổi trong kinh doanh với khách hàng, phát hành nợ và các hoạt động khác (tata_bank_alm, Ch.2, Assumptions About the Future Balance Sheet, d.1041). Tata bàn kỹ hơn về góc nhìn động ở phần lập kế hoạch NII, tương ứng với trang [[net-interest-income-planning-integrates-volume-run-off-and-margin-beta-across-horizons]] (tata_bank_alm, Ch.2, Assumptions About the Future Balance Sheet, d.1041).
+
+Chương SRP31 của Ủy ban Basel dùng ba góc nhìn này để tách hai loại thước đo IRRBB ở trang [[economic-value-and-earnings-perspectives-complement-each-other-in-alm]] (basel_srp31, SRP31, 31.28, d.125). Thước đo giá trị kinh tế chỉ tính giá trị hiện tại ròng của dòng tiền định giá lại từ công cụ hiện có trong và ngoài bảng, tức góc nhìn tất toán dần. Thước đo thu nhập có thể dùng góc nhìn tất toán dần, góc nhìn bảng cân đối không đổi (khoản đáo hạn được tái tục), hoặc góc nhìn động có cả hoạt động kinh doanh tương lai nhất quán với kịch bản. SRP31 thừa nhận góc nhìn động có ích cho lập kế hoạch kinh doanh và ngân sách, nhưng nó dựa vào biến số và giả định rất khó dự báo chính xác trong thời gian dài và có thể che khuất một số phơi nhiễm rủi ro then chốt (basel_srp31, SRP31, 31.28 chú thích 5, d.127).
+
+Chương SRP98 hiện hành của Basel nêu ba trạng thái tương ứng cho mô hình thu nhập: bảng cân đối tất toán, trong đó tài sản và nợ đáo hạn không được thay thế trừ phần cần để tài trợ phần còn lại; bảng cân đối không đổi, trong đó quy mô và hình dạng được giữ bằng cách thay thế tương đương; và bảng cân đối động, có kỳ vọng kinh doanh tương lai được điều chỉnh nhất quán theo kịch bản (basel_irrbb_cd2026, SRP98, Measurement of IRRBB, 98.25, d.1094–1100). SRP98 gọi cách động là cách có ý nghĩa nhất, trong khi SRP31 cảnh báo cách động dựa vào giả định khó dự báo và có thể che rủi ro; hai đoạn nói về hai mục đích khác nhau, dự phóng thu nhập trong SRP98 và đo rủi ro trong SRP31. Mô hình động phản ánh thay đổi khối lượng và loại hình kinh doanh mà ngân hàng sẽ làm, hoặc không làm, trong từng môi trường lãi suất, cùng mức giá kỳ vọng (basel_irrbb_cd2026, SRP98, Quantifying IRRBB: earnings-based measures, 98.63, d.1272). Các giả định cần cho dự phóng nằm ở trang [[earnings-based-irrbb-measures-miss-losses-beyond-the-horizon-and-revaluation-of-available-for-sale-portfolios]].

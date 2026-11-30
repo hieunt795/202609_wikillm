@@ -2,14 +2,15 @@
 title: repricing-gap-analysis-allocates-cash-flows-into-time-bands-by-next-reset-date
 type: concept
 tags: [alm, irrbb, gap-analysis, repricing, eve]
-sources: [tata_bank_alm, vbhn04_2022_sbv]
+sources: [tata_bank_alm, vbhn04_2022_sbv, basel_irrbb_cd2026]
 status: stable
-last_updated: 2026-11-20
+last_updated: 2026-11-30
 reviewed: 2026-10-12
 reviewed_by: model
 governs: [economic-value-of-equity-eve-measures-net-present-value-of-banking-book-cash-flows, interest-rate-gap-risk-stems-from-repricing-timing-mismatches]
 analogous: [earning-gap-analysis-estimates-short-term-nii-sensitivity-via-periodic-impact-weights, b05-interest-rate-risk-note-shows-a-repricing-gap-table-of-vietnamese-credit-institutions]
 related: [supervisory-outlier-test-applies-six-interest-rate-shock-scenarios-against-tier-one-capital, duration-gap-analysis-quantifies-balance-sheet-mismatch-scaled-by-asset-base]
+contrasts: [economic-value-at-risk-evar]
 ---
 
 Phân tích khe hở tái định giá (Repricing Gap Analysis) là một trong những kỹ thuật đơn giản nhất nhưng được dùng rộng rãi nhất, đã được Ủy ban Basel (BCBS) mô tả chi tiết từ hơn 25 năm trước, để đo mức độ phơi nhiễm rủi ro lãi suất đối với giá trị kinh tế của vốn chủ sở hữu ([[economic-value-of-equity-eve-measures-net-present-value-of-banking-book-cash-flows]]) (tata_bank_alm, Ch.2, Repricing Gap Analysis, d.882). Phương pháp này vận hành dựa trên lịch trình tái định giá (maturity/repricing schedule), phân bổ toàn bộ tài sản, công nợ và các khoản mục ngoại bảng nhạy cảm với lãi suất vào các dải thời gian định sẵn (*time bands*: ví dụ dưới 1 tháng, 1–3 tháng, 3–6 tháng, 6–12 tháng, 12–24 tháng, 24–36 tháng, 36–48 tháng, 48–60 tháng) (tata_bank_alm, Ch.2, Repricing Gap Analysis, d.882; tata_bank_alm, Ch.2, Repricing Gap Analysis, d.921).
@@ -21,3 +22,7 @@ Quy trình chuẩn hóa 5 bước của một phân tích Repricing Gap bao gồ
 Chỉ số Total Repricing Gap cung cấp ước lượng trực tiếp về mức độ suy giảm của EVE khi đường cong lợi suất dịch chuyển song song 1% (100 bps) (tata_bank_alm, Ch.2, Repricing Gap Analysis, d.894; tata_bank_alm, Ch.2, Repricing Gap Analysis, d.937). Ví dụ trong mô hình ngân hàng chuẩn của Tata, tổng khe hở tái định giá đạt 1,74 đơn vị tiền tệ trên tổng tài sản 500, tương ứng mức xói mòn 3,48% vốn chủ sở hữu 50 trước cú sốc lãi suất tăng 100 bps; khi quy đổi sang cú sốc 200 bps trong khuôn khổ [[supervisory-outlier-test-applies-six-interest-rate-shock-scenarios-against-tier-one-capital]], tỷ lệ tổn thất Basel II đạt 6,96% (tata_bank_alm, Ch.2, Repricing Gap Analysis, d.937–939). Kỹ thuật này đo [[interest-rate-gap-risk-stems-from-repricing-timing-mismatches]] (tata_bank_alm, Ch.1, Interest Rate Gap Risk, d.637). Khung này được mở rộng thành [[duration-gap-analysis-quantifies-balance-sheet-mismatch-scaled-by-asset-base]] khi thời lượng được tính chính xác cho từng vị thế (tata_bank_alm, Ch.2, Repricing Gap Analysis, d.941), và bước đầu của nó giống bước đầu của [[earning-gap-analysis-estimates-short-term-nii-sensitivity-via-periodic-impact-weights]] ở phía thu nhập (tata_bank_alm, Ch.2, Earning Gap Analysis, d.1065).
 
 Ở Việt Nam, mục 47.1 của Thuyết minh B05 buộc tổ chức tín dụng công bố [[b05-interest-rate-risk-note-shows-a-repricing-gap-table-of-vietnamese-credit-institutions|bảng chênh lệch định lại lãi suất]] trên báo cáo tài chính, với sáu khung từ dưới 1 tháng tới trên 5 năm cùng cột quá hạn và không chịu lãi (vbhn04_2022_sbv, Mẫu B05/TCTD, IX.47.1, d.4839–4841).
+
+Chương SRP98 hiện hành của Basel mô tả cùng kỹ thuật và nêu rõ giới hạn của nó (basel_irrbb_cd2026, SRP98, Quantifying IRRBB: economic value, 98.54, d.1240). Phân tích khe hở cho ra hồ sơ duration của sổ ngân hàng, hay tương đương là hồ sơ PV01, tức giá trị hiện tại của thay đổi 1 điểm cơ bản; PV01 là một trong ba kỹ thuật đo giá trị kinh tế phổ biến, cùng EVE và [[economic-value-at-risk-evar|EVaR]] (basel_irrbb_cd2026, SRP98, Quantifying IRRBB: economic value, 98.52, d.1230–1236). Vốn chủ sở hữu, NMD, khoản vay trả trước và công cụ khác có dòng tiền phụ thuộc hành vi được xếp vào khung theo giả định chung hoặc giả định hành vi. Mỗi khe hở nhân với một mức thay đổi lãi suất giả định cho ra ước lượng gần đúng thay đổi NII khi lãi suất tăng.
+
+Theo SRP98, kỹ thuật này cho hình ảnh trực quan về phân bố phơi nhiễm theo hồ sơ định giá lại, phản ánh cả rủi ro chênh lệch song song lẫn phi song song, nhưng không lượng hoá rủi ro đó; nó cũng giả định mọi vị thế trong một khung đáo hạn và định giá lại cùng lúc, bỏ qua rủi ro cơ sở bên trong khung. Biến thể modified duration cho thấy thay đổi tương đối của giá trị thị trường khi đường cong dịch song song một mức biên, ví dụ 1 điểm phần trăm; điểm yếu là nó chỉ đo dịch chuyển biên và chỉ dùng được cho dịch chuyển song song (basel_irrbb_cd2026, SRP98, Quantifying IRRBB: economic value, chú thích 10, d.1242).
