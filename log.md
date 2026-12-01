@@ -2037,3 +2037,83 @@ Rà lại bảng cân đối MA/DMB (Box 5.1/5.2/5.5/5.6) và công thức số 
 
 ## [2026-11-30:20-54-07] repo | commit và push lượt lint 2026-11-30
 - Commit các sửa K7, S1, S3, L1–L4, R1–R8, I1–I28 cùng log, inbox, _open_items.md, ảnh chụp đồ thị; push lên origin/main.
+
+## [2026-12-01:18-47-28] ingest | cebs_liquidity_buffers lượt 1a (d.1–68, d.102–136)
+- Đăng ký nguồn ngắn `cebs_liquidity_buffers`. Tạo 9 trang: cebs-guidelines-on-liquidity-buffers-and-survival-periods, survival-period, counterbalancing-capacity, liquidity-buffer-is-the-short-end-of-counterbalancing-capacity, liquidity-buffer-size-is-set-by-…, liquidity-cash-flow-projections-…, net-funding-gap, liquidity-projections-choose-contractual-or-behavioural-…, stressed-liquidity-projections-…; merge liquidity-cushion, contingency-funding-plan.
+- --graph: +9 trang, +53 link, 0 link mất; liquidity-cushion lên hạng 111.
+- Còn lại: 1b (d.72–98), 2 (d.138–184), 3 (d.188–256), 4 (d.260–451); bỏ qua chú thích 2 (d.58).
+
+## [2026-12-01:18-49-53] ingest | cebs_liquidity_buffers lượt 1b (d.66, d.72–98)
+- Tạo 1 trang liquidity-buffer-requirements-trade-lower-crisis-probability-against-bank-profitability-and-lending (gộp cả mục Considering economic impact theo yêu cầu người dùng); chèn link từ trang cebs-guidelines-on-liquidity-buffers-and-survival-periods.
+- --graph: +1 trang; moral-hazard thành điểm nối duy nhất giữa nhóm "Chế độ tài chính - tiền tệ và vai trò của chính phủ" và nhóm "Thanh khoản và nguồn vốn".
+- Còn lại: 2 (d.138–184), 3 (d.188–256), 4 (d.260–451).
+
+## [2026-12-01:18-53-05] ingest | cebs_liquidity_buffers lượt 2 (d.138–184, §2)
+- Tạo 6 trang: cebs-liquidity-stress-scenarios-combine-…, idiosyncratic-liquidity-stress, market-wide-liquidity-stress, liquidity-stress-horizon-splits-into-…, two-tier-liquidity-buffer-…, liquidity-buffer-must-cover-cumulative-outflows-…; merge funding-stickiness, downgrade-triggers-…, supervisors-comprehensively-assess-…; chèn link từ survival-period và trang văn bản CEBS.
+- --graph: +6 trang, +99 link, 0 link mất, không thay đổi cấu trúc vượt ngưỡng.
+- Còn lại: 3 (d.188–256), 4 (d.260–451); bỏ qua chú thích 5 (d.168).
+
+## [2026-12-01:18-59-10] ingest | cebs_liquidity_buffers lượt 3 (d.186–256, §3)
+- Tạo 10 trang: liquidity-buffer-core-…, eligible-cash-…, compulsory-reserves-…, longer-end-of-the-liquidity-buffer-…, central-bank-eligibility-of-buffer-assets-…, liquidity-buffer-overlaps-regulatory-requirements-…, concentrated-buffer-holdings-…, legal-and-cross-border-constraints-…, liquidity-buffer-location-in-a-banking-group-…, a-material-currency-holding-…; merge hqla-eligibility-rests-on-…, market-access-must-be-…; chèn link từ liquidity-cushion và trang văn bản CEBS.
+- --graph: +10 trang, +160 link, 0 link mất; độ mạnh nhóm "Thanh khoản và nguồn vốn" với "Chính sách tiền tệ trong khủng hoảng" 31→39, với "Công cụ và cơ chế vận hành chính sách tiền tệ" 14→20.
+- Còn lại: 4 (d.260–451, Annex 1–2); bỏ qua chú thích 8 (d.218), 10 (d.254).
+
+## [2026-12-01:19-21-54] ingest | cebs_liquidity_buffers lượt 4a (d.258–391, Annex 1)
+- Tạo 5 trang: liquidity-maturity-buckets-…, cumulative-net-funding-gap, cebs-cash-flow-templates-…, counterbalancing-capacity-template-…, counterbalancing-capacity-is-viewed-under-…; merge liquidity-cash-flow-projections-…, liquidity-projections-choose-contractual-or-behavioural-…, counterbalancing-capacity, liquidity-buffer-is-the-short-end-…, net-funding-gap, stressed-liquidity-projections-… (chú thích song song đoạn 7–8).
+- --graph: +5 trang, +195 link, 0 link mất, không thay đổi cấu trúc vượt ngưỡng. Quyết định nhóm kỳ hạn ghi ở decisions.md.
+- Còn lại: 4b (d.395–451, Annex 2).
+
+## [2026-12-01:19-24-39] ingest | cebs_liquidity_buffers lượt 4b (d.393–451, Annex 2) — nạp trọn nguồn
+- Tạo 6 trang: cebs-reliably-liquid-assets-…, bid-ask-spread, reliance-on-a-few-committed-market-makers-…, assets-whose-holder-knows-more-…, liquidity-buffer-assets-correlated-…-wrong-way-risk, the-same-asset-has-different-liquidity-…; merge central-bank-eligibility-of-buffer-assets-…, hqla-eligibility-rests-on-…
+- --graph: +6 trang, +228 link, 0 link mất; điểm nối duy nhất mới: liquidity-premium-compensates-… (Cấu trúc kỳ hạn ↔ Thanh khoản), concentration-risk (TT83 Mục 6 ↔ Thanh khoản).
+- Nguồn đã nạp trọn qua 6 lượt; chú thích 12 (d.449) ghi nguyên trạng, có thể là lỗi dẫn chiếu của văn bản gốc.
+
+## [2026-12-01:19-36-23] review | 5 trang
+- Đạt (thêm chú thích, đặt reviewed): liquidity-cushion, contingency-funding-plan, interest-rate-risk-in-the-banking-book-irrbb, basel-irrbb-principles (risk-appetite has_part → related).
+- Đã sửa: circular-83-2025-tt-nhnn-internal-control-systems-of-banks — câu "sáu loại rủi ro cùng khung chiến lược, hạn mức" sai với Mục 8 rủi ro mô hình (không có điều chiến lược, hạn mức); nâng last_updated.
+- Ghi _inbox: trang tt83-chapter-iii-sets-strategy-limits-… có thể mắc cùng lỗi khái quát.
+
+## [2026-12-01:19-39-33] review | 5 trang (CEBS)
+- Đạt, chỉ thêm chú thích hoặc chỉnh chữ: survival-period, counterbalancing-capacity (bỏ "phái sinh từ hai dòng đó"), liquidity-buffer-core-… (chú thích 6 chỉ "không nhắc" điều kiện NHTW).
+- Đã sửa claim vượt nguồn: net-funding-gap (bỏ "ở các kỳ hạn dài hơn"), cebs-reliably-liquid-assets-… (bỏ mốc "2007–2009" nguồn không ghi); survival-period ("không cần biện pháp nào khác" → "biện pháp bất thường").
+- Còn 32 trang CEBS mới chưa review.
+
+## [2026-12-01:21-49-33] review | 5 trang (CEBS)
+- Đạt: liquidity-buffer-is-the-short-end-… (Bảng 4 kiểm màu trên PDF), idiosyncratic-liquidity-stress (thêm chú thích đoạn 44–45); survival-period thêm nguyên văn "extraordinary measures".
+- Đã sửa: liquidity-cash-flow-projections-… (thiếu "carried over from other longer maturities"; "bằng" → "determined according to"); liquidity-buffer-size-… (gắn nhãn suy luận); two-tier-… ("vay cầm cố" → "liquidated", bỏ lý do nguồn không nói).
+- Quy ước mới: không tự đổi thuật ngữ, chỗ dịch kèm nguyên văn trong ngoặc. Còn 27 trang CEBS chưa review.
+
+## [2026-12-01:21-52-14] review | 5 trang (CEBS)
+- Đạt: cebs-liquidity-stress-scenarios-…, cumulative-net-funding-gap; thêm "(recent turbulence)" ở cebs-reliably-liquid-assets-….
+- Đã sửa: market-wide-liquidity-stress ("mất cả khả năng bán" → marketability bị ảnh hưởng xấu); cebs-guidelines-… (Guideline 6 là "minimize the effects of" trở ngại); concentrated-buffer-… (thêm nguồn đoạn 67); gắn nhãn nhận xét của trang, thêm nguyên văn tiếng Anh cho chỗ dịch.
+- Còn 22 trang CEBS chưa review.
+
+## [2026-12-01:21-53-47] review | 5 trang (CEBS)
+- Đạt: liquidity-maturity-buckets-… (gắn nhãn nhận xét), liquidity-buffer-must-cover-cumulative-… (gắn nhãn nhận xét, thêm "regularise the situation").
+- Đã sửa: stressed-liquidity-projections-… (hướng tác động lên CBC là suy luận, đã gắn nhãn); liquidity-stress-horizon-… (bỏ "đệm không còn là công cụ chính", nguồn chỉ nói "other measures should be considered"); cebs-cash-flow-templates-… (nhóm wholesale funding gồm cả repo, không chỉ vốn không bảo đảm; thêm nguyên văn tiếng Anh).
+- Còn 17 trang CEBS chưa review.
+
+## [2026-12-01:21-55-22] review | 5 trang (CEBS)
+- Đạt (thêm nguyên văn tiếng Anh, gắn nhãn nhận xét): counterbalancing-capacity-template-…, liquidity-buffer-location-…, assets-whose-holder-knows-more-….
+- Đã sửa: bid-ask-spread ("là thước đo" → "often used as"; định nghĩa và câu về rủi ro là của trang); central-bank-eligibility-… (đoạn 63 nói "plays a role", không nói là điều kiện).
+- Còn 12 trang CEBS chưa review.
+
+## [2026-12-01:21-56-34] review | 5 trang (CEBS)
+- Đạt (thêm chú thích, nguyên văn tiếng Anh, nhãn nhận xét): counterbalancing-capacity-is-viewed-… (vị trí ô Bảng 3 kiểm trên PDF), eligible-cash-….
+- Đã sửa: compulsory-reserves-… ("quyết định cách tính" → "take account of"); longer-end-… ("chỉ phục vụ" → "available for the longer end"); a-material-currency-… (bỏ "CEBS chấp nhận chi phí để đổi lấy", nguồn viết "addresses").
+- Còn 7 trang CEBS chưa review.
+
+## [2026-12-01:21-57-53] review | 5 trang (CEBS)
+- Đạt (gắn nhãn nhận xét/diễn giải): legal-and-cross-border-constraints-…, liquidity-projections-choose-….
+- Đã sửa: wrong-way-risk (chú thích 6 định nghĩa cả đệm, không phải lõi đệm); overlaps-regulatory-… ("được tính" → "could be included"); requirements-trade-… ("may need to intervene"; bỏ "vì vậy" nguồn không có ở đoạn 15).
+- Còn 2 trang CEBS chưa review.
+
+## [2026-12-01:21-58-47] review | 2 trang (CEBS)
+- Đạt: the-same-asset-has-different-liquidity-… (gắn nhãn nhận xét, thêm nguyên văn tiếng Anh).
+- Đã sửa: reliance-on-a-few-committed-market-makers-… (đặc tính thứ ba "increases the reliability", không nói "giảm đúng rủi ro này").
+- Đã review hết 37 trang CEBS mới.
+
+## [2026-12-01:22-00-20] review | 4 trang (cũ, có nguồn CEBS)
+- Đạt: supervisors-comprehensively-assess-… (gắn nhãn so sánh LCR).
+- Đã sửa: funding-stickiness ("đặt ở trung tâm" → "yêu cầu đánh giá"; link vốn bán buôn chỉ cho phần không bảo đảm); market-access-… ("quyết định" → "affects").
+- Giữ lại: downgrade-triggers-… còn ⚠️ Conflict FAQ2 (40.56) và FAQ6 (40.55) chờ người xử lý; chỉ thêm chú thích LCR20.2, không đặt reviewed.

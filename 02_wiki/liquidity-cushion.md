@@ -2,16 +2,20 @@
 title: liquidity-cushion
 type: concept
 tags: [liquidity-risk-management, bcbs, hqla]
-sources: [basel_bcbs144]
+sources: [basel_bcbs144, cebs_liquidity_buffers]
 status: draft
-last_updated: 2026-11-29
-reviewed: 2026-11-29
+last_updated: 2026-12-01
+reviewed: 2026-12-01
 reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
-related: [liquidity-stress-testing, hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics, collateral-constraint-on-central-bank-credit, high-quality-liquid-assets-hqla, liquidity-risk-controls-and-hqla-size-are-insulated-from-competitive-and-earnings-pressure-in-stress, board-approves-liquidity-strategy-annually-while-senior-management-develops-and-runs-it]
+governed_by: [cebs-guidelines-on-liquidity-buffers-and-survival-periods, survival-period, liquidity-buffer-size-is-set-by-stress-severity-survival-period-and-asset-characteristics]
+related: [liquidity-buffer-is-the-short-end-of-counterbalancing-capacity, liquidity-stress-testing, hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics, collateral-constraint-on-central-bank-credit, high-quality-liquid-assets-hqla, liquidity-risk-controls-and-hqla-size-are-insulated-from-competitive-and-earnings-pressure-in-stress, board-approves-liquidity-strategy-annually-while-senior-management-develops-and-runs-it]
+has_part: [liquidity-buffer-core-is-cash-and-assets-both-central-bank-eligible-and-liquid-in-private-markets, longer-end-of-the-liquidity-buffer-admits-wider-assets-if-the-bank-proves-it-can-monetise-them-under-stress]
 ---
 
 Đệm thanh khoản (liquidity cushion) là lượng tài sản dễ bán mà ngân hàng giữ để sống sót qua một giai đoạn căng thẳng thanh khoản (basel_bcbs144, Principle 1, đoạn 8, d.101). Theo Principle 1 của bộ [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles]], phần cốt lõi của đệm là tài sản thanh khoản chất lượng cao chưa bị cầm cố (basel_bcbs144, Principle 1, d.99). Khung quản lý rủi ro thanh khoản giữ đệm này để chịu được nhiều loại sự kiện căng thẳng, kể cả khi nguồn vốn có bảo đảm lẫn không bảo đảm bị mất hoặc suy giảm (basel_bcbs144, Principle 1, đoạn 8, d.101).
+
+[[cebs-guidelines-on-liquidity-buffers-and-survival-periods|Hướng dẫn của CEBS năm 2009]] gọi cùng khái niệm là liquidity buffer và định nghĩa chặt hơn: đệm là phần thanh khoản dư so với điều kiện kinh doanh bình thường, dùng được ngay trong một khoảng căng thẳng ngắn đã xác định, vì vậy ngân hàng không phải dùng tới biện pháp bất thường nào (cebs_liquidity_buffers, §1.2 Liquidity buffers, đoạn 37, d.130) (cebs_liquidity_buffers, §3, đoạn 66, d.226). Guideline 1 diễn đạt cùng ý: đệm bù phần nhu cầu thanh khoản phát sinh thêm trong khoảng ngắn đó (cebs_liquidity_buffers, Guidelines, Guideline 1, d.38). Khoảng ngắn này là [[survival-period]], tối thiểu một tháng theo Guideline 3 (cebs_liquidity_buffers, Guidelines, Guideline 3, d.42). Trong cấu trúc dự phóng dòng tiền của CEBS, đệm là [[liquidity-buffer-is-the-short-end-of-counterbalancing-capacity|đầu ngắn hạn của năng lực đối ứng thanh khoản]] (cebs_liquidity_buffers, Executive summary, đoạn 4, d.16). Recommendation 16 mà hướng dẫn triển khai yêu cầu đệm gồm tiền mặt và tài sản thanh khoản cao chưa bị cầm cố, đủ để ngân hàng vượt survival period mà không phải điều chỉnh mô hình kinh doanh (cebs_liquidity_buffers, §1, Recommendation 16, d.108). Thành phần đệm theo CEBS chia thành [[liquidity-buffer-core-is-cash-and-assets-both-central-bank-eligible-and-liquid-in-private-markets|lõi]] và [[longer-end-of-the-liquidity-buffer-admits-wider-assets-if-the-bank-proves-it-can-monetise-them-under-stress|đầu dài]]. Quy mô đệm theo CEBS được định trên ba chiều, ở trang [[liquidity-buffer-size-is-set-by-stress-severity-survival-period-and-asset-characteristics]].
 
 Ngân hàng chứng minh đệm tương xứng với bốn yếu tố: độ phức tạp của hoạt động nội bảng và ngoại bảng, mức thanh khoản của tài sản và nợ, độ lớn của chênh lệch kỳ hạn huy động và cho vay, và mức đa dạng của cơ cấu kinh doanh và chiến lược huy động vốn (basel_bcbs144, Principle 1, đoạn 8, d.101). Giả định về khả năng bán tài sản và tiếp cận nguồn vốn trong căng thẳng được đặt ở mức thận trọng (basel_bcbs144, Principle 1, đoạn 8, d.101).
 

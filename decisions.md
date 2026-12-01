@@ -394,3 +394,9 @@ Schema chỉ giữ luật; lý do dời về đây theo từng mục.
 - **Quyết định (người dùng):** trong `vbhn04_2022_sbv`, Mẫu B04/TCTD phương pháp trực tiếp, dòng 11 "(Tăng)/Giảm các công cụ tài chính phái sinh và các tài sản tài chính khác" có cột cách lấy số liệu dẫn chỉ tiêu "... các khoản nợ tài chính khác" (d.2229–2240). Đây là lỗi đánh máy; wiki ghi dòng 11 lấy chênh lệch của chỉ tiêu B02 A.V và gỡ ⚠️ Conflict. Đóng hệ quả nêu ở mục [2026-11-19] B04.
 - **Lý do:** tên dòng và dấu (Tăng)/Giảm chỉ phía tài sản; chỉ tiêu phía nợ đã có dòng 20 với tên và cách lấy khớp nhau (d.2353–2360). Dòng 13 cùng tên của phương pháp gián tiếp dẫn đúng chỉ tiêu phía tài sản (d.2745–2755); căn cứ này chỉ ghi ở đây, không đưa lên trang, vì wiki đã gỡ phương pháp gián tiếp.
 - **Tiền lệ:** lần đầu wiki đọc một chỗ trong nguồn là lỗi soạn thảo. Chỉ áp khi người dùng quyết từng trường hợp; `01_sources/` giữ nguyên, trang ghi rõ chữ trong nguồn và nói đó là lỗi đánh máy. Hai lệch số thuyết minh (B.VII → V.22, XII.5 → V.14.3) chưa được quyết theo tiền lệ này.
+
+## [2026-12-01] cebs_liquidity_buffers: nhóm kỳ hạn ở Annex 1 không đánh ⚠️ Conflict
+
+- **Quyết định (người dùng, duyệt lượt 4a):** Annex 1 đoạn 1 quy định ("shall") sáu nhóm kỳ hạn từ qua đêm tới một năm (d.262); Bảng 1 (d.277) và Bảng 2 (d.297) dùng hai cách chia khác. Wiki coi đoạn 1 là quy định, hai bảng là ví dụ minh hoạ, ghi chênh lệch trên trang `liquidity-maturity-buckets-run-from-overnight-to-one-year-in-six-mutually-exclusive-bands`, không đánh ⚠️ Conflict.
+- **Lý do:** văn bản tự gọi hai bảng là "illustrates" và "a possible construction", nên ba cách chia không phải ba quy định cạnh tranh.
+- **Cùng lượt:** khác biệt "yêu cầu pháp lý đáp ứng mọi lúc" (CEBS 2009) với "được dùng HQLA khi căng thẳng" (LCR) ghi bằng quan hệ `contrasts`, không đánh Conflict, vì là hai thế hệ quy định (duyệt lượt 3).

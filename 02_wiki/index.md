@@ -998,7 +998,44 @@
 - [[funding-liquidity-risk]] — rủi ro thanh khoản nguồn vốn: không đáp ứng được nhu cầu tiền và tài sản bảo đảm mà không ảnh hưởng hoạt động
 - [[market-liquidity-risk]] — rủi ro thanh khoản thị trường: không đóng được vị thế ở giá thị trường vì thị trường thiếu độ sâu
 - [[supervisors-offset-weak-bank-incentives-to-manage-liquidity-risk]] — Principle 1: ngân hàng đủ vốn vẫn thiếu thanh khoản, sự cố hiếm và mạng lưới an toàn làm yếu động lực
-- [[liquidity-cushion]] — đệm thanh khoản: tài sản chưa cầm cố có thanh khoản cao, tương xứng bốn yếu tố
+- [[liquidity-cushion]] — đệm thanh khoản (liquidity buffer): tài sản chưa cầm cố có thanh khoản cao, tương xứng bốn yếu tố; định nghĩa CEBS
+- [[cebs-guidelines-on-liquidity-buffers-and-survival-periods]] — CEBS (12/2009): sáu guideline về định nghĩa, kịch bản, survival period, thành phần, tập trung, vị trí đệm trong tập đoàn
+- [[liquidity-buffer-requirements-trade-lower-crisis-probability-against-bank-profitability-and-lending]] — chi phí và lợi ích của yêu cầu đệm: ngoại tác, cơ cấu lại bảng cân đối, tối ưu riêng bỏ qua ngoại tác
+- [[survival-period]] — thời gian sống sót không cần huy động thêm vốn; tối thiểu một tháng, tầng ngắn một tuần
+- [[liquidity-buffer-size-is-set-by-stress-severity-survival-period-and-asset-characteristics]] — ba chiều định cỡ đệm, không tham số cứng, tương xứng rủi ro, không xét intraday
+- [[counterbalancing-capacity]] — năng lực đối ứng thanh khoản (CBC): thanh khoản dư theo kế hoạch cộng phần tạo thêm qua CFP
+- [[liquidity-buffer-is-the-short-end-of-counterbalancing-capacity]] — đệm là phần CBC dùng ngay không cần biện pháp bất thường; phạm vi "front end"
+- [[liquidity-cash-flow-projections-cover-inflows-outflows-and-counterbalancing-capacity-by-maturity-bucket]] — dự phóng ba dòng (vào, ra, CBC) theo mảng, công cụ, nhóm kỳ hạn
+- [[net-funding-gap]] — dòng vào trừ dòng ra theo nhóm kỳ hạn, lấp bằng CBC; đầu vào định cỡ đệm
+- [[liquidity-projections-choose-contractual-or-behavioural-flows-whichever-is-more-conservative]] — chọn dòng hợp đồng hay hành vi, phù hợp hoặc thận trọng hơn
+- [[stressed-liquidity-projections-revise-every-business-as-usual-line-and-bucket]] — hai bộ dự phóng BAU và căng thẳng; cả ba dòng chịu giả định căng thẳng
+- [[liquidity-maturity-buckets-run-from-overnight-to-one-year-in-six-mutually-exclusive-bands]] — sáu nhóm kỳ hạn quy định (qua đêm đến 1 năm); hai bảng mẫu dùng cách chia khác
+- [[cumulative-net-funding-gap]] — khoảng thiếu hụt cộng dồn; carryover thận trọng, tránh kỳ xa; đối diện CBC cộng dồn
+- [[cebs-cash-flow-templates-include-money-market-and-fx-swap-lines-and-report-gaps-before-them]] — hai bảng mẫu: 14 dòng vào, 18 dòng ra, sheet theo đồng tiền, gap trước thị trường tiền tệ và FX swap
+- [[counterbalancing-capacity-template-splits-liquid-assets-by-rating-with-average-haircuts]] — năm khối CBC trong bảng mẫu, tài sản theo hạng AAA–BBB kèm haircut bình quân
+- [[counterbalancing-capacity-is-viewed-under-business-as-usual-planned-stress-and-protracted-stress]] — ba góc nhìn CBC: BAU, Planned Stress, Protracted Stress (lớp CFP chỉ ở trung và dài hạn)
+- [[cebs-liquidity-stress-scenarios-combine-idiosyncratic-and-market-wide-shocks-without-simple-addition]] — ba kịch bản định cỡ đệm (riêng, toàn thị trường, kết hợp không cộng máy móc); phân khúc vốn bán buôn
+- [[idiosyncratic-liquidity-stress]] — căng thẳng riêng: hạ nhiều bậc, vốn bán buôn không bảo đảm không tái tục, rút một phần bán lẻ, gọi ký quỹ
+- [[market-wide-liquidity-stress]] — căng thẳng toàn thị trường: tài sản mất giá và khả năng bán, vốn bán buôn rò rỉ dần, rút hạn mức ngoại bảng
+- [[liquidity-stress-horizon-splits-into-an-acute-phase-of-one-to-two-weeks-and-a-persistent-phase-of-one-to-two-months]] — hai pha: cấp tính 1–2 tuần, dai dẳng 1–2 tháng; sau đó CFP
+- [[two-tier-liquidity-buffer-sets-total-size-by-the-one-month-need-and-composition-by-the-one-week-need]] — đệm hai tầng: tổng theo nhu cầu ≥1 tháng, tầng ≥1 tuần chỉ nhận tài sản gần tiền mặt
+- [[liquidity-buffer-must-cover-cumulative-outflows-on-every-day-of-the-survival-period]] — đệm đủ cho từng ngày khi dòng ra cộng dồn; kế hoạch hành động khi dưới mức tối thiểu
+- [[liquidity-buffer-core-is-cash-and-assets-both-central-bank-eligible-and-liquid-in-private-markets]] — lõi đệm: tiền mặt và tài sản vừa đủ điều kiện NHTW vừa thanh khoản trên thị trường tư nhân; phủ pha cấp tính
+- [[eligible-cash-in-the-liquidity-buffer-is-monetary-base-net-of-operational-cash]] — tiền mặt đủ điều kiện: cơ sở tiền tệ trừ tiền vận hành (ATM); tiền gửi liên ngân hàng đối xứng với kịch bản
+- [[compulsory-reserves-count-in-the-one-week-buffer-but-only-excess-reserves-in-the-one-month-buffer]] — dự trữ: tự nguyện tính đủ; bắt buộc tính đủ ở tầng 1 tuần, chỉ phần vượt ở tầng 1 tháng; điểm kích hoạt theo cơ chế bình quân
+- [[longer-end-of-the-liquidity-buffer-admits-wider-assets-if-the-bank-proves-it-can-monetise-them-under-stress]] — đầu dài: tài sản rộng hơn nếu chứng minh thanh lý được; căng thẳng cả thanh khoản lẫn giá trị
+- [[central-bank-eligibility-of-buffer-assets-excludes-emergency-facilities-and-requires-tested-haircuts]] — đủ điều kiện NHTW: không tính facility khẩn cấp, thử định kỳ, haircut theo tài sản và ngân hàng, không lệ thuộc
+- [[liquidity-buffer-overlaps-regulatory-requirements-only-where-they-exceed-business-as-usual-needs]] — chồng lấn với yêu cầu pháp lý: chuỗi năm phép xét, đệm là phần vượt; đối chiếu LCR
+- [[concentrated-buffer-holdings-of-less-liquid-assets-can-trigger-fire-sales-across-banks]] — tập trung trong đệm: hai lý do, chuỗi bán tháo, đa dạng hóa theo tổ chức phát hành, kỳ hạn, đồng tiền
+- [[legal-and-cross-border-constraints-can-block-use-of-the-liquidity-buffer-at-particular-times-or-for-particular-purposes]] — ràng buộc pháp lý và xuyên biên giới hạn chế dùng đệm theo thời điểm hoặc mục đích
+- [[liquidity-buffer-location-in-a-banking-group-depends-on-entity-self-sufficiency-and-transferability]] — vị trí đệm trong tập đoàn: chín yếu tố, đối thoại home–host, hai điều kiện quản lý tập trung
+- [[a-material-currency-holding-requires-a-separate-liquidity-buffer-in-that-currency]] — đệm riêng cho đồng tiền nắm giữ trọng yếu vì thị trường ngoại hối và swap có thể gián đoạn
+- [[cebs-reliably-liquid-assets-combine-three-market-and-four-fundamental-characteristics]] — Annex 2: ba đặc tính thị trường, bốn đặc tính cơ bản của tài sản thanh khoản đáng tin cậy
+- [[bid-ask-spread]] — chênh lệch giá mua bán: thước đo trực tiếp thanh khoản thị trường, hẹp khi hàng tồn rẻ và nhiều bên giao dịch
+- [[reliance-on-a-few-committed-market-makers-lets-them-withhold-quotes-from-a-distressed-bank]] — vài nhà tạo lập cam kết có thể ngừng báo giá cho ngân hàng đang khó khăn
+- [[assets-whose-holder-knows-more-than-the-market-are-hard-to-liquidate-under-stress]] — dễ định giá: bất cân xứng thông tin và độ phức tạp làm spread rộng, thẩm định lâu
+- [[liquidity-buffer-assets-correlated-with-banking-sector-stress-carry-wrong-way-risk]] — tài sản tương quan với căng thẳng ngân hàng bị loại khỏi đệm
+- [[the-same-asset-has-different-liquidity-in-different-holders-hands]] — thanh khoản tùy người giữ: năng lực repo, xoay vòng tài sản, tỷ trọng nắm giữ
 - [[liquidity-risk-tolerance]] — Principle 2: mức chấp nhận rủi ro thanh khoản do hội đồng quản trị đặt
 - [[board-approves-liquidity-strategy-annually-while-senior-management-develops-and-runs-it]] — Principle 3: phân vai hội đồng quản trị và ban điều hành, sáu tín hiệu báo ngay
 - [[liquidity-risk-strategy-sets-policies-on-funding-mix-currencies-intraday-liquidity-and-asset-marketability]] — chiến lược thanh khoản: năm nhóm chính sách, bình thường và căng thẳng

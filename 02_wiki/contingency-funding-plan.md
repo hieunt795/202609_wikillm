@@ -2,17 +2,17 @@
 title: contingency-funding-plan
 type: concept
 tags: [liquidity-regulation, liquidity-risk-management, lcr]
-sources: [basel_lcr, tt50_2026_sbv, tt83_2025_sbv, basel_bcbs144]
+sources: [basel_lcr, tt50_2026_sbv, tt83_2025_sbv, basel_bcbs144, cebs_liquidity_buffers]
 status: draft
-last_updated: 2026-11-29
-reviewed: 2026-11-29
+last_updated: 2026-12-01
+reviewed: 2026-12-01
 reviewed_by: model
 related: [vietnamese-banks-must-set-liquidity-reserve-limits-for-seasonal-peaks, reputational-contagion-can-spread-a-local-liquidity-problem-to-the-whole-group, alternative-funding-sources-differ-in-availability-and-lead-time-under-stress]
 governed_by: [principles-for-sound-liquidity-risk-management-and-supervision, collateral-constraint-on-central-bank-credit]
 has_part: [contingency-funding-plan-lists-diversified-measures-with-amounts-escalation-procedures-and-lead-times, contingency-funding-plan-assigns-crisis-roles-decision-rules-and-a-communication-plan, contingency-funding-plan-design-accounts-for-asset-sale-limits-second-round-effects-transfers-and-central-bank-lending, contingency-funding-plans-are-tested-reviewed-annually-and-kept-operational-under-business-continuity-arrangements]
 drives: [supervisory-response-to-an-lcr-below-100-percent-is-proportionate-to-the-shortfall]
 driven_by: [liquidity-stress-testing, liquidity-stress-test-results-feed-limits-strategy-and-the-contingency-funding-plan, tt83-liquidity-stress-tests-run-idiosyncratic-system-wide-and-combined-scenarios, funding-relationships-weaken-in-widespread-stress-and-depend-on-the-banks-capital-cushion]
-part_of: [tt83-annual-risk-report-repeats-one-template-per-risk-type-and-requires-stress-tests-for-four]
+part_of: [tt83-annual-risk-report-repeats-one-template-per-risk-type-and-requires-stress-tests-for-four, counterbalancing-capacity]
 ---
 
 Kế hoạch tài trợ dự phòng (contingency funding plan, CFP) là văn bản trong đó ngân hàng nêu rõ các chiến lược xử lý thiếu hụt thanh khoản, cho cả căng thẳng riêng của ngân hàng lẫn căng thẳng toàn thị trường (basel_lcr, LCR20, 20.6 chú thích, d.94).
@@ -32,3 +32,5 @@ Principle 6 và 7 của Sound Principles đặt thêm ba yêu cầu cho CFP. CFP
 Theo Principle 10, kết quả [[liquidity-stress-testing|stress test thanh khoản]] định hình CFP cùng chiến lược và chiến thuật đối phó căng thẳng. Vì vậy văn bản coi hai việc này gắn chặt với nhau (basel_bcbs144, Principle 10, đoạn 94, d.423). Khi thâm hụt dự phóng từ stress test vượt mức mà mức chấp nhận rủi ro thanh khoản ngụ ý, ban điều hành cân nhắc chỉnh trạng thái thanh khoản hoặc củng cố CFP, có tham vấn hội đồng quản trị, theo trang [[liquidity-stress-test-results-feed-limits-strategy-and-the-contingency-funding-plan]] (basel_bcbs144, Principle 10, Utilisation of results, đoạn 109, d.483).
 
 Principle 11 của Sound Principles định nghĩa CFP là tập hợp chính sách, thủ tục và kế hoạch hành động để đối phó khi khả năng tài trợ một phần hay toàn bộ hoạt động của ngân hàng đúng hạn và với chi phí hợp lý bị gián đoạn nghiêm trọng (basel_bcbs144, Principle 11, đoạn 110, d.489). Nội dung chi tiết theo Basel được tách thành bốn trang: [[contingency-funding-plan-lists-diversified-measures-with-amounts-escalation-procedures-and-lead-times|bộ biện pháp, lượng tiền, thủ tục leo thang và thời gian cần]], [[contingency-funding-plan-assigns-crisis-roles-decision-rules-and-a-communication-plan|vai trò, quy trình quyết định và kế hoạch truyền thông]], [[contingency-funding-plan-design-accounts-for-asset-sale-limits-second-round-effects-transfers-and-central-bank-lending|các yếu tố khi thiết kế]], và [[contingency-funding-plans-are-tested-reviewed-annually-and-kept-operational-under-business-continuity-arrangements|thử, cập nhật hằng năm và duy trì hoạt động liên tục]].
+
+Hướng dẫn về đệm thanh khoản của CEBS năm 2009 đặt CFP vào cấu trúc của [[counterbalancing-capacity|năng lực đối ứng thanh khoản (CBC)]]. CBC gồm hai phần: kế hoạch giữ hoặc tiếp cận thanh khoản dư khi căng thẳng, và kế hoạch tạo thêm thanh khoản bằng nguồn vốn bổ sung, điều chỉnh kinh doanh hoặc biện pháp căn bản hơn. CEBS giao phần thứ hai cho việc lập CFP (cebs_liquidity_buffers, §1.1 Cash flows and Counterbalancing Capacity, đoạn 36, d.126). Kết quả dự phóng dòng tiền khi căng thẳng cũng là đầu vào cho CFP (cebs_liquidity_buffers, §1.1 Cash flows and Counterbalancing Capacity, đoạn 34, d.122).
