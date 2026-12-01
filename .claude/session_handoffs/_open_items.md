@@ -11,7 +11,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `b04-changes-in-operating-assets-and-liabilities-are-period-changes-of-b02-lines` | đổi title (dòng 13, 22 không phải chênh lệch B02) | —
 - Trang tổng B04 | giữ hay bỏ câu "hai mẫu trực tiếp/gián tiếp, wiki chỉ ghi phương pháp trực tiếp"; B04a, B04b giữa niên độ ghi "trực tiếp hoặc gián tiếp" | d.2098, d.2585
 - Hub TT83 | giữ hay chỉ để link câu về bốn báo cáo năm (nằm ngoài bảng merge đã duyệt) | Đ9.K2
-- `downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade` | ⚠️ Conflict cần đối chiếu bản gốc bis.org: ghi "40.51, 40.52 and 40.56" và "…40.55" | `LCR.md` d.978–980 và d.1008–1010
+- `downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade` | trang đã review 2026-12-01 nhưng giữ chưa `reviewed` vì ⚠️ Conflict; người dùng chọn giữ để review sau; cần đối chiếu bản gốc bis.org: ghi "40.51, 40.52 and 40.56" và "…40.55" | `LCR.md` d.978–980 và d.1008–1010
 - `the-hqla-stock-weights-…` | ⚠️ Conflict cần đối chiếu bản gốc bis.org: ngưỡng dưới Level 2B là BBB− ở 30.45, bảng 99.1 ghi "A+ and BBB" | `LCR.md` d.325–332 và d.1352
 - Các trang LCR | giữ hay bỏ câu minh hoạ ngoài nguồn (150/100, repo 7 ngày, chênh phí 25 điểm cơ bản…) | —
 - Ba commit sửa văn phong `8c32c43`, `51d5c3c`, `b8ee3d6` | áp hay không | —
@@ -34,6 +34,8 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - Trang TT83, IRRBB, ICAAP, ALM/ALCO, ba tuyến, đòn bẩy chưa `reviewed` hoặc `reviewed` cũ hơn `last_updated` | gồm 13 trang TT83 (2026-11-15), 5 + 40 trang của hai phiên 2026-11-18, 7 trang ICAAP, 4 trang đòn bẩy, hai trang NSFR phái sinh có thêm câu nối sau review; điểm agent tự rút cần soát nằm ở handoff `2026-11-21-2158` mục "Từ phiên …" | handoff cũ
 - 13 trang LCR chưa `reviewed` | 7 trang LCR31, `alternative-liquidity-approaches`, `sharia-compliant-banks-…`, bốn trang tổng quan LCR; người dùng nói chưa cần vội; thêm `lcr-stress-scenario-…` và ba trang tách từ `repo-specialness-…` | —
 - `securities-lending-programmes-and-central-bank-collateral-swaps` | "giữa các bên thị trường" không có ở đoạn 40.46 | d.917
+- `tt83-chapter-iii-sets-strategy-limits-measurement-and-internal-reporting-for-each-risk-type` | câu "khung chung… cho từng loại rủi ro" khái quát quá: Mục 8 rủi ro mô hình không có điều chiến lược, hạn mức; review riêng | `_inbox.md` 2026-12-01; tt83 d.1521–1569
+- 40 trang `cebs_liquidity_buffers` (2026-12-01) | `reviewed_by: model` do chính model viết trang; muốn kiểm độc lập thì đọc tay hoặc cho dùng `source-verifier`; các câu gắn nhãn "nhận xét/suy luận của trang" chưa ai soát | `03_state/_sources_manifest.md`
 - `unencumbered-assets` | chưa `reviewed`; phiên 2026-11-29 chỉ thêm link sang chỉ tiêu SRP50 | `LCR.md` d.166–196
 - Trang `basel_srp50` (2026-11-29) | `reviewed_by: model` do chính model viết trang; muốn kiểm độc lập thì đọc tay hoặc cho dùng `source-verifier` | `basel/Liquidity/`
 - Khoảng 57 trang mới `basel_bcbs144` (2026-11-29) chưa `reviewed` | 11 trang nhóm Principle 1–4, 11 trang Principle 5, 6 trang Principle 6–7, 4 trang Principle 8–9, 5 trang stress test, 4 trang CFP, 7 trang giám sát; các câu suy luận đã ghi rõ trong trang nhưng chưa ai soát | `03_state/basel_bcbs144.md`
