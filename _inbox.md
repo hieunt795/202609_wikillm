@@ -7,3 +7,7 @@
 > File này nằm **ngoài mạng liên kết**: không `[[wikilink]]` nào trỏ vào, không xuất hiện trong `index.md`.
 >
 > **Triage mỗi lượt lint.** Mỗi mục có đúng 3 kết cục: nâng thành trang wiki, gộp vào trang đã có, hoặc xoá. Không có kết cục "để đó". Mục tồn quá 3 lượt lint là nợ kỹ thuật — lint báo cáo ở tiêu chí *Nợ inbox*.
+
+
+- [2026-11-30] wiki thiếu: counterbalancing capacity (CBC) là gì — có trong 01_sources/alm book/A - Asset liability optimization.md (12 chỗ), 01_sources/choudhry_banking_fixed_income/Choudhry_Principles_of_Banking.md, 01_sources/bindseil_monetary_policy/Bindseil_Monetary_Policy_Operations.md, 01_sources/basel/BaselFramework/BaselFramework.md
+- [2026-12-01] Review TT83 hub: câu "khung chung… chiến lược kèm hạn mức… cho từng loại rủi ro" ở đoạn đầu trang `tt83-chapter-iii-sets-strategy-limits-measurement-and-internal-reporting-for-each-risk-type` có thể khái quát quá: Mục 8 rủi ro mô hình (Điều 56–58, tt83_2025_sbv d.1521–1569) không có điều về chiến lược hay hạn mức. Đã sửa câu tương ứng ở trang TT83; trang Chương III cần review riêng.
