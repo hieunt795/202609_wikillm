@@ -37,6 +37,7 @@ Xuất xứ và checksum của các nguồn trong `01_sources/`.
 | `basel_bcbs144` | `basel/Liquidity/` | Nguồn dài | `03_state/basel_bcbs144.md` |
 | `basel_irrbb_cd2026` | `basel/IRRBB/` | Nguồn dài | `03_state/basel_irrbb_cd2026.md` |
 | `basel_srp31` | `basel/IRRBB/` | Nguồn ngắn | — |
+| `cebs_liquidity_buffers` | `basel/Liquidity/` | Nguồn ngắn | — |
 | `vietnam_regulator` | `vietnam-regulator/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `tt50_2026_sbv` | `vietnam-regulator/alm/TT50_2026_SBV/` | Nguồn dài | `03_state/tt50_2026_sbv.md` |
 | `tt83_2025_sbv` | `vietnam-regulator/alm/TT83_2025_SBV/` | Nguồn dài | `03_state/tt83_2025_sbv.md` |
@@ -489,6 +490,24 @@ Chương SRP31 cũng nằm trong `01_sources/basel/BaselFramework/BaselFramework
 |---|---|---|---|
 | `01_sources/basel/IRRBB/basel-framework-SRP31_normalized.md` | 91.730 | 671 | `5993f63c54e5810dc603a7fd061369311999cd6f0fefcf82689bef8dfda2d09c` |
 | `01_sources/basel/IRRBB/basel-framework-chapter-SRP-31-81533.pdf` | 351.737 | — | `883adc588b5f9613437247dc577c47618eabdc0ce8834389b931eb03a7978999` |
+
+## cebs_liquidity_buffers
+
+| | |
+|---|---|
+| Nhan đề | *Guidelines on Liquidity Buffers & Survival Periods*: 6 guideline về định nghĩa, quy mô, thời gian sống sót và thành phần của đệm thanh khoản, kèm Annex 1 (mẫu dự phóng dòng tiền và counterbalancing capacity) và Annex 2 (đặc tính tài sản thanh khoản đáng tin cậy) |
+| Tác giả | Committee of European Banking Supervisors (CEBS), Task Force on Liquidity Risk Management phối hợp Industry Expert Group on Liquidity (IEGL) |
+| Xuất bản | CEBS, 9/12/2009 (27 trang). Tên file ghi "EBA" nhưng văn bản do CEBS ban hành |
+| Phân loại | Nguồn ngắn (`00_schema.md` §10) — 66 KB / 451 dòng, 1 file `.md`; không cần file trạng thái |
+| Nguồn file | File `.md` chuyển đổi từ PDF và chuẩn hóa ngày 2026-12-01 (báo cáo `Claude outputs/doi-chieu-2026-12-01-EBA-Guidelines-on-Liquidity-Buffers.md`), người dùng chép vào `01_sources/basel/Liquidity/` |
+| Tiến độ ingest | 2026-12-01: kế hoạch 5 lượt — 1a (d.1–68, d.102–136: định nghĩa, dự phóng dòng tiền), 1b (d.72–98: chi phí và lợi ích), 2 (d.138–184: kịch bản, tầng thời gian), 3 (d.188–256: thành phần đệm), 4 (d.260–451: Annex 1–2). Đã nạp trọn 2026-12-01 qua 6 lượt (1a, 1b gộp 1 trang, 2, 3, 4a Annex 1, 4b Annex 2). Bỏ qua: chú thích 2, 5, 8, 10 (chỉ dẫn URL hoặc tài liệu khác) |
+
+Đoạn thân văn bản đánh số 1–75 liên tục; Annex 1 và Annex 2 đánh lại từ 1. Mỗi đoạn nằm trên một dòng; chú thích ghi `(cebs_liquidity_buffers, <mục>, đoạn <số>, d.<dòng>)`, đoạn của phụ lục ghi `Annex 1, đoạn <số>`. Bảng 1–4 ở Annex 1 dựng lại từ bố cục PDF; d.3–4 là khối header của bản chuyển đổi, không phải lời của CEBS.
+
+| Đường dẫn | Bytes | Dòng | SHA-256 |
+|---|---|---|---|
+| `01_sources/basel/Liquidity/EBA-Guidelines-on-Liquidity-Buffers_normalized.md` | 67.542 | 451 | `46f2cc777e0bc51a7f9c3c859b9bb76e80c9e25d2a3104085862583707fdef9b` |
+| `01_sources/basel/Liquidity/EBA-Guidelines-on-Liquidity-Buffers.pdf` | 293.331 | — | `022daac08fc738751ec1bc04ce0d27bd9f4cb4e20fcf21ea3f37b63575b58c97` |
 
 ## vietnam_regulator
 
