@@ -63,4 +63,3 @@ Các lệnh theo nhu cầu (`--backlinks`, `--neighbors`, `--relations`, `--map`
 ## Ghi chú vận hành
 
 - Không sửa `00_schema.md` / `CLAUDE.md` / skill vụn vặt từng lần — gộp theo batch để giữ prompt cache ổn định.
-- `python "Claude outputs/log_questions.py"` — ghi câu hỏi của người dùng vào `.claude/local/question-logger/questions.jsonl`; chỉ chạy khi người dùng yêu cầu (local-only). Tuỳ chọn: `--input <file.json|jsonl>`, `--dry-run`.

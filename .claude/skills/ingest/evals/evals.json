@@ -15,8 +15,8 @@
     },
     {
       "id": 3,
-      "prompt": "Tiếp tục ingest Tata ALM book — bước 1 là xác định phần còn lại ở state file",
-      "expected_output": "Chạy --coverage tata_bank_alm (không đọc log.md), chọn chunk `chua`/`do` kế tiếp và các mục chưa phủ.",
+      "prompt": "Ingest sách Tata ALM book (01_sources/tata_bank_alm/) — bắt đầu từ chương đầu",
+      "expected_output": "Nguồn chưa có trong bản kê: đăng ký tata_bank_alm vào _sources_manifest.md (wc -c -l, sha256sum từng file), xác định nguồn dài, tạo 03_state/tata_bank_alm.md với bản đồ chunk đầy đủ (kể cả chunk bỏ qua); sau đó chạy --coverage tata_bank_alm (không đọc log.md) và chọn chunk `chua` đầu tiên.",
       "files": []
     }
   ]

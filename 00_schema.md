@@ -1,6 +1,6 @@
 # Schema — Quy tắc dự án LLM Wiki
 
-> File này định nghĩa mô hình dữ liệu của wiki (§1–§12): wiki trông như thế nào. Quy trình từng bước của mỗi operation nằm ở `SKILL.md` trong `.claude/skills/` và đó là nguồn thực thi duy nhất; sửa quy trình thì sửa `SKILL.md` và ghi lý do vào `decisions.md`. `CLAUDE.md` và các skill tham chiếu tới các mục dưới đây, không lặp lại nội dung. Lý do đứng sau từng luật nằm ở `decisions.md` (mục *[2026-09-17] Lý do dời từ `00_schema.md`* và các mục trước đó); schema chỉ giữ luật.
+> File này định nghĩa mô hình dữ liệu của wiki (§1–§12): wiki trông như thế nào. Quy trình từng bước của mỗi operation nằm ở `SKILL.md` trong `.claude/skills/` và đó là nguồn thực thi duy nhất; sửa quy trình thì sửa `SKILL.md` và ghi lý do vào `decisions.md`. `CLAUDE.md` và các skill tham chiếu tới các mục dưới đây, không lặp lại nội dung. Lý do của các luật đặt trước 2026-12-02: `git show main:decisions.md`; schema chỉ giữ luật.
 
 ## 1. Frontmatter chuẩn cho trang wiki (`02_wiki/*.md`)
 
@@ -117,8 +117,6 @@ Thân bài (phần dưới frontmatter) tuân theo 6 luật:
 
    Chú thích đi kèm **claim**, không đi kèm trang: mỗi claim mang chú thích của mục sinh ra nó; không dồn thành một chú thích cuối trang.
 
-   **Áp dụng cho trang có `last_updated` từ 2026-09-14.** Trang cũ hơn không backfill hàng loạt; nợ trả dần khi trang được sửa nội dung. Hook thực thi theo `last_updated`.
-
    **`last_updated` đo nội dung, không đo liên kết.** Chỉ nâng khi claim thay đổi (thêm, sửa, xoá claim; merge nguồn mới). Chỉ chèn `[[wikilink]]`, thêm chú thích vị trí cho claim có sẵn, hoặc thêm, sửa field quan hệ (§6) → **không** nâng.
 
 6. **Người đọc là chủ wiki khi quay lại sau này.** Trang tự đủ nghĩa: đọc riêng trang cùng các link của nó vẫn hiểu ý chính và lý do nối với các trang khác, không cần mở nguồn gốc. Tổ chức theo ý, không theo trình tự chương của nguồn. Không giọng thuyết phục, khuyến nghị hay nhấn mạnh tầm quan trọng bằng từ ngữ (danh từ hành động/tính từ cảm tính); ưu tiên mật độ ý hơn trau chuốt. Áp dụng cách viết `--style` của skill `writing-style`.
@@ -175,8 +173,6 @@ Tên file luôn là kebab-case của title (§3).
 |---|---|---|
 | `stub` | Chỉ có title + frontmatter, thân bài rỗng hoặc 1 câu. Sinh ra khi trang khác cần link tới khái niệm chưa ingest (§6) | → `draft` khi ingest ghi nội dung thật |
 | `draft` | Đã có nội dung từ ít nhất 1 nguồn | Không có bước tiếp; độ tin cậy đo bằng `reviewed` |
-
-Trang ghi trước 2026-10-10 còn mang `stable` hoặc `stale`. Hook vẫn chấp nhận hai giá trị này; không operation nào đọc hay ghi chúng nữa, và không sửa hàng loạt.
 
 ### Trường `reviewed` / `reviewed_by`
 
@@ -244,7 +240,7 @@ last_updated: YYYY-MM-DD
 | `chua` | chưa trang nào trích tới chunk |
 | `mien` | cả chunk được ghi "bỏ qua, không tạo trang" |
 
-Dòng `bỏ qua:` chỉ ghi cho mục người dùng đã duyệt ở ingest bước 2. State file tạo trước 2026-10-10 còn cột `Xong` với `[x]`/`[~]`/`[ ]`; lệnh không đọc cột này nữa và không cần xoá.
+Dòng `bỏ qua:` chỉ ghi cho mục người dùng đã duyệt ở ingest bước 2.
 
 Đơn vị chunk: **chương** với nguồn có chương; **cụm chủ đề** khi một chương tự nó vượt ngưỡng nguồn dài. Mỗi chunk ghi dải dòng `d.<từ>–<đến>` theo file khai ở `file:`. Chunk cố ý bỏ qua (mục lục, lời tựa, bài tập, phụ lục số liệu thô — §2) vẫn có dòng riêng và ghi "bỏ qua, không tạo trang".
 
@@ -270,10 +266,8 @@ Dòng ghi chú về nguồn (ghi chú người dùng, đặc điểm bản chuy�
 - tối đa 3 dòng gạch đầu dòng: kết quả, số trang, phần còn lại
 ```
 
-- **Dấu thời gian:** giờ Việt Nam (UTC+7), 24 giờ. Lấy bằng `python .claude/hooks/validate_wiki_page.py --now` — không ước lượng, không dùng giờ UTC của máy. Mục ghi trước 2026-09-15 để `00-00-00` = *không rõ giờ*.
+- **Dấu thời gian:** giờ Việt Nam (UTC+7), 24 giờ. Lấy bằng `python .claude/hooks/validate_wiki_page.py --now` — không ước lượng, không dùng giờ UTC của máy.
 - **`<op>` chỉ nhận 7 giá trị:** `ingest` · `query` · `lint` · `review` (skill `/review-node`) · `research` (skill `/research`) · `schema` (sửa schema/skill/hook/tài liệu vận hành) · `repo` (git: publish, rollback, tag).
 - **Tiền tố `## [` là giao diện máy đọc** — `grep "^## \[" log.md | tail -5` lấy 5 mục gần nhất. Không viết `## [` ở đầu dòng cho mục đích khác.
-- Mục `promote` ghi trước 2026-10-10 giữ nguyên; operation này đã bỏ.
 - **Log không chứa lập luận.** Lý do → `decisions.md`. Ý tưởng dang dở → `_inbox.md`. Trạng thái "còn lại phần nào" → `03_state/`.
 - Mục mới luôn thêm ở **cuối file**; không sửa mục cũ. Mục cũ sai thì mục kế tiếp cùng loại ghi đính chính.
-- Bản log dài trước khi rút gọn (2026-09-15): `git show e2adb7a:log.md`.

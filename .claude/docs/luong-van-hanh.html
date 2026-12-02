@@ -118,7 +118,6 @@ a{color:var(--accent)}
     <li><a href="#lenh">Lệnh kiểm</a></li>
     <li><a href="#luat">Quy tắc bắt buộc</a></li>
     <li><a href="#ho-so">Hồ sơ vận hành</a></li>
-    <li><a href="#hien-tai">Trạng thái 2026-10-10</a></li>
   </ol>
 </nav>
 
@@ -333,7 +332,6 @@ flowchart LR
 <tr><td>Nguồn nào nạp tới đâu <span class="tag n">Mới</span></td><td>Bản kê + <code>--coverage</code></td><td>Máy tính</td></tr>
 <tr><td>Trang sót index, mồ côi, link chết</td><td>Quét <code>02_wiki/</code></td><td><code>--all</code></td></tr>
 </tbody></table></div>
-<p>Hai giá trị <code>stable</code> và <code>stale</code> còn trên trang ghi trước 2026-10-10. Hook vẫn chấp nhận; không operation nào đọc hay ghi chúng nữa. Cột <code>Xong</code> trong state file cũ cũng vậy.</p>
 
 <h2 id="phan-hoi">Việc ngoài phạm vi đi đâu</h2>
 <div class="table-wrap"><table>
@@ -397,23 +395,7 @@ flowchart LR
 <tr><td><code>.claude/session_handoffs/</code></td><td>Một file mới mỗi lần người dùng gọi <code>/handoff</code></td><td>Transcript, diff</td></tr>
 </tbody></table></div>
 
-<h2 id="hien-tai">Trạng thái ngày 2026-10-10</h2>
-<p>Số đo ngay sau khi áp cơ chế mới. Lấy lại bằng <code>--lint</code> và <code>--coverage</code>.</p>
-<div class="table-wrap"><table>
-<thead><tr><th>Nguồn</th><th class="num">phu</th><th class="num">do</th><th class="num">chua</th><th class="num">mien</th></tr></thead>
-<tbody>
-<tr><td><code>bindseil_monetary_policy</code></td><td class="num">12</td><td class="num">5</td><td class="num">0</td><td class="num">1</td></tr>
-<tr><td><code>cargill_central_bank_policy</code></td><td class="num">5</td><td class="num">12</td><td class="num">0</td><td class="num">2</td></tr>
-<tr><td><code>choudhry_analysing_yield_curve</code></td><td class="num">0</td><td class="num">13</td><td class="num">1</td><td class="num">2</td></tr>
-<tr><td><code>clippings</code></td><td class="num">50</td><td class="num">11</td><td class="num">18</td><td class="num">3</td></tr>
-<tr><td><code>fixed_income_during</code></td><td class="num">16</td><td class="num">23</td><td class="num">0</td><td class="num">3</td></tr>
-<tr><td><code>imf_macro_accounting</code></td><td class="num">27</td><td class="num">5</td><td class="num">0</td><td class="num">4</td></tr>
-<tr><td><code>tata_bank_alm</code></td><td class="num">2</td><td class="num">6</td><td class="num">0</td><td class="num">2</td></tr>
-<tr><td><b>Tổng 223 chunk</b></td><td class="num">112</td><td class="num">75</td><td class="num">19</td><td class="num">17</td></tr>
-</tbody></table></div>
-<p>Nợ còn mở: 4 trang mồ côi, 16 trang stub, 37 file nguồn chưa kê, 154 trang vượt ngưỡng kích thước, 319 trang có tín hiệu văn phong cần đọc tay.</p>
-
-<footer>Nguồn của trang này: <code>CLAUDE.md</code>, <code>00_schema.md</code>, <code>.claude/skills/*/SKILL.md</code>, <code>decisions.md</code> mục 2026-10-10 "Tối giản vận hành". Khi skill hoặc schema đổi, cập nhật file <code>.claude/docs/luong-van-hanh.html</code>.</footer>
+<footer>Nguồn của trang này: <code>CLAUDE.md</code>, <code>00_schema.md</code>, <code>.claude/skills/*/SKILL.md</code>; lý do các quyết định trước 2026-12-02: <code>git show main:decisions.md</code>. Khi skill hoặc schema đổi, cập nhật file <code>.claude/docs/luong-van-hanh.html</code>.</footer>
 </main>
 </div>
 <script type="module">
