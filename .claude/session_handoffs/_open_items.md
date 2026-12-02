@@ -15,5 +15,3 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - Evals `query`, `research`, `review-node` đã xoá | viết lại khi wiki mới có nội dung | `.claude/skills/*/evals/`
 
 ## E. Vặt
-
-- Nhánh `20261202_V2` chưa push lên `origin` | push khi người dùng yêu cầu | —
