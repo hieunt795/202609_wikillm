@@ -1,6 +1,6 @@
 ---
 type: sources-manifest
-last_updated: 2026-10-10
+last_updated: 2026-12-06
 ---
 
 Xuất xứ và checksum của các nguồn trong `01_sources/`.
@@ -32,8 +32,9 @@ Xuất xứ và checksum của các nguồn trong `01_sources/`.
 | `clippings` | `Clippings/` | Nguồn dài | `03_state/clippings.md` |
 | `alm_book` | `alm book/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `basel` | `basel/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
-| `basel_lcr` | `basel/LCR/` | Nguồn dài | `03_state/basel_lcr.md` |
-| `basel_srp50` | `basel/Liquidity/` | Nguồn ngắn | — |
+| `basel_lcr` | `alm/01. Liquidity & Funding Risk/` | Nguồn dài | `03_state/basel_lcr.md` |
+| `basel_srp50` | `alm/01. Liquidity & Funding Risk/` | Nguồn ngắn | — |
+| `alm` | `alm/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `vietnam_regulator` | `vietnam-regulator/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `tt50_2026_sbv` | `vietnam-regulator/alm/TT50_2026_SBV/` | Nguồn dài | `03_state/tt50_2026_sbv.md` |
 | `tt83_2025_sbv` | `vietnam-regulator/alm/TT83_2025_SBV/` | Nguồn dài | `03_state/tt83_2025_sbv.md` |
@@ -388,15 +389,16 @@ Lint 2026-10-12: `ALM P10 UpdateTT50 (P3)…` cập nhật 6.219 → 6.193 byte 
 
 | | |
 |---|---|
-| Nhan đề | Văn bản của Basel Committee (Basel Framework, bcbs144, bcbs155, bcbs238, d368, insights59) và hướng dẫn của EBA, ECB về ICAAP, ILAAP, IRRBB, CSRBB và stress test |
-| Phân loại | Nguồn dài (`00_schema.md` §10) — 5.992 KB / 34.870 dòng trên 11 file `.md` |
-| Nguồn file | File `.md` chuyển đổi ngoài dự án, đặt trong `01_sources/basel/` |
+| Nhan đề | Phần còn lại của thư mục `basel/` sau khi người dùng dọn ngày 2026-12-03: *ECB Guide to the internal capital adequacy assessment process (ICAAP)*, July 2026 (European Central Bank). Văn bản Basel, EBA, ECB về thanh khoản, IRRBB, FTP và stress test đã chuyển sang `alm/` (source id `alm`) |
+| Phân loại | Nguồn dài (`00_schema.md` §10) — 1 file PDF, chưa có bản `.md`; thư mục con `Stress test/` rỗng |
+| Nguồn file | PDF đặt trong `01_sources/basel/`; `BaselFramework/`, `LCR/`, `Liquidity/` không còn trên đĩa |
 | Tiến độ ingest | Chưa ingest — đăng ký ở lượt lint 2026-10-10; tác giả, năm xuất bản và việc tách source id theo từng tài liệu bổ sung ở lượt ingest đầu |
 
 | Đường dẫn | Bytes | Dòng | SHA-256 |
 |---|---|---|---|
+| `01_sources/basel/ICAAP-supervisory_guides202607_icaap.en.pdf` | 879.910 | — | `9475f095e612e89b7200b8371a273fceebbf936b02b1a3f65c6d77c5b9913667` |
 
-Lint 2026-10-12: 11 dòng file `basel/*.md` đã bỏ khỏi bảng vì file không còn trên đĩa (thư mục đổi cấu trúc). Các thư mục con mới (`BaselFramework/`, `IRRBB-d368/`, `LEV/`, `NSF/`) chưa kê; đăng ký khi ingest.
+Lint 2026-10-12: 11 dòng file `basel/*.md` đã bỏ khỏi bảng vì file không còn trên đĩa (thư mục đổi cấu trúc). 2026-12-03: các thư mục con `BaselFramework/`, `IRRBB-d368/`, `LEV/`, `NSF/` không còn trên đĩa.
 
 ## basel_lcr
 
@@ -404,16 +406,17 @@ Lint 2026-10-12: 11 dòng file `basel/*.md` đã bỏ khỏi bảng vì file kh�
 |---|---|
 | Nhan đề | *LCR — Liquidity Coverage Ratio* (chuẩn mực LCR trong Basel Framework, gồm LCR10, LCR20, LCR30, LCR31, LCR40, LCR90, LCR99) |
 | Tác giả | Basel Committee on Banking Supervision (BCBS) |
-| Xuất bản | Bank for International Settlements; bản xuất từ Basel Framework trên www.bis.org ngày 17/12/2025 — © Bank for International Settlements 2025 |
-| Phân loại | Nguồn dài (`00_schema.md` §10) — 268 KB / 1.421 dòng, 1 file `.md` |
-| Nguồn file | File `.md` chuyển đổi ngoài dự án, đặt trong `01_sources/basel/LCR/`; cùng thư mục có `LCR_meta.json` và 2 ảnh `.jpeg` không kê |
+| Xuất bản | Bank for International Settlements; PDF xuất từ Basel Framework trên www.bis.org ngày 03/12/2026 — © Bank for International Settlements 2026 (thay bản cũ xuất 17/12/2025) |
+| Phân loại | Nguồn dài (`00_schema.md` §10) — 233 KB / 1.540 dòng, 1 file `.md` (kèm PDF 94 trang) |
+| Nguồn file | File `.md` chuyển đổi từ `LCR-basel-framework-standard-LCR.pdf` và chuẩn hóa ngoài dự án (công thức LaTeX phiên từ ảnh ở LCR20.4, LCR30.38, LCR30.39, LCR40.1), đặt trong `01_sources/alm/01. Liquidity & Funding Risk/`; thay bản cũ `01_sources/basel/LCR/LCR.md` (274.583 byte, 1.421 dòng, đã dọn ngày 2026-12-03) |
 | Tiến độ ingest | `03_state/basel_lcr.md` |
 
-Chương LCR cũng nằm trong `01_sources/basel/BaselFramework/BaselFramework.md` (d.14570 trở đi). Chú thích của wiki trỏ tới `LCR.md`.
+Chú thích mới của wiki trỏ tới `LCR-basel-framework-standard-LCR_normalized.md` (1.540 dòng); các trang `basel_lcr` ghi trước 2026-12-06 còn giữ dải dòng của bản cũ `LCR.md` (1.421 dòng) và được cập nhật dần khi chạm tới hoặc review.
 
 | Đường dẫn | Bytes | Dòng | SHA-256 |
 |---|---|---|---|
-| `01_sources/basel/LCR/LCR.md` | 274.583 | 1.421 | `5ce7314e121d84c291b0bb10f7cbdbd718c025e0cd1624fc8a4976935c634f84` |
+| `01_sources/alm/01. Liquidity & Funding Risk/LCR-basel-framework-standard-LCR_normalized.md` | 238.139 | 1.540 | `7c23d19376c1a7427a167c87741b69eb0b3fc4c67c3bce3338eb3885416c2278` |
+| `01_sources/alm/01. Liquidity & Funding Risk/LCR-basel-framework-standard-LCR.pdf` | 580.235 | — | `4db58e7a75d9f6ed7262a130c62d20fd4427f4c48c46571bfc86aae41a20304a` |
 
 ## basel_srp50
 
@@ -423,15 +426,55 @@ Chương LCR cũng nằm trong `01_sources/basel/BaselFramework/BaselFramework.m
 | Tác giả | Basel Committee on Banking Supervision (BCBS) |
 | Xuất bản | Bank for International Settlements; PDF xuất từ Basel Framework trên www.bis.org ngày 29/11/2026 — © Bank for International Settlements 2026 |
 | Phân loại | Nguồn ngắn (`00_schema.md` §10) — 63 KB / 584 dòng, 1 file `.md`; không cần file trạng thái |
-| Nguồn file | File `.md` chuyển đổi từ PDF và chuẩn hóa ngày 2026-11-29 (báo cáo `Claude outputs/doi-chieu-2026-11-29-basel-framework-SRP50.md`), người dùng chép vào `01_sources/basel/Liquidity/` |
+| Nguồn file | File `.md` chuyển đổi từ PDF và chuẩn hóa ngày 2026-11-29 (báo cáo `Claude outputs/doi-chieu-2026-11-29-basel-framework-SRP50.md`), người dùng chép vào `01_sources/basel/Liquidity/`; ngày 2026-12-03 người dùng chuyển sang `01_sources/alm/01. Liquidity & Funding Risk/` và đổi tên file |
 | Tiến độ ingest | 2026-11-29: đã nạp trọn 50.1–50.92 (2 lượt) |
 
-Chương SRP50 cũng nằm trong `01_sources/basel/BaselFramework/BaselFramework.md` (d.18791 trở đi). Chú thích của wiki trỏ tới file `Liquidity/`. Bản `.md` thiếu Figure 1 (50.65, PDF không hiển thị hình); d.299 và d.390 có ghi chú của bản chuyển đổi, không phải lời của BCBS.
+Chú thích của wiki trỏ tới file `_normalized.md`. Đầu file `.md` vẫn ghi tên PDF cũ `basel-framework-chapter-SRP-50-81531.pdf` và ngày tạo PDF 29/11/2026; PDF hiện có là bản BIS tạo lại ngày 03/12/2026 (cùng kích thước, khác hash), file `.md` giữ nguyên hash nên số dòng không đổi. Bản `.md` thiếu Figure 1 (50.65, PDF không hiển thị hình); d.299 và d.390 có ghi chú của bản chuyển đổi, không phải lời của BCBS.
 
 | Đường dẫn | Bytes | Dòng | SHA-256 |
 |---|---|---|---|
-| `01_sources/basel/Liquidity/basel-framework-SRP50_normalized.md` | 64.461 | 584 | `7685d3fc41491db6f7e38409caa16a6d769bcbeb69208ebbdc8c2b3171df4ca4` |
-| `01_sources/basel/Liquidity/basel-framework-chapter-SRP-50-81531.pdf` | 187.398 | — | `b81d83e61126c4c8196e0ed3fa836750a39f3d0580f9b6a1fae91e349661f335` |
+| `01_sources/alm/01. Liquidity & Funding Risk/SRP-50-basel-framework-SRP50_normalized.md` | 64.461 | 584 | `7685d3fc41491db6f7e38409caa16a6d769bcbeb69208ebbdc8c2b3171df4ca4` |
+| `01_sources/alm/01. Liquidity & Funding Risk/SRP-50-Liq-basel-framework-chapter-SRP-50-81531.pdf` | 187.398 | — | `d7ea719d096ad01361d5bbe7548d95833ec51c36c2720562d9daa0a315dadd36` |
+
+## alm
+
+| | |
+|---|---|
+| Nhan đề | Văn bản quản lý thanh khoản, IRRBB, FTP và stress test, xếp theo 4 thư mục con. **Thanh khoản (`01. Liquidity & Funding Risk/`):** BCBS *Principles for Sound Liquidity Risk Management and Supervision* (bcbs144, 09/2008, PDF + `.md`); Basel Consolidated Guidelines LQY10 và LQY20 (bis.org, 2026, `.md` clipping); CEBS *Guidelines on Liquidity Buffers & Survival Periods* (12/2009, PDF + `.md`); ECB *Guide to ILAAP* (11/2018, PDF + `.md`); BCBS *Basel III: LCR and liquidity risk monitoring tools* (01/2013, PDF); BCBS *Basel III: NSFR* (10/2014, PDF); Basel Framework NSF (PDF tạo 03/12/2026); BCBS *Monitoring tools for intraday liquidity management* (bcbs248, 04/2013, PDF); ECB *Sound practices for managing intraday liquidity risk* (11/2024, PDF); BCBS Working Paper 47 *Literature review on non-maturity deposit stability* (02/2026, PDF). **IRRBB (`02. IRRBB/`):** Basel Framework SRP31 và SRP98 (PDF); BCBS Consultative Document *IRRBB — Additional Pillar 2 guidance* (11/2026, PDF + `.md`); EBA/GL/2022/14 về IRRBB và CSRBB (PDF). **FTP (`03. Funds Transfer Pricing (FTP)/`):** FRB/FDIC/OCC *Interagency Guidance on FTP* (`.md` clipping); FSI Occasional Paper 10 *Liquidity transfer pricing: a guide to better practice* (Grant, 12/2011, PDF). **Stress test (`05. Stress Testing/`):** BCBS *Stress testing principles* (d450, 10/2018, PDF) và bản hợp nhất RMA30 (`.md` clipping); ECB *LiST 2019 methodological note* (02/2019, PDF + `.md`); FSI Insights 59 *Liquidity stress tests for banks* (10/2024, PDF). Chương SRP50 cùng thư mục là source id riêng `basel_srp50` |
+| Phân loại | Nguồn dài (`00_schema.md` §10) — 1.187 KB / 9.191 dòng trên 9 file `.md`, cùng 17 file PDF |
+| Nguồn file | Người dùng đặt vào `01_sources/alm/` ngày 2026-12-03. File `_normalized.md` chuyển đổi từ PDF cùng thư mục, ngoài dự án; file `.md` có frontmatter `clippings` là trang bis.org hoặc federalreserve.gov lưu bằng web clipper. Hai file `ssm-ilaap-guide-201811_normalized.md` và `ssm-list2019-methodological-note_normalized.md` ghi đường dẫn PDF cũ (`01_sources/basel/…`) trong chú thích đầu file; PDF tương ứng nay nằm cùng thư mục với file `.md` |
+| Tiến độ ingest | Chưa ingest — đăng ký ngày 2026-12-03; tác giả và việc tách source id theo từng tài liệu bổ sung ở lượt ingest đầu |
+
+`LCR-201301-…pdf` là bản Basel III LCR năm 2013, khác bản `LCR-basel-framework-standard-LCR_normalized.md` (Basel Framework, xuất 03/12/2026) mà `basel_lcr` dẫn; số dòng của `basel_lcr` không áp sang file này.
+
+| Đường dẫn | Bytes | Dòng | SHA-256 |
+|---|---|---|---|
+| `01_sources/alm/01. Liquidity & Funding Risk/EBA-Guidelines-on-Liquidity-Buffers.pdf` | 293.331 | — | `022daac08fc738751ec1bc04ce0d27bd9f4cb4e20fcf21ea3f37b63575b58c97` |
+| `01_sources/alm/01. Liquidity & Funding Risk/EBA-Guidelines-on-Liquidity-Buffers_normalized.md` | 67.542 | 451 | `46f2cc777e0bc51a7f9c3c859b9bb76e80c9e25d2a3104085862583707fdef9b` |
+| `01_sources/alm/01. Liquidity & Funding Risk/LCR-201301-standards-basel-iii-liquidity-coverage-ratio-and-liquidity-risk-monitoring-tools.pdf` | 441.806 | — | `cb2d45abd8a04243c750d6eea841129897ad1a2f72296574ea18a394719f9c33` |
+| `01_sources/alm/01. Liquidity & Funding Risk/LQ10-Liquidity risk management and supervision.md` | 330.698 | 2.482 | `0166309979492858f8368317b59ae2bd01563759c317f57603b49fe10016c738` |
+| `01_sources/alm/01. Liquidity & Funding Risk/LQ20-Supervisory market-based indicators of liquidity.md` | 86.066 | 626 | `41e9a02387e3bb01ef5f9b5513da9e44b63aa205eb425209afb8aaf3f9fce379` |
+| `01_sources/alm/01. Liquidity & Funding Risk/NSFR-201410-standards-basel-iii-net-stable-funding-ratio.pdf` | 413.992 | — | `b0b4108cf49fdafb11381b56361770c6a8d037523757eba2c15956b7aab00666` |
+| `01_sources/alm/01. Liquidity & Funding Risk/NSFR-basel-framework-standard-NSF.pdf` | 229.250 | — | `496bc01deed90e5da5c0487231bb667af96ba677c6a68532c536028402f011ae` |
+| `01_sources/alm/01. Liquidity & Funding Risk/bcbs144-200809-guidelines-principles-sound-liquidity-risk-management-and-supervision.pdf` | 156.793 | — | `37f3a8babd0a6161fc7cc97988656173506b5d0f18a4360f4dc140a354691dbf` |
+| `01_sources/alm/01. Liquidity & Funding Risk/bcbs144-principles-sound-liquidity_normalized.md` | 127.017 | 676 | `02d65b0fb5e1c4e54ab65c54036760230d59c9b43c4624158e7f673d866bda3a` |
+| `01_sources/alm/01. Liquidity & Funding Risk/intraday-201304-standards-monitoring-tools-intraday-liquidity-management.pdf` | 349.864 | — | `7a4c06267ed84ccd789a802152a4c039eb97a1e5b2c5c3846e1da9b6023094a1` |
+| `01_sources/alm/01. Liquidity & Funding Risk/intraday-ECB-ssm.Sound_practices_for_managing_intraday_liquidity_risk_202411~aec6d34ffa.en.pdf` | 797.208 | — | `b943a1325cc076333a64acbc108455d5eea769688d2e4e09471086a7fbb64598` |
+| `01_sources/alm/01. Liquidity & Funding Risk/literature-review-non-maturity-deposit-stability-established-factors-and-recent-developments.pdf` | 464.224 | — | `032867366af5cfb86bf76f79163335ce343807bae1bdacb57f55d6e27e97497b` |
+| `01_sources/alm/01. Liquidity & Funding Risk/ssm-ilaap-guide-201811_normalized.md` | 89.763 | 753 | `d164207a44dd76d3b1599aa54a281ebeadcc253c4ff2de180b003b19eaadbb5a` |
+| `01_sources/alm/01. Liquidity & Funding Risk/ssm.ilaap_guide_201811.en.pdf` | 348.246 | — | `55d7f3a22411b1b5cd8ba7485cf92921b675ac3d90c757b4e5a8fcbaa3bbe2c4` |
+| `01_sources/alm/02. IRRBB/Guidelines on IRRBB and CSRBB.pdf` | 1.088.736 | — | `8050134f0d9c63610b0535991f49d6965879063782bfb0de36727a118e0629ed` |
+| `01_sources/alm/02. IRRBB/SRP-31-basel-framework-chapter-SRP-31-81550.pdf` | 349.984 | — | `92eacd7290fca5f62d2fce6a13074cfe54389afd86bd1fbb09b943d338f54386` |
+| `01_sources/alm/02. IRRBB/SRP-98-basel-framework-chapter-SRP-98-81549.pdf` | 222.217 | — | `441ad132c0f93bf99a1f0d2478c527cc027f58762d6c020eaa8f52d42ac1f5bd` |
+| `01_sources/alm/02. IRRBB/interest-rate-risk-banking-book-additional-pillar-2-guidance_0.pdf` | 770.642 | — | `5fcc0bcb79a484ae9a3163be32c9de2a5c27eda7b7177fc2e1285c324d57f3a3` |
+| `01_sources/alm/02. IRRBB/irrbb-pillar2-guidance-cd2026_normalized.md` | 181.105 | 1.396 | `a1666377f21341750ce75b68f7da78e8cc6bd07e187b13f5cd6b171ee7765091` |
+| `01_sources/alm/03. Funds Transfer Pricing (FTP)/FTP-fsi-paper-10-liquidity-transfer-pricing-guide-better-practice.pdf` | 294.664 | — | `2fd25b2c8d4ce8b7008ba79f3bc3619146fdd6fba3d2c79da210026c92b6feae` |
+| `01_sources/alm/03. Funds Transfer Pricing (FTP)/Interagency Guidance on Funds Transfer Pricing Related to Funding and Contingent Liquidity Risks.md` | 61.762 | 348 | `7066633c69bf4d262592e29524e6aa4b27871a2930b5d0419215d4a8a4c0b9f6` |
+| `01_sources/alm/05. Stress Testing/201810-guidelines-stress-testing-principles.pdf` | 213.251 | — | `4458fc5a719b9e7198cec54491035134f0be583bc47f9b57821a58dc34259b1a` |
+| `01_sources/alm/05. Stress Testing/Stress testing.md` | 91.889 | 1.027 | `1bf83e29ec05d89cabb5021fd7b691e5bdacdf17713122dba747a6becd7bf264` |
+| `01_sources/alm/05. Stress Testing/fsi-insight-59-liquidity-stress-tests-banks-range-practices-and-possible-developments.pdf` | 495.209 | — | `8c4d51b71e8e817a40873120597674300d2d57766bc9e3be5c16dee497e39883` |
+| `01_sources/alm/05. Stress Testing/ssm-list2019-methodological-note_normalized.md` | 180.333 | 1.432 | `0ba9f564e3bc4e9c4835cef98be6f815ad29bb53622921e68574eee6ba95d014` |
+| `01_sources/alm/05. Stress Testing/ssm.ECB_sensitivity_analysis_of_liquidity_risk-stress_test_2019-methodological_note_20190206~6771e88926.en.pdf` | 654.119 | — | `ca8e8ce8594d3f6244d71f902e658c70648427d4f5f42af80165639e03a000d3` |
 
 ## vietnam_regulator
 

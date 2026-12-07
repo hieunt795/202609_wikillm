@@ -966,6 +966,7 @@
 - [[the-hqla-stock-weights-three-asset-levels-by-haircut-under-40-and-15-percent-caps]] — *(tổng quan nhóm)* tử số của LCR: bảng từng thành phần của ba cấp với hệ số, haircut và trần; ba cửa điều kiện, đa dạng hóa, 30 ngày chống hiệu ứng vách, hai ngoại lệ (LCR31 và Shari'ah)
 - [[high-quality-liquid-assets-hqla]] — HQLA, tử số của LCR: kho tài sản không bị ràng buộc, định giá trong điều kiện căng thẳng
 - [[hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics]] — 4 đặc tính cơ bản và 3 đặc tính thị trường của HQLA
+- [[hqla-market-related-characteristics-are-an-active-market-low-volatility-and-flight-to-quality]] — 3 đặc tính thị trường của HQLA: thị trường sôi động, biến động thấp, nơi trú ẩn
 - [[hqla-operational-requirements]] — yêu cầu vận hành: kiểm soát của treasury, năng lực bán, bán thử định kỳ, phòng hộ
 - [[unencumbered-assets]] — tài sản không bị ràng buộc: định nghĩa, rổ bảo đảm, tái thế chấp
 - [[level-1-assets]] — Level 1: không trần, haircut 0%; tiền mặt, dự trữ ngân hàng trung ương, chứng khoán chính phủ trọng số 0%

@@ -15,4 +15,4 @@ TT50 bắt buộc ngân hàng xây kế hoạch và đặt các hạn mức cầ
 
 Đây là điều kiện đứng riêng, không gắn với ngưỡng [[liquidity-coverage-ratio-lcr|LCR]] (suy từ vị trí của khoản trong Điều 14, nguồn không nói thẳng). Cùng khoản 5, ngân hàng còn phải quản lý thanh khoản của hoạt động trong và ngoài bảng cân đối, tính thanh khoản của tài sản và nợ phải trả, độ lệch kỳ hạn giữa huy động và sử dụng vốn, và sự đa dạng của mô hình kinh doanh cùng chiến lược huy động (tt50_2026_sbv, Điều 14, khoản 5a, d.487).
 
-Cách làm giống tín dụng mùa vụ mà chuẩn Basel nhắc trong [[contingency-funding-plan|kế hoạch tài trợ dự phòng]] (basel_lcr, LCR20, 20.6 chú thích, d.94), nhưng ở TT50 yêu cầu là tăng dự trữ để ứng phó với đỉnh nhu cầu, không phải vay bổ sung. Phần so sánh này là suy từ hai nguồn, không có nguồn nào nói thẳng.
+Cách làm giống tín dụng mùa vụ mà chuẩn Basel nhắc trong [[contingency-funding-plan|kế hoạch tài trợ dự phòng]] (basel_lcr, LCR20, 20.6 chú thích, d.124), nhưng ở TT50 yêu cầu là tăng dự trữ để ứng phó với đỉnh nhu cầu, không phải vay bổ sung. Phần so sánh này là suy từ hai nguồn, không có nguồn nào nói thẳng.

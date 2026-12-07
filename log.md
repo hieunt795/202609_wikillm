@@ -1923,3 +1923,107 @@ Rà lại bảng cân đối MA/DMB (Box 5.1/5.2/5.5/5.6) và công thức số 
 
 ## [2026-11-29:15-15-53] repo | commit và push lên origin/main
 - Hai commit: nạp và review basel_srp50 (wiki, state, log); skill handoff cùng handoff 2026-11-29 và _open_items.md.
+
+## [2026-12-03:23-13-41] lint | đăng ký lại nguồn sau khi người dùng dọn 01_sources
+- Manifest: `basel_srp50` trỏ sang `alm/01. Liquidity & Funding Risk/` (.md trùng hash; PDF tạo lại 03/12/2026, hash mới); thêm source id `alm` kê 26 file; mục `basel` chỉ còn PDF ICAAP.
+- `--verify-sources`: còn thiếu `basel/LCR/LCR.md` (hoãn theo người dùng), 6 file chưa kê ngoài `alm/`. `--all` sạch.
+
+## [2026-12-06:21-19-18] ingest | basel_lcr LCR10 Treatment of liquidity transfer restrictions (10.7–10.8)
+- Cập nhật `03_state/_sources_manifest.md` và `03_state/basel_lcr.md` sang `LCR-basel-framework-standard-LCR_normalized.md` (1.540 dòng) + PDF; tạo mới 0, cập nhật 1 trang (`liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr`: siết chi tiết 10.7–10.8, cập nhật dải dòng 10.7/10.8/30.21/30.22, thêm link + `related` sang `hqla-operational-requirements`).
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +1 link, `DOI HANG: hqla-operational-requirements (189 -> 133)`.
+- Còn lại: phạm vi lượt này chỉ gồm 10.7–10.8; 119 trang `basel_lcr` khác còn giữ dải dòng bản `LCR.md` cũ.
+
+## [2026-12-06:21-26-42] ingest | basel_lcr LCR10 Currencies (10.9)
+- Tạo mới 0, cập nhật 1 trang (`lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency`: siết chi tiết 10.9 theo phương án B, dẫn chiếu LCR30.29, cập nhật dải dòng 10.9/30.27/31.13, nâng `last_updated: 2026-12-06`) và thêm backlink + `related` 2 chiều với `significant-currency` (không nâng `last_updated` của `significant-currency`).
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +3 link so với HEAD (+2 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- Còn lại: toàn bộ các mục nội dung của `LCR10` (`10.1–10.9`) đều đã có trang; chỉ còn `10.1–10.6` giữ dải dòng bản `LCR.md` cũ và tiêu đề mở chương `d.20–29`.
+
+## [2026-12-06:21-32-49] ingest | basel_lcr LCR20 (20.1–20.3 và FAQ1)
+- Tạo mới 0, cập nhật 3 trang (`liquidity-coverage-ratio-lcr` đổi dải dòng 20.1 và LCR20, không nâng `last_updated`; `lcr-stress-scenario-combines-idiosyncratic-and-market-wide-shocks-over-30-days` và `lcr-is-a-minimum-that-banks-supplement-with-longer-horizon-internal-liquidity-stress-tests` siết chi tiết 20.2–20.3/FAQ1, đổi dải dòng, nâng `last_updated: 2026-12-06`) cùng backlink + `related` 2 chiều với `climate-risk-transmission-channels-impact-bank-balance-sheets-and-ftp-pricing`.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +5 link so với HEAD (+2 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- Còn lại trong `LCR20`: `20.4–20.8` (cùng `20.6 FAQ1`) còn giữ dải dòng bản `LCR.md` cũ.
+
+## [2026-12-07:21-44-28] ingest | basel_lcr LCR10 (10.1–10.9 và lời mở chương)
+- Tạo mới 0; merge vào `lcr-applies-to-internationally-active-banks-on-a-consolidated-basis` (link SRP50 qua `basel-liquidity-monitoring-metrics`, thêm câu về đồng tiền báo cáo, nâng `last_updated: 2026-12-07`) cùng backlink `part_of` từ `lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency`; đổi 22 chú thích LCR10 trên 10 trang sang dải dòng bản chuẩn hoá, không nâng `last_updated`. Bản kê: cập nhật byte/SHA dòng LCR.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+3 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- LCR10 phủ 76%, 0 mục chưa phủ; chunk kế tiếp `LCR30` (còn 1 mục) hoặc `LCR90`.
+
+## [2026-12-07:21-45-57] ingest | basel_lcr LCR20 (20.1–20.3, đổi dải dòng)
+- Tạo mới 0, claim mới 0; đổi 9 chú thích 20.1–20.3 sang dải dòng bản chuẩn hoá trên 4 trang (`bank-liquidity-rules-pair-a-stressed-30-day-hqla-buffer-with-ratio-limits-on-funding-structure`, `hqla-size-must-cover-stress-net-outflows-and-the-lcr-minimum`, `liquidity-stress-scenarios-use-10-years-of-history-and-run-off-rates-no-lower-than-the-circular`, `tt83-liquidity-stress-tests-run-idiosyncratic-system-wide-and-combined-scenarios`), không nâng `last_updated`.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+0 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- Còn lại trong `LCR20`: `20.4–20.8` (cùng `20.6 FAQ1`) còn giữ dải dòng bản `LCR.md` cũ.
+
+## [2026-12-07:21-47-16] ingest | basel_lcr LCR20 (20.4)
+- Tạo mới 0; merge `liquidity-coverage-ratio-lcr` (tham số mẫu số ở LCR30 và LCR40) và sửa claim suy luận ở `bank-liquidity-rules-pair-a-stressed-30-day-hqla-buffer-with-ratio-limits-on-funding-structure` (đánh dấu "suy từ 20.4"), cả hai nâng `last_updated: 2026-12-07`; đổi 9 chú thích 20.4 sang d.96–103 trên 6 trang.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+0 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- Còn lại trong `LCR20`: `20.5–20.8` (cùng `20.6 FAQ1`) còn giữ dải dòng bản `LCR.md` cũ.
+
+## [2026-12-07:21-50-19] ingest | basel_lcr LCR20 (20.5, đổi dải dòng)
+- Tạo mới 0, claim mới 0; đổi 11 chú thích 20.5 từ d.72 sang d.105 trên 8 trang, không nâng `last_updated`.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+0 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- Còn lại trong `LCR20`: `20.6–20.8` (cùng `20.6 FAQ1`) còn giữ dải dòng bản `LCR.md` cũ.
+
+## [2026-12-07:21-52-10] ingest | basel_lcr LCR20 (20.6, chú thích 2, FAQ1)
+- Tạo mới 0; merge `supervisory-response-to-an-lcr-below-100-percent-is-proportionate-to-the-shortfall` (căn cứ mục tiêu và định nghĩa LCR, nhất quán với khung an toàn; nâng `last_updated: 2026-12-07`); đổi 17 chú thích 20.6 sang d.107–128 trên 7 trang.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+0 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- Còn lại trong `LCR20`: `20.7–20.8` còn giữ dải dòng bản `LCR.md` cũ.
+
+## [2026-12-07:21-53-17] ingest | basel_lcr LCR20 (20.7–20.8, đổi dải dòng)
+- Tạo mới 0, claim mới 0; đổi 9 chú thích 20.7–20.8 sang d.130 và d.132 trên 4 trang, thêm chú thích 20.8 còn thiếu ở `bank-liquidity-rules-pair-a-stressed-30-day-hqla-buffer-with-ratio-limits-on-funding-structure`; không nâng `last_updated`.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+0 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- `LCR20` hết dải dòng bản `LCR.md` cũ (phủ 93%); chunk kế tiếp `LCR30` (còn 1 mục) hoặc `LCR90`.
+
+## [2026-12-07:21-56-25] ingest | basel_lcr LCR30 (đổi dải dòng toàn chương)
+- Tạo mới 0, claim mới 0; đổi 128 chú thích LCR30 sang dải dòng bản chuẩn hoá trên 27 trang, đánh lại số footnote theo bản mới (3→5, 7→9, 11→13, 12→14, 14–15→16–17, 16→18, 17→19); không nâng `last_updated`.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+0 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- `LCR30` phủ 85%, 0 mục chưa phủ; chưa trang nào dẫn footnote `[^3]`, `[^7]`, `[^11]`, `[^12]` và 30.45 FAQ5–6. Chunk kế tiếp `LCR31` hoặc `LCR90`.
+
+## [2026-12-07:22-06-05] ingest | basel_lcr LCR31 (đổi dải dòng toàn chương)
+- Tạo mới 0, claim mới 0; đổi 104 chú thích LCR31 sang dải dòng bản chuẩn hoá trên 13 trang, đánh lại số footnote theo bản mới (cũ + 19, vd 5→24, 19→38); không nâng `last_updated`.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+0 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- `LCR31` phủ 84%, 0 mục chưa phủ; chưa trang nào dẫn 31.32, 31.43 và footnote `[^30]`, `[^33]`–`[^37]`, `[^39]`–`[^41]`. Chunk kế tiếp `LCR40` hoặc `LCR90`.
+
+## [2026-12-07:22-08-15] ingest | basel_lcr LCR30 (30.1, chú thích 3)
+- Tạo mới 0; merge `high-quality-liquid-assets-hqla` (điều kiện thanh khoản khi căng thẳng và đủ chuẩn ngân hàng trung ương theo 30.1, chú thích 3, chú thích 30.1 cho vế phủ dòng ra ròng 30 ngày; nâng `last_updated: 2026-12-07`).
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+0 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- `LCR30` phủ 81% (số cũ 85% tính cả chú thích LCR31 dải dòng cũ rơi vào d.402–451); còn chưa dẫn: footnote `[^7]`, `[^11]`, `[^12]`, `[^15]`, 30.45 FAQ5–6.
+
+## [2026-12-07:22-10-57] ingest | basel_lcr LCR30 (30.2–30.5, chú thích 4)
+- Tạo mới 0; merge `hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics` (thanh khoản tuỳ kịch bản, khối lượng, thời gian; mất niềm tin và thanh khoản tư nhân biến mất; lý do đòi đủ chuẩn ngân hàng trung ương và ngoại lệ chú thích 4), nâng `last_updated: 2026-12-07`.
+- Stub mới: 0. `--all` sạch (1.271 trang); `--graph`: +8 link so với HEAD (+0 lượt này), 0 thay đổi cấu trúc vượt ngưỡng.
+- `LCR30` phủ 81%, 0 mục chưa phủ.
+
+## [2026-12-07:22-13-25] ingest | basel_lcr LCR30 (30.6–30.10)
+- Merge vào `hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics`: 30.6 câu mở + rủi ro ngoại hối thấp, 30.7 đồng thuận định giá, 30.10 hai lý do (đa dạng người tham gia d.186, market maker d.187).
+- Không trang mới, không link mới; --graph +0 link lượt này, 0 thay đổi cấu trúc vượt ngưỡng.
+- LCR30 81% phủ, 0 mục chưa phủ; chú thích 30.6–30.10 đã theo số dòng file mới từ trước.
+
+## [2026-12-07:22-14-39] ingest | basel_lcr LCR30 (30.11–30.12)
+- Merge 30.11 (giảm giá mạnh, bán để đáp ứng thanh khoản, hai thước đo gián tiếp) vào `hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics`; 30.12 đã đủ.
+- Link mới `analogous` hai chiều với `default-risk-premium-widens-during-recessions-and-narrows-during-expansions` (flight to quality); --graph +2 link, 0 thay đổi cấu trúc vượt ngưỡng.
+- LCR30 81% phủ, 0 mục chưa phủ.
+
+## [2026-12-07:22-16-03] ingest | basel_lcr LCR30 (tách trang 30.10–30.12)
+- Tạo `hqla-market-related-characteristics-are-an-active-market-low-volatility-and-flight-to-quality` (30.10–30.12 chuyển từ `hqla-eligibility-…`); trang cũ đổi danh sách 4 đặc tính cơ bản thành đoạn văn, đoạn dài nhất từ 274 xuống dưới 250 từ.
+- Link `microscopic-versus-…` và `default-risk-premium-…` chuyển sang trang mới; --graph báo LINK MẤT hqla-eligibility → microscopic-versus (chủ ý, link nay ở trang mới).
+- LCR30 82% phủ, 0 mục chưa phủ.
+
+## [2026-12-07:22-17-18] ingest | basel_lcr LCR30 (30.13–30.15, FAQ1)
+- Merge vào `hqla-operational-requirements`: dải LCR30.40–30.45 và chú thích 30.13 cho câu "không bán kịp", 30.14 lấp khoảng trống dòng tiền vào–ra, 30.15 FAQ1 (không quy định định lượng, ngân hàng tự chứng minh).
+- Tách chú thích 30.15 d.199–205 thành 30.15 d.199 + FAQ1 d.203–205 ở 2 trang (`tt50-and-basel-…` chỉ đổi chú thích). --graph lượt này +0 link.
+- LCR30 81% phủ (giảm 1 điểm vì d.200–202 là dòng trống/dấu trang không còn trong dải), 0 mục chưa phủ.
+
+## [2026-12-07:22-18-14] ingest | basel_lcr LCR30 (30.16, chú thích 5, FAQ1–2)
+- Merge vào `unencumbered-assets`: chú thích 5 tuân theo yêu cầu tập trung/đa dạng hoá của NHTW hoặc PSE; FAQ1–2 tính sau haircut, FAQ2 dẫn về thứ tự giả định; tách chú thích FAQ thành FAQ1 d.211–213 và FAQ2 d.215–217.
+- `tt50-and-basel-…`: chỉ đổi chú thích sang 30.16 FAQ2. --graph lượt này +0 link.
+- LCR30 81% phủ, 0 mục chưa phủ.
+
+## [2026-12-07:22-20-12] ingest | basel_lcr LCR30 (30.17–30.20)
+- Merge vào `hqla-operational-requirements` (yêu cầu 3, 4, 6: loại tài sản thiếu năng lực bán, thẩm quyền liên tục, tiền thu được 30 ngày, Nguyên tắc 9); `tt50-and-basel-…` thêm điểm khác thứ ba (30.18 "không mâu thuẫn" với TT50 2d "kể cả khi mâu thuẫn"), sửa dòng ghép cặp 2d.
+- Link mới hai chiều `hqla-operational-requirements` ↔ `principles-for-sound-liquidity-…` (governed_by/governs); --graph lượt này +2 link.
+- LCR30 81% phủ, 0 mục chưa phủ.
+
+## [2026-12-07:22-21-43] ingest | basel_lcr LCR30 (30.21–30.28)
+- Merge: `unencumbered-assets` (30.24 chú thích 6, vị thế bán khống → LCR40.79), `intraday-liquidity` (30.26 hệ thống thanh toán vận hành trơn tru), `principles-for-sound-liquidity-…` (Nguyên tắc 8). 30.21–30.23, 30.25, 30.27–30.28 đã đủ.
+- Link mới hai chiều `intraday-liquidity` ↔ `principles-for-sound-liquidity-…` (governed_by/governs); --graph lượt này +2 link.
+- LCR30 81% phủ, 0 mục chưa phủ; mục Operational requirements (30.13–30.28) xong.

@@ -4,11 +4,11 @@ type: concept
 tags: [liquidity-risk, payment-systems, liquidity-regulation, intraday-liquidity]
 sources: [basel_lcr, basel_srp50, tt50_2026_sbv]
 status: draft
-last_updated: 2026-11-29
+last_updated: 2026-12-07
 reviewed: 2026-11-29
 reviewed_by: model
 has_part: [intraday-liquidity-sources-and-usage, time-specific-obligations]
-governed_by: [basel-intraday-liquidity-monitoring-tools, intraday-liquidity-management]
+governed_by: [basel-intraday-liquidity-monitoring-tools, intraday-liquidity-management, principles-for-sound-liquidity-risk-management-and-supervision]
 related: [large-value-payment-system-lvps, correspondent-banking, collateral-position-management, liquidity-coverage-ratio-lcr]
 ---
 
@@ -18,4 +18,4 @@ Rủi ro thanh khoản trong ngày là rủi ro ngân hàng quản lý không hi
 
 Lượng thanh khoản có trong ngày đến từ nhiều kênh, và việc chi ra gồm cả hạn mức cấp cho bên khác: xem [[intraday-liquidity-sources-and-usage|nguồn và mức sử dụng thanh khoản trong ngày]] (basel_srp50, SRP50, 50.49, d.190–208). Các nghĩa vụ phải quyết toán đúng giờ được tách thành [[time-specific-obligations|nghĩa vụ có thời điểm cụ thể]]. Cơ quan giám sát đo rủi ro này bằng [[basel-intraday-liquidity-monitoring-tools|bộ công cụ giám sát của Basel]] (basel_srp50, SRP50, 50.51, d.222), còn phía Việt Nam TT50 đặt [[intraday-liquidity-management|yêu cầu quản lý thanh khoản trong ngày]] cho ngân hàng (tt50_2026_sbv, Điều 14, khoản 6, d.493).
 
-Kịch bản căng thẳng của [[liquidity-coverage-ratio-lcr|LCR]] không phủ nhu cầu này. Nguyên tắc 8 của bộ Sound Principles yêu cầu ngân hàng chủ động quản lý vị thế và rủi ro thanh khoản trong ngày để thanh toán và quyết toán đúng hạn, cả lúc bình thường lẫn lúc căng thẳng (basel_lcr, LCR30, Operational requirements, 30.26, d.198).
+Kịch bản căng thẳng của [[liquidity-coverage-ratio-lcr|LCR]] không phủ nhu cầu này. Nguyên tắc 8 của bộ [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles]] yêu cầu ngân hàng chủ động quản lý vị thế và rủi ro thanh khoản trong ngày để thanh toán và quyết toán đúng hạn, cả lúc bình thường lẫn lúc căng thẳng, qua đó giúp hệ thống thanh toán và quyết toán vận hành trơn tru (basel_lcr, LCR30, Operational requirements, 30.26, d.243).

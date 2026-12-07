@@ -1,18 +1,18 @@
 # Anh chup do thi quan he (00_schema.md §6). May ghi bang --graph; khong sua tay.
-meta	edges	6603
-meta	pages	1271
-meta	strong	832
-meta	taken	2026-11-29:15-07-38
-meta	typed	2791
-type	analogous	133
+meta	edges	6619
+meta	pages	1272
+meta	strong	836
+meta	taken	2026-12-07:22-21-42
+meta	typed	2807
+type	analogous	135
 type	contrasts	241
 type	driven_by	110
 type	drives	120
-type	governed_by	121
-type	governs	111
-type	has_part	411
-type	part_of	392
-type	related	1160
+type	governed_by	123
+type	governs	114
+type	has_part	413
+type	part_of	394
+type	related	1165
 pair	Báo cáo kết quả hoạt động B03/TCTD — từng chỉ tiêu và cách lấy số liệu từ A01 || Báo cáo lưu chuyển tiền tệ B04/TCTD — phương pháp trực tiếp, nối với B02, B03	30
 pair	Báo cáo kết quả hoạt động B03/TCTD — từng chỉ tiêu và cách lấy số liệu từ A01 || Báo cáo tình hình tài chính B02/TCTD — từng chỉ tiêu và cách lấy số liệu từ A01	44
 pair	Báo cáo kết quả hoạt động B03/TCTD — từng chỉ tiêu và cách lấy số liệu từ A01 || Chế độ báo cáo tài chính của TCTD Việt Nam (QĐ 16/2007, VBHN 04/2022 — Chương I–III)	16
@@ -217,6 +217,7 @@ pair	Cấu trúc kỳ hạn và phân tích đường cong lợi suất || Giao 
 pair	Cấu trúc kỳ hạn và phân tích đường cong lợi suất || Hoán đổi lãi suất, nén giao dịch và vi cấu trúc swap	20
 pair	Cấu trúc kỳ hạn và phân tích đường cong lợi suất || Hệ thống tài chính, quy định và giám sát	10
 pair	Cấu trúc kỳ hạn và phân tích đường cong lợi suất || LCR: dòng tiền ra	4
+pair	Cấu trúc kỳ hạn và phân tích đường cong lợi suất || LCR: kho HQLA (tử số)	4
 pair	Cấu trúc kỳ hạn và phân tích đường cong lợi suất || Lãi suất và mặt bằng lãi suất	46
 pair	Cấu trúc kỳ hạn và phân tích đường cong lợi suất || Mô hình hoá lãi suất	22
 pair	Cấu trúc kỳ hạn và phân tích đường cong lợi suất || Nền tảng ALM và bảng cân đối	2
@@ -387,7 +388,7 @@ pair	LCR: kho HQLA (tử số) || Quản lý rủi ro thanh khoản theo TT83/20
 pair	LCR: kho HQLA (tử số) || Quản lý rủi ro thanh khoản trong TT50 (Điều 14)	35
 pair	LCR: kho HQLA (tử số) || So sánh TT50 và Basel về LCR (analysis)	26
 pair	LCR: kho HQLA (tử số) || Thanh khoản thị trường, mô hình đường cong và phân tích cấu trúc kỳ hạn	2
-pair	LCR: kho HQLA (tử số) || Thanh khoản và nguồn vốn	61
+pair	LCR: kho HQLA (tử số) || Thanh khoản và nguồn vốn	67
 pair	LCR: kho HQLA (tử số) || Thuyết minh báo cáo tài chính B05/TCTD	2
 pair	LCR: kho HQLA (tử số) || Thị trường tiền tệ, chuẩn lãi suất RFR và repo	17
 pair	LCR: kho HQLA (tử số) || Tiền và hệ thống tiền tệ	2
@@ -443,7 +444,7 @@ pair	Nền tảng ALM và bảng cân đối || Phương pháp luận vĩ mô, t
 pair	Nền tảng ALM và bảng cân đối || Quản trị, FTP và quy định giám sát	38
 pair	Nền tảng ALM và bảng cân đối || Rủi ro lãi suất sổ ngân hàng (IRRBB)	67
 pair	Nền tảng ALM và bảng cân đối || Thanh khoản thị trường, mô hình đường cong và phân tích cấu trúc kỳ hạn	2
-pair	Nền tảng ALM và bảng cân đối || Thanh khoản và nguồn vốn	30
+pair	Nền tảng ALM và bảng cân đối || Thanh khoản và nguồn vốn	34
 pair	Nền tảng ALM và bảng cân đối || Thị trường tiền tệ, chuẩn lãi suất RFR và repo	9
 pair	Nền tảng ALM và bảng cân đối || Tiền gửi và mô hình hành vi	46
 pair	Nền tảng ALM và bảng cân đối || Tiền và hệ thống tiền tệ	11
@@ -748,10 +749,10 @@ rank	gross-investment	41
 rank	depreciation	42
 rank	relative-vs-absolute-central-bank-intermediation	43
 rank	double-entry-accounting-in-the-balance-of-payments	44
-rank	total-net-cash-outflows	45
-rank	bank-runs-investor-strikes-and-multiple-equilibria	46
-rank	natural-rate-of-unemployment-equals-frictional-plus-structural-unemployment	47
-rank	transfers-in-the-balance-of-payments	48
+rank	bank-runs-investor-strikes-and-multiple-equilibria	45
+rank	natural-rate-of-unemployment-equals-frictional-plus-structural-unemployment	46
+rank	transfers-in-the-balance-of-payments	47
+rank	total-net-cash-outflows	48
 rank	required-reserves	49
 rank	alm-balance-sheet-balancing-progresses-through-four-operational-dimensions	50
 rank	types-of-inflation	51
@@ -768,12 +769,12 @@ rank	supervision-differs-from-regulation-through-continuous-monitoring-and-camel
 rank	lender-of-last-resort-foundations-and-bagehot-principles	62
 rank	market-risk	63
 rank	balance-of-payments	64
-rank	gross-national-saving	65
-rank	level-2b-assets	66
+rank	level-2b-assets	65
+rank	gross-national-saving	66
 rank	gni	67
 rank	absorption	68
-rank	vietnamese-credit-institution-financial-statements-comprise-four-reports-prepared-under-vas	69
-rank	level-2a-assets	70
+rank	level-2a-assets	69
+rank	vietnamese-credit-institution-financial-statements-comprise-four-reports-prepared-under-vas	70
 rank	valuation-adjustments-separate-transaction-flows-from-exchange-rate-revaluation-of-stocks	71
 rank	other-items-net	72
 rank	production-income-and-expenditure-approaches-yield-the-same-gdp	73
@@ -799,108 +800,108 @@ rank	gdp-gap-measures-deviation-of-actual-output-from-potential	92
 rank	exchange-rate-regimes	93
 rank	real-interest-rate	94
 rank	the-money-multiplier-links-reserve-money-to-the-money-supply	95
-rank	modern-monetary-system-functions-as-an-inverted-pyramid	96
-rank	core-inflation-strips-out-one-time-price-level-jumps	97
+rank	core-inflation-strips-out-one-time-price-level-jumps	96
+rank	modern-monetary-system-functions-as-an-inverted-pyramid	97
 rank	fisher-effect-shifts-nominal-interest-rates-one-to-one-with-expected-inflation	98
-rank	liquidity-regulation-and-central-bank-operations-arbitrage	99
-rank	haircut	100
+rank	haircut	99
+rank	liquidity-regulation-and-central-bank-operations-arbitrage	100
 rank	sovereign-debt-absorption-requires-dealer-intermediation-capacity-beyond-investor-demand	101
 rank	eba-standardized-approach-for-irrbb-harmonizes-eve-and-nii-measurement	102
-rank	mechanics-of-liquidity-crises-and-feedback-loops	103
-rank	monetary-policy-transmission-breakdown-and-zero-lower-bound	104
+rank	hqla-operational-requirements	103
+rank	mechanics-of-liquidity-crises-and-feedback-loops	104
 rank	multilateral-netting-minimizes-interbank-settlement-flows-and-credit-exposures	105
-rank	credit-spread-risk-in-the-banking-book-csrbb	106
+rank	monetary-policy-transmission-breakdown-and-zero-lower-bound	106
 rank	b02-investment-securities-net-of-provisions	107
-rank	loanable-funds-framework-determines-equilibrium-interest-rate-and-bond-price	108
-rank	money-aggregates-form-a-nested-hierarchy-from-narrow-money-to-broad-liquidity	109
-rank	b05-notes-classify-every-credit-risk-asset-into-five-debt-groups	110
-rank	b02-owners-equity	111
-rank	bond-carry-measures-net-income-after-repo-financing-and-defines-forward-pricing	112
-rank	risk-based-capital-requirements-aim-to-constrain-leverage-but-incentivize-regulatory-arbitrage	113
+rank	credit-spread-risk-in-the-banking-book-csrbb	108
+rank	loanable-funds-framework-determines-equilibrium-interest-rate-and-bond-price	109
+rank	money-aggregates-form-a-nested-hierarchy-from-narrow-money-to-broad-liquidity	110
+rank	b05-notes-classify-every-credit-risk-asset-into-five-debt-groups	111
+rank	b02-owners-equity	112
+rank	bond-carry-measures-net-income-after-repo-financing-and-defines-forward-pricing	113
 rank	correspondent-banking	114
-rank	intermediate-consumption	115
-rank	repricing-gap-analysis-allocates-cash-flows-into-time-bands-by-next-reset-date	116
-rank	monetary-policy	117
-rank	separation-principle-of-monetary-policy	118
-rank	prompt-corrective-action-establishes-tripwire-capital-ratios-to-curb-regulatory-forbearance	119
-rank	open-market-operations	120
+rank	risk-based-capital-requirements-aim-to-constrain-leverage-but-incentivize-regulatory-arbitrage	115
+rank	intermediate-consumption	116
+rank	repricing-gap-analysis-allocates-cash-flows-into-time-bands-by-next-reset-date	117
+rank	monetary-policy	118
+rank	separation-principle-of-monetary-policy	119
+rank	prompt-corrective-action-establishes-tripwire-capital-ratios-to-curb-regulatory-forbearance	120
 rank	butterfly-and-condor-trades-exploit-curve-curvature-and-differing-market-quoting-conventions	121
-rank	repo-rate-spikes-transmit-to-federal-funds-rate-via-fhlb-arbitrage	122
-rank	excess-reserves	123
+rank	open-market-operations	122
+rank	repo-rate-spikes-transmit-to-federal-funds-rate-via-fhlb-arbitrage	123
 rank	delivery-versus-payment-eliminates-herstatt-risk-through-intermediary-settlement-cycles	124
-rank	b02-capital-contributions-and-long-term-investments-net-of-provisions	125
-rank	government-saving-investment-gap-approximates-the-overall-fiscal-deficit	126
-rank	the-flow-of-funds-table-is-a-zero-sum-quadruple-entry-matrix	127
-rank	hyperinflation	128
-rank	the-flow-of-funds-table-decomposes-the-economy-wide-identity-into-sector-columns	129
-rank	interest-rate-option-risk-combines-automatic-and-embedded-behavioural-options	130
+rank	excess-reserves	125
+rank	b02-capital-contributions-and-long-term-investments-net-of-provisions	126
+rank	government-saving-investment-gap-approximates-the-overall-fiscal-deficit	127
+rank	the-flow-of-funds-table-is-a-zero-sum-quadruple-entry-matrix	128
+rank	hyperinflation	129
+rank	the-flow-of-funds-table-decomposes-the-economy-wide-identity-into-sector-columns	130
 rank	b05-interest-rate-risk-note-shows-a-repricing-gap-table-of-vietnamese-credit-institutions	131
-rank	sme-deposits-up-to-30-billion-dong-run-off-like-retail-deposits-in-tt50	132
-rank	money-supply-equals-net-foreign-assets-plus-net-domestic-assets	133
-rank	stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50	134
-rank	the-analytical-monetary-authorities-balance-sheet-groups-items-into-nfa-nda-and-rm	135
+rank	interest-rate-option-risk-combines-automatic-and-embedded-behavioural-options	132
+rank	sme-deposits-up-to-30-billion-dong-run-off-like-retail-deposits-in-tt50	133
+rank	money-supply-equals-net-foreign-assets-plus-net-domestic-assets	134
+rank	stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50	135
 rank	unemployment-rate	136
-rank	measured-gdp-is-an-imperfect-gauge-of-output-and-welfare	137
-rank	direct-financial-markets-fail-small-participants-due-to-risk-return-tradeoff-asymmetry	138
-rank	overnight-rate-is-the-natural-operational-target-of-monetary-policy	139
-rank	aggregate-demand	140
-rank	tt50-banks-disclose-liquidity-ratios-semi-annually-under-a-written-process-sent-to-the-sbv	141
-rank	liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr	142
-rank	fiscal-sustainability	143
-rank	interest-rate-gap-risk-stems-from-repricing-timing-mismatches	144
-rank	b02-off-balance-sheet-items	145
-rank	vietnam-lcr-minimum-for-vnd-phases-in-from-50-percent-in-2028-to-100-percent-in-2033	146
-rank	claims-on-deposit-money-banks	147
+rank	the-analytical-monetary-authorities-balance-sheet-groups-items-into-nfa-nda-and-rm	137
+rank	measured-gdp-is-an-imperfect-gauge-of-output-and-welfare	138
+rank	direct-financial-markets-fail-small-participants-due-to-risk-return-tradeoff-asymmetry	139
+rank	overnight-rate-is-the-natural-operational-target-of-monetary-policy	140
+rank	aggregate-demand	141
+rank	fiscal-sustainability	142
+rank	interest-rate-gap-risk-stems-from-repricing-timing-mismatches	143
+rank	b02-off-balance-sheet-items	144
+rank	tt50-banks-disclose-liquidity-ratios-semi-annually-under-a-written-process-sent-to-the-sbv	145
+rank	claims-on-deposit-money-banks	146
+rank	vietnam-lcr-minimum-for-vnd-phases-in-from-50-percent-in-2028-to-100-percent-in-2033	147
 rank	standing-facilities-in-monetary-policy-operations	148
 rank	duration-gap-analysis-quantifies-balance-sheet-mismatch-scaled-by-asset-base	149
 rank	ccp-waterfall-protects-clearing-houses-through-margining-default-funds-and-mandatory-bidding	150
-rank	tt83-delta-eve-is-the-largest-sum-of-currency-level-eve-losses-across-six-shock-scenarios	151
-rank	cash-flow-balancing-resolves-immediate-payment-obligations-against-excess-reserve-opportunity-cost	152
-rank	level-2-assets-are-capped-at-40-percent-and-level-2b-at-15-percent-of-the-hqla-stock	153
-rank	lcr-stress-scenario-combines-idiosyncratic-and-market-wide-shocks-over-30-days	154
-rank	net-stable-funding-ratio-nsfr	155
+rank	net-stable-funding-ratio-nsfr	151
+rank	level-2-assets-are-capped-at-40-percent-and-level-2b-at-15-percent-of-the-hqla-stock	152
+rank	tt83-delta-eve-is-the-largest-sum-of-currency-level-eve-losses-across-six-shock-scenarios	153
+rank	cash-flow-balancing-resolves-immediate-payment-obligations-against-excess-reserve-opportunity-cost	154
+rank	liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr	155
 rank	de-jure-central-bank-independence-diverges-from-de-facto-policy-autonomy	156
 rank	bond-futures-basis-and-implied-repo-rate-quantify-arbitrage-free-cash-and-carry-relationships	157
 rank	derivative-cash-flows-are-netted-per-counterparty-only-under-a-qualifying-netting-agreement-and-run-off-at-100-percent-in-tt50	158
 rank	three-techniques-to-control-short-term-interest-rates	159
 rank	goods-in-the-balance-of-payments	160
 rank	services-in-the-balance-of-payments	161
-rank	supervisory-stress-testing-provides-forward-looking-macroprudential-evaluation	162
-rank	money-is-the-only-one-hundred-percent-liquid-asset	163
-rank	incomes-policy	164
-rank	financial-markets-are-divided-into-money-markets-and-capital-markets-by-maturity	165
-rank	b05-liquidity-risk-note-shows-a-maturity-gap-table-of-vietnamese-credit-institutions	166
-rank	inflation-targeting-framework-anchors-expectations-through-transparent-commitment	167
-rank	b04-direct-method-converts-accrued-income-and-expenses-into-cash-received-and-paid	168
-rank	maturity-balancing-manages-liquidity-duration-to-mitigate-rollover-and-repricing-risks	169
-rank	upward-sloping-yield-curves-mandate-forward-rates-to-exceed-zero-rates-and-par-yields	170
-rank	yield-curve	171
-rank	vietnams-banking-system-exhibits-structural-dichotomy-between-tt1-and-tt2	172
-rank	unencumbered-assets	173
-rank	liquidity-premium-hypothesis-explains-the-prevalence-of-upward-sloping-yield-curves	174
+rank	lcr-stress-scenario-combines-idiosyncratic-and-market-wide-shocks-over-30-days	162
+rank	supervisory-stress-testing-provides-forward-looking-macroprudential-evaluation	163
+rank	money-is-the-only-one-hundred-percent-liquid-asset	164
+rank	unencumbered-assets	165
+rank	incomes-policy	166
+rank	financial-markets-are-divided-into-money-markets-and-capital-markets-by-maturity	167
+rank	b05-liquidity-risk-note-shows-a-maturity-gap-table-of-vietnamese-credit-institutions	168
+rank	inflation-targeting-framework-anchors-expectations-through-transparent-commitment	169
+rank	b04-direct-method-converts-accrued-income-and-expenses-into-cash-received-and-paid	170
+rank	upward-sloping-yield-curves-mandate-forward-rates-to-exceed-zero-rates-and-par-yields	171
+rank	maturity-balancing-manages-liquidity-duration-to-mitigate-rollover-and-repricing-risks	172
+rank	yield-curve	173
+rank	vietnams-banking-system-exhibits-structural-dichotomy-between-tt1-and-tt2	174
 rank	income-in-the-balance-of-payments	175
 rank	forward-guidance-evolved-from-moral-suasion-as-conditional-transparent-commitment	176
-rank	financial-institutions-operate-as-balanced-budget-entities-in-the-flow-of-funds	177
-rank	current-account-balance-equals-the-change-in-net-foreign-assets	178
-rank	bank-absorption-of-sovereign-debt-is-governed-by-a-regulatory-triangle	179
-rank	private-credit-selective-defaults-obscure-systemic-banking-fragility	180
+rank	liquidity-premium-hypothesis-explains-the-prevalence-of-upward-sloping-yield-curves	177
+rank	financial-institutions-operate-as-balanced-budget-entities-in-the-flow-of-funds	178
+rank	current-account-balance-equals-the-change-in-net-foreign-assets	179
+rank	bank-absorption-of-sovereign-debt-is-governed-by-a-regulatory-triangle	180
 rank	collateral-pool-segregation-and-double-adverse-selection	181
-rank	interest-rate-structure-is-determined-by-default-risk-liquidity-taxes-and-maturity	182
+rank	private-credit-selective-defaults-obscure-systemic-banking-fragility	182
 rank	b02-other-assets-net-of-provisions	183
 rank	parallel-yield-curve-shifts-reflect-shifts-in-equilibrium-neutral-rates-and-central-bank-commitments	184
-rank	commercial-banks-create-inside-money-by-extending-credit	185
-rank	a-one-time-price-shock-becomes-inflation-only-if-monetary-policy-accommodates-it	186
-rank	direct-investment	187
-rank	arbitrage-free-bond-prices-evolve-as-martingales-under-risk-neutral-measures	188
-rank	hqla-operational-requirements	189
-rank	tt50-nsfr-measures-derivative-liabilities-and-assets-at-replacement-cost-and-nets-variation-margin	190
-rank	okuns-law-relates-the-gdp-gap-to-the-unemployment-gap	191
-rank	price-stability-is-defined-by-low-and-stable-inflation-rather-than-zero-percent	192
-rank	monetary-accounts-net-claims-on-government-but-keep-claims-on-deposit-money-banks-gross	193
-rank	pure-expectations-hypothesis-equates-long-term-rates-to-the-average-of-expected-short-rates	194
-rank	term-structure-modeling-bifurcates-into-short-rate-diffusion-and-forward-rate-hjm-frameworks	195
-rank	equity-method-of-accounting	196
-rank	instantaneous-forward-curves-lead-spot-curve-inflections-and-peak-earlier	197
-rank	central-bank-transparency-anchors-public-expectations-across-five-dimensions	198
-rank	autonomous-factors-of-central-bank-balance-sheet	199
-rank	z-spreads-isolate-cash-flow-relative-value-across-full-zero-discount-curves	200
+rank	principles-for-sound-liquidity-risk-management-and-supervision	185
+rank	commercial-banks-create-inside-money-by-extending-credit	186
+rank	interest-rate-structure-is-determined-by-default-risk-liquidity-taxes-and-maturity	187
+rank	a-one-time-price-shock-becomes-inflation-only-if-monetary-policy-accommodates-it	188
+rank	direct-investment	189
+rank	arbitrage-free-bond-prices-evolve-as-martingales-under-risk-neutral-measures	190
+rank	tt50-nsfr-measures-derivative-liabilities-and-assets-at-replacement-cost-and-nets-variation-margin	191
+rank	okuns-law-relates-the-gdp-gap-to-the-unemployment-gap	192
+rank	price-stability-is-defined-by-low-and-stable-inflation-rather-than-zero-percent	193
+rank	monetary-accounts-net-claims-on-government-but-keep-claims-on-deposit-money-banks-gross	194
+rank	pure-expectations-hypothesis-equates-long-term-rates-to-the-average-of-expected-short-rates	195
+rank	term-structure-modeling-bifurcates-into-short-rate-diffusion-and-forward-rate-hjm-frameworks	196
+rank	equity-method-of-accounting	197
+rank	instantaneous-forward-curves-lead-spot-curve-inflections-and-peak-earlier	198
+rank	central-bank-transparency-anchors-public-expectations-across-five-dimensions	199
+rank	autonomous-factors-of-central-bank-balance-sheet	200

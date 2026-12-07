@@ -14,11 +14,11 @@ driven_by: [tt83-liquidity-stress-tests-run-idiosyncratic-system-wide-and-combin
 part_of: [tt83-annual-risk-report-repeats-one-template-per-risk-type-and-requires-stress-tests-for-four]
 ---
 
-Kế hoạch tài trợ dự phòng (contingency funding plan, CFP) là văn bản trong đó ngân hàng nêu rõ các chiến lược xử lý thiếu hụt thanh khoản, cho cả căng thẳng riêng của ngân hàng lẫn căng thẳng toàn thị trường (basel_lcr, LCR20, 20.6 chú thích, d.94).
+Kế hoạch tài trợ dự phòng (contingency funding plan, CFP) là văn bản trong đó ngân hàng nêu rõ các chiến lược xử lý thiếu hụt thanh khoản, cho cả căng thẳng riêng của ngân hàng lẫn căng thẳng toàn thị trường (basel_lcr, LCR20, 20.6 chú thích, d.124).
 
-Yêu cầu lập CFP đến từ bộ [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles]] của Ủy ban Basel, không phải từ chuẩn mực LCR. Theo đoạn được chuẩn mực LCR trích lại, CFP phản ánh các chương trình cho vay của ngân hàng trung ương và yêu cầu tài sản bảo đảm đi kèm. Phạm vi này gồm cả những công cụ thuộc nghiệp vụ quản lý thanh khoản thông thường, ví dụ tín dụng mùa vụ (basel_lcr, LCR20, 20.6 chú thích, d.94).
+Yêu cầu lập CFP đến từ bộ [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles]] của Ủy ban Basel, không phải từ chuẩn mực LCR. Theo đoạn được chuẩn mực LCR trích lại, CFP phản ánh các chương trình cho vay của ngân hàng trung ương và yêu cầu tài sản bảo đảm đi kèm. Phạm vi này gồm cả những công cụ thuộc nghiệp vụ quản lý thanh khoản thông thường, ví dụ tín dụng mùa vụ (basel_lcr, LCR20, 20.6 chú thích, d.124).
 
-CFP xuất hiện ở hai chỗ trong cách cơ quan giám sát xử lý [[supervisory-response-to-an-lcr-below-100-percent-is-proportionate-to-the-shortfall|LCR dưới 100%]]. Nguồn tài trợ dự phòng sẵn có, như vốn vay ngân hàng trung ương, là một yếu tố khi cân nhắc mức phản ứng (basel_lcr, LCR20, 20.6, d.83). Yêu cầu ngân hàng cải thiện CFP là một trong các biện pháp cơ quan giám sát có thể áp dụng (basel_lcr, LCR20, 20.6, d.86–88).
+CFP xuất hiện ở hai chỗ trong cách cơ quan giám sát xử lý [[supervisory-response-to-an-lcr-below-100-percent-is-proportionate-to-the-shortfall|LCR dưới 100%]]. Nguồn tài trợ dự phòng sẵn có, như vốn vay ngân hàng trung ương, là một yếu tố khi cân nhắc mức phản ứng (basel_lcr, LCR20, 20.6, d.117). Yêu cầu ngân hàng cải thiện CFP là một trong các biện pháp cơ quan giám sát có thể áp dụng (basel_lcr, LCR20, 20.6, d.120).
 
 Phần vốn vay ngân hàng trung ương trong CFP phụ thuộc vào lượng tài sản ngân hàng có thể đem thế chấp, tức [[collateral-constraint-on-central-bank-credit|ràng buộc tài sản bảo đảm đối với tín dụng ngân hàng trung ương]].
 

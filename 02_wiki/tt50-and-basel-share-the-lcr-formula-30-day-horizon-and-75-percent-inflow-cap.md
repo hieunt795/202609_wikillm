@@ -12,7 +12,7 @@ related: [circular-50-2026-tt-nhnn-prudential-limits-and-ratios, high-quality-li
 
 Cấu trúc tính LCR của [[circular-50-2026-tt-nhnn-prudential-limits-and-ratios|TT50]] trùng với chuẩn Basel ở bốn điểm: công thức tỷ lệ, chân trời 30 ngày, trần 75% cho dòng tiền vào và các quy tắc chống tính trùng. Phần so sánh dưới đây đối chiếu từng điểm với trang Basel tương ứng trong wiki.
 
-Công thức tỷ lệ giống nhau. TT50 chia giá trị HQLA đủ điều kiện cho dòng tiền ra ròng 30 ngày tiếp theo kể từ ngày chốt số liệu (tt50_2026_sbv, Điều 16, khoản 1b, d.583–591). Basel chia kho [[high-quality-liquid-assets-hqla|HQLA]] cho [[total-net-cash-outflows|tổng dòng tiền ra ròng]] của 30 ngày lịch tiếp theo (basel_lcr, LCR20, 20.4, d.68–70).
+Công thức tỷ lệ giống nhau. TT50 chia giá trị HQLA đủ điều kiện cho dòng tiền ra ròng 30 ngày tiếp theo kể từ ngày chốt số liệu (tt50_2026_sbv, Điều 16, khoản 1b, d.583–591). Basel chia kho [[high-quality-liquid-assets-hqla|HQLA]] cho [[total-net-cash-outflows|tổng dòng tiền ra ròng]] của 30 ngày lịch tiếp theo (basel_lcr, LCR20, 20.4, d.96–103).
 
 Công thức mẫu số giống nhau đến mức đại số. Cả hai lấy tổng dòng ra trừ phần nhỏ hơn giữa tổng dòng vào và 75% tổng dòng ra (tt50_2026_sbv, Điều 21, khoản 2, d.703–711) (basel_lcr, LCR40, Definition of total net cash outflows, 40.1, d.709). Hệ quả đã ghi ở trang [[total-expected-cash-inflows]] áp dụng nguyên cho TT50: dòng ra ròng không bao giờ thấp hơn 25% dòng ra. Cả hai cùng tính tiền gốc và tiền lãi phát sinh trong 30 ngày vào dòng vào hoặc dòng ra (tt50_2026_sbv, Điều 21, khoản 3b, d.717) (basel_lcr, LCR40, Definition of total net cash outflows, 40.1, d.709–713).
 
