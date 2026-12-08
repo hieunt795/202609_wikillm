@@ -22,4 +22,4 @@ B02 tách khoản gửi tiền tại TCTD khác khỏi [[b02-loans-to-other-cred
 
 Mục V.03.1 của [[b05-notes-to-the-financial-statements-of-vietnamese-credit-institutions|Thuyết minh B05]] tách tiền gửi không kỳ hạn với tiền gửi có kỳ hạn, mỗi loại chia VND và ngoại hối, rồi trừ dự phòng rủi ro (vbhn04_2022_sbv, Mẫu B05/TCTD, V.03.1, d.3344–3352).
 
-Chuẩn LCR của Basel cho [[operational-deposits-placed-at-other-institutions-receive-a-zero-inflow-rate|tiền gửi vận hành đặt tại tổ chức khác]] hệ số dòng vào 0% (basel_lcr, LCR40, Cash inflows – other inflows by counterparty, 40.89, d.1276). Mục V.03.1 chỉ tách tiền gửi không kỳ hạn và có kỳ hạn (vbhn04_2022_sbv, Mẫu B05/TCTD, V.03.1, d.3344–3352).
+Chuẩn LCR của Basel cho [[operational-deposits-placed-at-other-institutions-receive-a-zero-inflow-rate|tiền gửi vận hành đặt tại tổ chức khác]] hệ số dòng vào 0% (basel_lcr, LCR40, Cash inflows – other inflows by counterparty, 40.89, d.1376). Mục V.03.1 chỉ tách tiền gửi không kỳ hạn và có kỳ hạn (vbhn04_2022_sbv, Mẫu B05/TCTD, V.03.1, d.3344–3352).

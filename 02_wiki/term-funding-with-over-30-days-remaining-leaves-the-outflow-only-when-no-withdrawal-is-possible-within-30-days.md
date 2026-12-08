@@ -9,6 +9,7 @@ reviewed: 2026-11-14
 reviewed_by: model
 governs: [total-expected-cash-outflows]
 related: [tt50-counts-30-day-outflows-and-puts-overdue-and-undated-obligations-in-the-next-day-bucket, stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50]
+analogous: [retail-term-deposits-beyond-30-days-leave-lcr-outflows-unless-withdrawable-without-penalty, unsecured-wholesale-funding]
 ---
 
 Với nguồn vốn huy động của khách hàng còn kỳ hạn trên 30 ngày tại thời điểm tính LCR, TT50 chia thành hai nhóm: nhóm không tính vào dòng ra và nhóm phải tính (tt50_2026_sbv, Phụ lục I, Phần B, mục I khoản 4, d.1404). Phần nguồn vốn phải tính vào dòng ra được ghi ở mốc "Ngày tiếp theo" (tt50_2026_sbv, Phụ lục I, Phần B, mục I khoản 2, d.1400), xem thêm [[tt50-counts-30-day-outflows-and-puts-overdue-and-undated-obligations-in-the-next-day-bucket]].
@@ -27,4 +28,4 @@ Nhóm phải tính vào dòng ra gồm bốn trường hợp (tt50_2026_sbv, Ph�
 - ngân hàng có quyền mua lại hoặc thanh toán trước hạn và đã thông báo, với thời gian còn lại đến lúc thanh toán dự kiến trong 30 ngày;
 - ngân hàng vi phạm việc thanh toán sớm theo kết luận thanh tra, kiểm tra. Khi đó toàn bộ số tiền phải thanh toán sớm còn lại tính vào dòng ra của ngày tiếp theo.
 
-Quy tắc này khiến kỳ hạn hợp đồng dài hơn 30 ngày chưa đủ để loại một khoản huy động khỏi [[total-expected-cash-outflows|tổng dòng ra dự kiến]]. Điều quyết định là khách có thể rút trong 30 ngày hay không, và ngân hàng có đủ thông tin để chứng minh điều đó hay không. Đây là nhận xét suy từ cấu trúc hai nhóm, nguồn không nói thẳng. Hệ số rút tiền áp cho các khoản phải tính nằm ở [[stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50]] và các trang liên quan.
+Quy tắc này khiến kỳ hạn hợp đồng dài hơn 30 ngày chưa đủ để loại một khoản huy động khỏi [[total-expected-cash-outflows|tổng dòng ra dự kiến]]. Điều quyết định là khách có thể rút trong 30 ngày hay không, và ngân hàng có đủ thông tin để chứng minh điều đó hay không. Quy tắc tương ứng của chuẩn Basel cho tiền gửi có kỳ hạn bán lẻ nằm ở trang [[retail-term-deposits-beyond-30-days-leave-lcr-outflows-unless-withdrawable-without-penalty]], còn cho vốn bán buôn ở trang [[unsecured-wholesale-funding]]. Đây là nhận xét suy từ cấu trúc hai nhóm, nguồn không nói thẳng. Hệ số rút tiền áp cho các khoản phải tính nằm ở [[stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50]] và các trang liên quan.

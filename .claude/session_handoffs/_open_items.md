@@ -22,6 +22,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - Mục log 2026-11-19 22-40-17 | ghi op `query` (thêm dạng max vào hai trang phái sinh B02); §12 không có op riêng; đổi thì ghi mục đính chính | `log.md`
 - Ba file bản thử trong `Claude outputs/` | xoá hay giữ: `wiki_graph.py`, `relations-draft.tsv`, `graph-snapshot.json` | —
 - `option-1-counts-a-fee-based-committed-central-bank-liquidity-facility-as-hqla` | tách câu 31.42 (khoảng 110 từ, sáu nhóm yếu tố) thành nhiều câu hay không | `LCR_normalized` d.658–667
+- `unsecured-wholesale-funding` | thêm câu so sánh hay không: TT50 khoản 4b chỉ tính quyền mua lại của ngân hàng khi đã thông báo, Basel 40.20 tính cả khi thị trường kỳ vọng mua lại | LCR d.883, TT50 d.1416–1424
 - `tt50-sets-intraday-liquidity-duties-while-basel-srp50-sets-supervisory-measurement-tools` | câu mở đầu còn nói về LCR, chưa nêu ý cốt lõi theo title (§7 luật 2); thêm câu mở đầu hay không | —
 
 ## B. Review
@@ -36,6 +37,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `tt50-and-basel-hqla-operational-requirements-…` | điểm khác thứ ba: Basel 30.18 "không mâu thuẫn trực tiếp" với chiến lược, TT50 Đ20 khoản 2d "kể cả khi mâu thuẫn trực tiếp"; xác nhận TT50 cố ý hay lỗi soạn; title chỉ nêu phép thử bán định kỳ | LCR d.223, TT50 d.685
 - Trang `basel_srp50` (2026-11-29) | `reviewed_by: model` do chính model viết trang; muốn kiểm độc lập thì đọc tay hoặc cho dùng `source-verifier` | `basel/Liquidity/`
 - Trang sửa 2026-12-08 chưa review lại | trang mới `tt50-level-2b-adds-foreign-public-sector-debt-and-requires-every-group-to-be-listed` (tách từ `level-2b-assets`); `level-1-assets`, `level-2a-assets`, `level-2b-assets`, trang trần 40%/15%, `the-sbv-may-apply-…`, `restricted-use-…`, `high-quality-liquid-assets-hqla`, `concentration-risk` có `last_updated` mới hơn `reviewed` | —
+- Trang LCR40 sửa phiên 2026-12-08 tối chưa review lại | 2 trang mới `regulatory-funding-ratios-measure-only-a-slice-…`, `operational-deposit-excess-balances-are-treated-as-non-operational-deposits`; `prime-brokerage` (stub → draft); các trang LCR40 cụm A có `last_updated` 2026-12-08 mới hơn `reviewed`; câu 40.39 trên `deposits-within-cooperative-bank-networks-…` viết theo cách đọc người dùng chốt | `log.md` 2026-12-08
 - Trang so sánh TT50–SRP50 | kết luận "TT50 không định nghĩa chỉ tiêu, không nêu báo cáo trong ngày" mới đối chiếu khoản 6 Điều 14, chưa rà phần khác của TT50 | TT50 d.493–521
 
 ## C. Ingest
@@ -53,7 +55,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `tata_bank_alm` bản chuẩn hoá | 44 chú thích trên 25 trang rơi vào dòng sửa nội dung (đảo 15 cặp gạch đầu dòng, Δ, 8 công thức); chạy `/review-node`, danh sách trong `Claude outputs/doi-chieu-2026-12-06-tata-bank-alm.md`; d.1551 PDF in "+" nhưng phép tính cần "−"; 6 bảng hỏng (Table 1.1, 2.1, 2.8, 2.34, 2.35, d.2958) chưa dựng lại | báo cáo đối chiếu
 - `imf_macro_accounting` bản chuẩn hoá | chữ giữ lỗi OCR (≥12,7% dòng văn xuôi); bảng xoay 2.9–2.14 (d.1698–1953), Chart 3.1/3.2 hỏng; muốn sạch thì OCR lại thành bản riêng kèm bản đồ dòng | `Claude outputs/doi-chieu-2026-12-06-imf-macro-accounting.md`
 - Nguồn ALM mới chuyển md chưa ingest | BCBS stress testing 201810, FSI Insight 59, LiST 2019, ICAAP 202607, EBA GL 2022/14, SRP31, SRP98, FTP FSI 10, intraday 201304/ECB 2024, MBI 201401, LCR/NSFR FAQ, 2023 turmoil, NMD review; lỗi PDF ghi trong từng `Claude outputs/doi-chieu-2026-12-06-*.md` | —
-- `basel_lcr` ingest lại theo file `_normalized` | LCR10–LCR31 đã đối chiếu xong (LCR31.1–31.61 làm lại từng đoạn 2026-12-08); tiếp theo LCR90, LCR99; LCR40 cụm A/B có thể còn chú thích số dòng `LCR.md` cũ; 5 trang dẫn 99.1 bằng d.1337–1421 cũ (rơi vào chunk LCR40 cụm B) cần sửa trước khi nạp LCR99, xem `_inbox.md` 2026-12-08; `vietnam-lcr-minimum-for-vnd-phases-in-…` xem lại khi nạp LCR90 | `--coverage basel_lcr`
+- `basel_lcr` ingest lại theo file `_normalized` | LCR10–LCR31 và LCR40.1–40.41 đã làm lại từng đoạn (2026-12-08); tiếp theo LCR40.42 (d.983+) đến hết LCR40, rồi LCR90, LCR99; 5 trang dẫn 99.1 bằng d.1337–1421 cũ (rơi vào chunk LCR40 cụm B) cần sửa trước khi nạp LCR99, xem `_inbox.md` 2026-12-08; `vietnam-lcr-minimum-for-vnd-phases-in-…` xem lại khi nạp LCR90 | `--coverage basel_lcr`
 - Stub chờ nguồn | `foreign-currency-position` (cách xác định trạng thái ngoại tệ, vàng; TT14 Phụ lục IV mục IV.2 d.3759–3773), `capital-adequacy-ratio-car` (chờ TT14), `large-value-payment-system-lvps`, `deposit-insurance` (chờ `cargill_central_bank_policy`), `loan-to-deposit-ratio-ldr` (chờ Đ12 TT50); khoảng 37 stub | —
 
 ## D. Lint và hook
@@ -61,7 +63,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `/lint` trọn bộ | chạy `--verify-sources`, `--relations`, `--coverage`; quét `grep -n "chưa nạp\|wiki chỉ\|ngoài nguồn này" 02_wiki/*.md` | —
 - Hook `--style` | thêm cụm cấm "Phần sau là cách đọc của wiki" và "chưa nạp vào wiki"; gộp vào lần sửa hook theo batch | `.claude/hooks/`
 - Link chưa có loại | khoảng 3.800/6.500; tỷ lệ link mạnh khoảng 12%, dưới mục tiêu 15–30%; kiểm "tổng quan nhóm đã cũ" trong `--relations` chưa cài; loại quan hệ là phán đoán của model, chưa ai soát | `--relations`
-- Trang vượt ngưỡng từ | `multitiered-irrbb-regulatory-framework-…` (1.236 từ, tách chuỗi CRD và CRR), `supervisory-irrbb-reporting-…` (đoạn 730 từ), `supervisory-outlier-test-…` (1.144 từ), `bank-liquidity-rules-pair-…` (đúng 1.000 từ, chưa nhắc LCR31), trang tổng B05 (gần 1.000 từ) | `--size`
+- Trang vượt ngưỡng từ | `multitiered-irrbb-regulatory-framework-…` (1.236 từ, tách chuỗi CRD và CRR), `supervisory-irrbb-reporting-…` (đoạn 730 từ), `supervisory-outlier-test-…` (1.144 từ), trang tổng B05 (gần 1.000 từ) | `--size`
 - `level-1-assets` 1.062 từ | người dùng quyết giữ, không tách (2026-12-08); lint bỏ qua mục này | `--size`
 - Thiếu link, backlink | hub TT83 chưa link cụm ALM (`tt83-alm-unit-…`, ALCO) và ICAAP, Chương III chưa nối ICAAP; hai trang IMF `consolidation-nets-out-…`, `foreign-currency-items-in-monetary-statistics-…` chưa backlink về trang mới | —
 - `--coverage` | 74 chunk `[x]` còn 247 mục chưa phủ, quyết định [2026-09-26] hạ về `[~]` chưa thực hiện; B04 báo 47% vì vùng `bỏ qua`; dải chú thích rộng làm báo sai | `decisions.md`
@@ -69,6 +71,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - Tính hiện hành VBHN 04 | căn cứ là Luật TCTD 1997, Luật Kế toán 2003; chưa đối chiếu sau Luật TCTD 2024 | —
 - Hook `--size <trang>` | phải truyền tên trang trần; truyền đường dẫn `02_wiki/….md` thì in "0 trang >…" mà không báo lỗi tham số; đề xuất báo lỗi khi không khớp trang nào. `--coverage` tính cả heading và `<!-- p.N -->` vào mẫu số; đề xuất loại ra, chờ duyệt | `.claude/hooks/validate_wiki_page.py`
 - `hqla-operational-requirements` | thân bài sát 1.000 từ; tách trước khi thêm claim | `--size`
+- `operational-deposits` | 963 từ, đoạn cuối đúng 250 từ; tách phần 40.31–40.32 trước khi thêm claim | `--size`
 - `LCR.md` cũ cắt giữa câu ở d.758 và d.940 | kiểm lại đoạn tương ứng trên `_normalized` (công thức 30.38–30.39 đã có đủ trong bản chuẩn hoá, trang trần 40%/15% đã sửa 2026-12-08) | `LCR.md` d.758, d.940
 - `repurchase-agreement` | khai `bindseil_monetary_policy`, `cargill_central_bank_policy` trong `sources:` nhưng không còn claim dẫn hai nguồn này | `_inbox.md`
 - `decisions.md` | thiếu quyết định "tối thiểu là dạng chỉ tiêu, không đánh Conflict" (ba chỗ LCR99 ghi 10%, 50%, 0–5% so với LCR40) | `decisions.md`

@@ -8,11 +8,11 @@ last_updated: 2026-11-14
 reviewed: 2026-11-14
 reviewed_by: model
 part_of: [liquidity-coverage-ratio-lcr]
-analogous: [sme-deposits-up-to-30-billion-dong-run-off-like-retail-deposits-in-tt50, tt50-nsfr-asf-weights-retail-and-sme-funding-at-95-and-90-percent-with-100-percent-for-non-withdrawable-term-deposits]
+analogous: [sme-deposits-up-to-30-billion-dong-run-off-like-retail-deposits-in-tt50, tt50-nsfr-asf-weights-retail-and-sme-funding-at-95-and-90-percent-with-100-percent-for-non-withdrawable-term-deposits, lcr-retail-deposits-split-into-stable-and-less-stable-portions-with-run-off-floors]
 related: [liquidity-stress-scenarios-use-10-years-of-history-and-run-off-rates-no-lower-than-the-circular, term-funding-with-over-30-days-remaining-leaves-the-outflow-only-when-no-withdrawal-is-possible-within-30-days]
 ---
 
-TT50 áp hệ số rút tiền 5% cho tiền gửi bán lẻ ổn định và 10% cho tiền gửi bán lẻ kém ổn định trong [[liquidity-coverage-ratio-lcr|LCR]] (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 2.2 và 3.2, d.1460, d.1466). Khách hàng bán lẻ là cá nhân, tổ hợp tác và hộ kinh doanh tại ngân hàng, không gồm doanh nghiệp tư nhân và tổ chức khác không có tư cách pháp nhân (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 1.1, d.1432–1434).
+TT50 áp hệ số rút tiền 5% cho tiền gửi bán lẻ ổn định và 10% cho tiền gửi bán lẻ kém ổn định trong [[liquidity-coverage-ratio-lcr|LCR]] (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 2.2 và 3.2, d.1460, d.1466). Cách chuẩn Basel chia hai phần này và đặt mức sàn nằm ở trang [[lcr-retail-deposits-split-into-stable-and-less-stable-portions-with-run-off-floors]]. Khách hàng bán lẻ là cá nhân, tổ hợp tác và hộ kinh doanh tại ngân hàng, không gồm doanh nghiệp tư nhân và tổ chức khác không có tư cách pháp nhân (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 1.1, d.1432–1434).
 
 Tiền gửi bán lẻ tính vào LCR được phân loại thành tiền gửi ổn định và tiền gửi kém ổn định, mỗi loại có hệ số riêng (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 1.2, d.1436–1440). Tiền gửi ổn định phải được Bảo hiểm tiền gửi Việt Nam bảo hiểm hoàn toàn, tức 100% số tiền nằm trong giới hạn bảo hiểm, và thỏa thêm một trong hai điều kiện. Điều kiện thứ nhất: khách đang có khoản vay trung hoặc dài hạn với ngân hàng. Điều kiện thứ hai: khách có khoản tiền gửi, trừ phần bắt buộc phải gửi theo yêu cầu tối thiểu, duy trì trong tài khoản thanh toán tại ngân hàng và có phát sinh hoạt động thanh toán trong 6 tháng gần nhất, không kể các khoản thu phí tự động của ngân hàng (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 2.1, d.1450–1456).
 

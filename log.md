@@ -2138,3 +2138,63 @@ Còn LCR31.57–31.61.
 ## [2026-12-08:20-38-11] ingest | basel_lcr LCR31.57–31.61 (công bố, tự đánh giá)
 Merge: jurisdictions-using-… (31.57 ví dụ cập nhật; 31.59 quy trình đáng tin cậy, công bố truy cập được; 31.61 ngưỡng thay đổi căn bản, sớm nhất có thể, lý do Ủy ban yêu cầu trước hạn; tách đoạn 31.60–31.61). Không trang mới.
 Hết chương LCR31; còn LCR90, LCR99.
+
+## [2026-12-08:20-42-21] ingest | basel_lcr LCR40.1 (định nghĩa tổng dòng tiền ra ròng)
+Sửa chú thích 40.1 trên 8 trang (d.709 cũ → d.784, d.784–786, d.784–788). Merge fn42 "khi áp dụng được" vào total-expected-cash-inflows, total-expected-cash-outflows; lcr-cash-outflows-…: bỏ vế "bốn khối" dẫn sai 40.1.
+Còn: dò lại toàn bộ chú thích LCR40 theo số dòng cũ (chờ duyệt danh sách).
+
+## [2026-12-08:20-45-09] ingest | basel_lcr LCR40 sửa số dòng chú thích theo bản chuẩn hoá
+Script tra số đoạn: 347 chú thích trên 64 trang (đoạn, FAQ, footnote); sửa tay 9 (40.42 fn52–54, 40.46 fn55–56, dòng phiên bản d.776–778, unsecured-wholesale-funding bỏ câu "tỷ lệ lấy từ đề mục" → dẫn 40.22–40.42).
+Coverage sau sửa: LCR31 85%, LCR40 A 96%, B 84%. Không đổi claim ngoài câu unsecured-wholesale-funding.
+
+## [2026-12-08:20-46-55] ingest | basel_lcr LCR40.2–40.4
+40.2–40.4 đã phủ đủ trên 5 trang, số dòng đúng. Merge: tt50-and-basel-share-the-lcr-formula-… (tách quy tắc nhiều nhóm dòng ra: TT50 hệ số cao nhất, Basel trần theo dòng ra hợp đồng; câu suy luận). Không trang mới.
+
+## [2026-12-08:20-49-46] ingest | basel_lcr LCR40.5 (tiền gửi bán lẻ, FAQ1–2)
+Merge: lcr-retail-deposits-split-… (FAQ1 thêm phần đã rút của hạn mức; FAQ2 thêm hai dải đoạn, điều kiện dòng ra nhỏ nhất, vế "nếu chọn"; tách đoạn 258 từ thành hai). Không trang mới.
+
+## [2026-12-08:20-51-54] ingest | basel_lcr LCR40.6–40.7 (tiền gửi ổn định, fn43)
+40.6–40.7 đã phủ đủ. Merge: stable-retail-deposits-… (fn43: điều kiện nhận ít nhất 100, bảo hiểm theo tỷ lệ từ đồng đầu tiên thì toàn bộ kém ổn định; bỏ ghi chú "LCR.md bị cắt"). Không trang mới.
+
+## [2026-12-08:20-53-59] ingest | basel_lcr LCR40.8–40.11 (bảo hiểm tiền gửi hiệu quả, tỷ lệ 3%)
+Merge: stable-retail-deposits-… (40.11 "có thể chọn", tiền gửi vẫn thỏa tiêu chí ổn định). Sửa chú thích script gán sai: 40.11 fn45 d.855, fn46 d.857 (nhãn 44–46); 40.64 fn61 d.1193 trên committed-facility-drawdown-rates-….
+
+## [2026-12-08:20-56-28] ingest | basel_lcr LCR40.12–40.15 (tiền gửi kém ổn định, ngoại tệ)
+Merge: lcr-retail-deposits-split-… (40.13 tùy nước xác định; 40.14 ví dụ và nhóm do giám sát lập; câu TT50 5%/10%), foreign-currency-deposits (40.15, thêm basel_lcr). Link analogous Basel↔TT50 tiền gửi bán lẻ, related sang foreign-currency-deposits.
+Graph: +6 link, 0 link mất.
+
+## [2026-12-08:20-59-18] ingest | basel_lcr LCR40.16–40.18 (tiền gửi có kỳ hạn bán lẻ)
+Merge: retail-term-deposits-beyond-30-days-… (nhãn fn47; 40.17 tỷ lệ 40.6–40.15; 40.18 không giới hạn, cả thời bình thường, toàn bộ hoặc một phần; "quốc gia, khu vực"; câu so sánh TT50 khoản 4a + suy luận; tách đoạn). Link analogous Basel↔TT50 term-funding-….
+Graph: +9 link, 0 mất; điểm nối duy nhất circular-50-2026-… giữa nhóm TT50 và nhóm LCR dòng ra.
+
+## [2026-12-08:21-04-26] lint | đổi cách dịch "jurisdiction" thành "quốc gia, khu vực"
+154 chỗ trên 46 trang (nguồn ghi jurisdiction); giữ 16 chỗ nguồn ghi country/national hoặc chữ TT50; tách 2 đoạn vượt 250 từ (three-principles-…, operational-deposits).
+Còn: 8 chỗ home/host supervisor SRP50 chờ chốt cách dịch; bank-liquidity-rules-… lên 1.024 từ, cần tách.
+
+## [2026-12-08:21-06-15] lint | home/host supervisor SRP50 và tách trang bank-liquidity-rules-…
+8 chỗ home/host supervisor → "cơ quan quản lý, giám sát ngân hàng tại nước nhà/sở tại" (3 trang SRP50). Tạo regulatory-funding-ratios-measure-only-a-slice-… (chuyển 2 đoạn CDR và mối nối tài sản bảo đảm; trang mẹ 749 từ, has_part).
+Graph: 7 link mất có chủ ý (trang mẹ → các trang CDR/tài sản bảo đảm, chuyển sang trang mới).
+
+## [2026-12-08:21-20-00] ingest | basel_lcr LCR40.19–40.21
+Merge: unsecured-wholesale-funding (chú thích 48 về uy tín khi không thực hiện quyền chọn, chú thích 49 về quyền chọn nhúng, tách đoạn, so sánh TT50); backlink analogous từ 2 trang TT50 (vốn bán buôn không bảo đảm, vốn kỳ hạn trên 30 ngày).
+--graph: +23/−7 link so HEAD (7 link mất là lượt tách trang bank-liquidity-rules trước, có chủ ý); nhóm TT50 dòng ra <-> LCR dòng ra: độ mạnh 8 → 16. Còn LCR40 từ 40.22 (d.893+).
+
+## [2026-12-08:21-23-05] ingest | basel_lcr LCR40.22–40.25
+Merge: small-business-funding-below-eur-1-million-… (chú thích 50 ví dụ vốn gộp, "hợp nhất khi áp dụng được" ở 40.24, FAQ1 viết rõ ba điều kiện thành đoạn riêng, so ngưỡng TT50 30 tỷ đồng); backlink analogous từ sme-deposits-up-to-30-billion-dong-…-in-tt50.
+--graph: +25/−7 link so HEAD (7 link mất có chủ ý từ lượt tách bank-liquidity-rules). Còn LCR40 từ 40.26 (d.917+).
+
+## [2026-12-08:21-53-12] ingest | basel_lcr LCR40.26–40.30
+Tạo: operational-deposit-excess-balances-are-treated-as-non-operational-deposits (40.29–40.30, so TT50). Merge: operational-deposits (mục đích phê duyệt, rủi ro tập trung, FAQ1 CCP, ví dụ chi phí chuyển đổi, lãi suất thấp kéo dài, nhãn chú thích 51); backlink analogous từ 2 trang TT50 tiền gửi hoạt động.
+--graph: +1 trang, +33/−7 link so HEAD (7 link mất có chủ ý từ lượt tách bank-liquidity-rules). Còn LCR40 từ 40.31 (d.942+).
+
+## [2026-12-08:21-56-45] ingest | basel_lcr LCR40.31–40.36
+Merge: prime-brokerage (stub → draft, đủ danh sách dịch vụ chú thích 51, câu 40.32); operational-deposits-placed-at-other-institutions-… (lý do 40.31); correspondent-banking đổi nhãn chú thích 51. 40.33–40.36 đã phủ sẵn.
+--graph: +34/−7 link so HEAD (7 link mất có chủ ý từ lượt tách bank-liquidity-rules). Còn LCR40 từ 40.37 (d.964+).
+
+## [2026-12-08:22-00-38] ingest | basel_lcr LCR40.37–40.41
+Merge: deposits-within-cooperative-bank-networks-… (câu cuối 40.39 viết theo cách đọc người dùng chốt: 100% cho mục đích ngoài 40.37 và ngoài 40.33–40.35; chú thích 40.37 d.966–969); non-financial-corporate-and-sovereign-… (so TT50 khoản 2.4: chỉ 40%, không có 20%); backlink analogous từ trang TT50 nhóm 40%.
+--graph: +36/−7 link so HEAD (7 link mất có chủ ý từ lượt tách bank-liquidity-rules). Còn LCR40 từ 40.42 (d.983+).
+
+## [2026-12-08:22-08-18] ingest | basel_lcr LCR40.40–40.41 (bổ sung)
+Merge: non-financial-corporate-and-sovereign-… (đối chiếu chú thích 43 bán lẻ + suy luận: bảo hiểm một phần giữ 40% cả khoản); backlink related từ deposit-insurance, public-sector-entity-pse, multilateral-development-bank-mdb; stable-retail-… đổi nhãn chú thích 43.
+--graph: +39/−7 link so HEAD (7 link mất có chủ ý); non-financial-corporate-and-sovereign-… vào hạng 148. Còn LCR40 từ 40.42 (d.983+).

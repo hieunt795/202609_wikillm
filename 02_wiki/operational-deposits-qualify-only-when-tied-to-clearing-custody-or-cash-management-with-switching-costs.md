@@ -7,11 +7,11 @@ status: draft
 last_updated: 2026-11-14
 reviewed: 2026-11-14
 reviewed_by: model
-analogous: [stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50, operational-and-correspondent-deposits-placed-with-other-institutions-run-in-at-0-percent-except-the-excess-in-tt50, tt50-nsfr-asf-weights-funding-from-financial-institutions-corporates-and-other-organisations-at-0-to-100-percent]
+analogous: [operational-deposits, stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50, operational-and-correspondent-deposits-placed-with-other-institutions-run-in-at-0-percent-except-the-excess-in-tt50, tt50-nsfr-asf-weights-funding-from-financial-institutions-corporates-and-other-organisations-at-0-to-100-percent]
 related: [operational-deposit-excess-balance-methodology-is-set-in-bank-internal-policy, intraday-liquidity-management]
 ---
 
-Tiền gửi hoạt động trong LCR của TT50 là tiền gửi phát sinh từ hoạt động thanh toán bù trừ, lưu ký và quản lý tiền mặt của ngân hàng, kèm yêu cầu khách hàng đặt cọc, ký quỹ hoặc duy trì tiền gửi tại ngân hàng đó (tt50_2026_sbv, Phụ lục I, Phần B, mục III khoản 2.3a(i), d.1524). Hệ số rút tiền của loại này và cách xử lý số dư vượt mức nằm ở [[operational-deposit-excess-balance-methodology-is-set-in-bank-internal-policy]].
+Tiền gửi hoạt động trong LCR của TT50 là tiền gửi phát sinh từ hoạt động thanh toán bù trừ, lưu ký và quản lý tiền mặt của ngân hàng, kèm yêu cầu khách hàng đặt cọc, ký quỹ hoặc duy trì tiền gửi tại ngân hàng đó (tt50_2026_sbv, Phụ lục I, Phần B, mục III khoản 2.3a(i), d.1524). Hệ số rút tiền của loại này và cách xử lý số dư vượt mức nằm ở [[operational-deposit-excess-balance-methodology-is-set-in-bank-internal-policy]]. Khái niệm tương ứng của chuẩn Basel nằm ở trang [[operational-deposits]].
 
 Ba hoạt động có phạm vi riêng, mỗi hoạt động giới hạn trong một số việc đã nêu (tt50_2026_sbv, Phụ lục I, Phần B, mục III khoản 2.3a, d.1532–1560):
 

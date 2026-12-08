@@ -17,4 +17,4 @@ $$\text{Cam kết trong nghiệp vụ L/C (ngoại bảng 4)} = \text{Số dư}_
 
 Theo chú thích (4) của biểu, chỉ tiêu 4 lấy bằng số dư tài khoản trừ giá trị khách hàng đã ký quỹ (vbhn04_2022_sbv, Chú thích sửa đổi, chú thích (4), d.8281). Báo cáo hợp nhất lấy tổng các khoản mục tương ứng (vbhn04_2022_sbv, Mẫu B02/TCTD, ngoại bảng, cột (6), d.1738–1787).
 
-Chuẩn LCR của Basel cho phép áp [[trade-finance-contingent-obligations-may-receive-a-run-off-of-5-percent-or-less|hệ số rút 5% hoặc thấp hơn]] cho nghĩa vụ tiềm ẩn từ tài trợ thương mại (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.71, d.1122).
+Chuẩn LCR của Basel cho phép áp [[trade-finance-contingent-obligations-may-receive-a-run-off-of-5-percent-or-less|hệ số rút 5% hoặc thấp hơn]] cho nghĩa vụ tiềm ẩn từ tài trợ thương mại (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.71, d.1213).

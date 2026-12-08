@@ -4,7 +4,7 @@ type: concept
 tags: [basel-iii, intraday-liquidity, supervision, scope-of-application]
 sources: [basel_srp50]
 status: draft
-last_updated: 2026-11-29
+last_updated: 2026-12-08
 reviewed: 2026-11-29
 reviewed_by: model
 part_of: [basel-intraday-liquidity-monitoring-tools]
@@ -12,7 +12,7 @@ related: [large-value-payment-system-lvps, correspondent-banking]
 analogous: [liquidity-risk-is-monitored-at-entity-branch-and-group-level-regardless-of-lcr-scope]
 ---
 
-Số liệu của [[basel-intraday-liquidity-monitoring-tools|bộ công cụ giám sát trong ngày]] được lập theo hệ thống thanh toán, đồng tiền và cấp pháp nhân, còn việc gộp đi kèm điều kiện riêng cho từng chiều và phải được cơ quan giám sát chấp nhận hoặc trao đổi (basel_srp50, SRP50, 50.52–50.62, d.244–276). Ngân hàng thường quản lý theo từng hệ thống bằng một đồng tiền nhưng thực tế khác nhau giữa các nước, và ngân hàng có thể trao đổi phạm vi với cơ quan giám sát (basel_srp50, SRP50, 50.52, d.244).
+Số liệu của [[basel-intraday-liquidity-monitoring-tools|bộ công cụ giám sát trong ngày]] được lập theo hệ thống thanh toán, đồng tiền và cấp pháp nhân, còn việc gộp đi kèm điều kiện riêng cho từng chiều và phải được cơ quan giám sát chấp nhận hoặc trao đổi (basel_srp50, SRP50, 50.52–50.62, d.244–276). Ngân hàng thường quản lý theo từng hệ thống bằng một đồng tiền nhưng thực tế khác nhau giữa các quốc gia, khu vực, và ngân hàng có thể trao đổi phạm vi với cơ quan giám sát (basel_srp50, SRP50, 50.52, d.244).
 
 Thành viên trực tiếp báo cáo từ dưới lên, cơ sở là từng [[large-value-payment-system-lvps|hệ thống thanh toán giá trị lớn]] đang tham gia (basel_srp50, SRP50, 50.54, d.252–254). Hai hệ thống có cầu thanh khoản kỹ thuật trực tiếp theo thời gian thực có thể coi là hoán đổi được, và ít nhất một trong số đó được xem là hệ thống phụ trợ. Cách xử lý tương tự áp cho trường hợp ngân hàng chứng minh được mình theo dõi vị thế thường xuyên và chuyển thanh khoản trong ngày bằng thỏa thuận chính thức khác giữa các hệ thống không có cầu kỹ thuật trực tiếp (basel_srp50, SRP50, 50.54, d.255–256). Hệ thống phụ trợ không phải báo cáo riêng vì nghĩa vụ ở đó tác động lên thanh khoản khi quyết toán trong LVPS (basel_srp50, SRP50, 50.55, d.258).
 
@@ -22,4 +22,4 @@ Quản lý theo từng đồng tiền thì báo cáo theo từng đồng tiền.
 
 Cấp pháp nhân do cơ quan giám sát quyết định, thường là pháp nhân riêng lẻ trọng yếu, có xét rào cản chuyển thanh khoản trong tập đoàn như khoanh giữ tài sản theo quốc gia, chênh lệch thời điểm và logistics của tài sản bảo đảm. Không có rào cản và chứng minh được thì gộp các pháp nhân (basel_srp50, SRP50, 50.61–50.62, d.274–276). Yêu cầu theo dõi này gần với việc [[liquidity-risk-is-monitored-at-entity-branch-and-group-level-regardless-of-lcr-scope|theo dõi thanh khoản ở từng pháp nhân và chi nhánh]] bên LCR.
 
-Với tập đoàn xuyên biên giới dùng chi nhánh, cơ quan giám sát hợp nhất ở nước nhà chịu trách nhiệm theo dõi mọi nước và đồng tiền, còn nước sở tại có thể yêu cầu chi nhánh báo cáo tùy mức trọng yếu. Với công ty con, nước sở tại nhận số liệu là chính, và nước nhà có thể yêu cầu khi phù hợp (basel_srp50, SRP50, 50.63, d.278–285).
+Với tập đoàn xuyên biên giới dùng chi nhánh, cơ quan quản lý, giám sát ngân hàng tại nước nhà, với vai trò giám sát hợp nhất, chịu trách nhiệm theo dõi mọi nước và đồng tiền, còn cơ quan quản lý, giám sát ngân hàng tại nước sở tại có thể yêu cầu chi nhánh báo cáo tùy mức trọng yếu. Với công ty con, cơ quan quản lý, giám sát ngân hàng tại nước sở tại nhận số liệu là chính, và cơ quan quản lý, giám sát ngân hàng tại nước nhà có thể yêu cầu khi phù hợp (basel_srp50, SRP50, 50.63, d.278–285).

@@ -913,6 +913,7 @@
 
 **Thanh khoản và nguồn vốn**
 - [[bank-liquidity-rules-pair-a-stressed-30-day-hqla-buffer-with-ratio-limits-on-funding-structure]] — *(tổng quan nhóm)* rủi ro thanh khoản, hai vế và phạm vi của LCR, quyền dùng kho HQLA, giới hạn của CDR và các tỷ lệ quản lý, mối nối sang ngân hàng trung ương và tài sản bảo đảm
+- [[regulatory-funding-ratios-measure-only-a-slice-of-funding-structure-and-stressed-liquidity-hinges-on-collateral]] — CDR và các tỷ lệ quản lý chỉ đo một lát cắt cấu trúc tài trợ, có thể dời bất cân xứng; thanh khoản lúc căng thẳng phụ thuộc tài sản bảo đảm ngân hàng trung ương nhận
 - [[liquidity-risk]] — rủi ro thanh khoản: nguy cơ mất khả năng thanh toán ngắn hạn do lệch pha kỳ hạn giữa tài sản có và nợ
 - [[treasury-deposits-at-commercial-banks-provide-temporary-liquidity-without-easing-structural-funding-gaps]] — tiền gửi Kho bạc tại NHTM chỉ cung ứng thanh khoản tình thế trong ngắn hạn mà không giải quyết được khoảng trống vốn cấu trúc
 - [[credit-to-deposit-ratio]] — CDR, tỷ lệ tín dụng trên tiền gửi; không mô tả đủ cấu trúc tài trợ khi ngân hàng dùng vốn bán buôn, liên ngân hàng, repo
@@ -959,7 +960,7 @@
 - [[large-value-payment-system-lvps]] — stub: hệ thống thanh toán giá trị lớn, RTGS
 - [[run-off-rate]] — stub: tỷ lệ run-off, phần của một khoản nợ mà LCR giả định bị rút trong 30 ngày căng thẳng
 - [[correspondent-banking]] — ngân hàng đại lý: giữ tiền gửi để quyết toán; khoản trả nội bộ hóa và thanh khoản trong ngày
-- [[prime-brokerage]] — stub: gói dịch vụ bù trừ, lưu ký, tài trợ và cho vay chứng khoán cho quỹ phòng hộ
+- [[prime-brokerage]] — gói dịch vụ bù trừ, lưu ký, tài trợ, cho vay chứng khoán, giới thiệu vốn cho quỹ phòng hộ; tiền gửi từ đây không là tiền gửi vận hành trong LCR
 - [[public-sector-entity-pse]] — stub: tổ chức khu vực công ngoài chính phủ trung ương và ngân hàng trung ương
 
 **LCR: kho HQLA (tử số)**
@@ -1031,6 +1032,7 @@
 - [[forward-repos-and-unsettled-trades-enter-the-lcr-only-when-they-start-inside-and-mature-beyond-30-days]] — repo kỳ hạn và giao dịch chưa quyết toán: ba nhóm bỏ qua, bù trừ với tài sản bảo đảm sau haircut
 - [[securities-lent-or-borrowed-unsecured-do-not-count-as-hqla-for-either-side]] — chứng khoán cho mượn hoặc đi mượn không có bảo đảm không tính là HQLA của bên nào
 - [[operational-deposits]] — tiền gửi vận hành 25%: ba tiêu chí của hoạt động đủ điều kiện, số dư thừa bị loại, dòng vào 0%, loại ngân hàng đại lý và prime brokerage
+- [[operational-deposit-excess-balances-are-treated-as-non-operational-deposits]] — số dư thừa của tiền gửi vận hành: không hưởng 25%, xếp vào nhóm phi vận hành; ngân hàng tự đặt phương pháp nhận diện; so với TT50
 - [[options-exercisable-within-30-days-are-assumed-exercised-when-in-the-money-in-the-lcr]] — quyền chọn thực hiện được trong 30 ngày coi như được thực hiện khi có lãi; ngoại lệ của nguyên tắc dòng vào tiềm tàng
 - [[contractual-lending-obligations-count-as-outflows-in-full-for-financials-and-above-half-of-inflows-for-others]] — nghĩa vụ cho vay theo hợp đồng: 100% với tổ chức tài chính; với khách hàng khác chỉ tính phần vượt 50% dòng vào
 - [[other-contractual-cash-outflows-receive-a-100-percent-factor-while-operating-costs-are-excluded]] — dòng ra theo hợp đồng khác 100%: cổ tức, lãi, vị thế bán khống chưa phủ; không tính chi phí hoạt động

@@ -4,7 +4,7 @@ type: analysis
 tags: [hqla, lcr, vietnam, tt50, basel-iii, comparison, operational-requirements]
 sources: [tt50_2026_sbv, basel_lcr]
 status: draft
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 reviewed: 2026-11-14
 reviewed_by: model
 related: [hqla-operational-requirements, unencumbered-assets, tt50-and-basel-share-the-lcr-formula-30-day-horizon-and-75-percent-inflow-cap]
@@ -32,7 +32,7 @@ Các điểm khớp, ghép theo cặp TT50 và Basel:
 
 - Tài sản đủ tiêu chuẩn mất tư cách được giữ thêm 30 ngày trong danh mục để tránh hiệu ứng vách đá (tt50_2026_sbv, Điều 20, khoản 2k, d.697) với (basel_lcr, LCR30, Operational requirements, 30.28, d.247). Đoạn Basel này chưa có trang riêng trong wiki.
 
-- Ngân hàng đa dạng hóa HQLA theo quy mô và mức phức tạp hoạt động, theo quy định nội bộ (tt50_2026_sbv, Điều 19, khoản 2, d.655) với yêu cầu Basel rằng kho HQLA đa dạng trong từng nhóm tài sản và có chính sách, hạn mức tránh tập trung, trừ nợ chính phủ nước nhà, dự trữ và chứng khoán của ngân hàng trung ương, và tiền mặt (basel_lcr, LCR30, Diversification of the stock of HQLA, 30.29, d.253).
+- Ngân hàng đa dạng hóa HQLA theo quy mô và mức phức tạp hoạt động, theo quy định nội bộ (tt50_2026_sbv, Điều 19, khoản 2, d.655) với yêu cầu Basel rằng kho HQLA đa dạng trong từng nhóm tài sản và có chính sách, hạn mức tránh tập trung, trừ nợ chính phủ quốc gia, khu vực nhà, dự trữ và chứng khoán của ngân hàng trung ương, và tiền mặt (basel_lcr, LCR30, Diversification of the stock of HQLA, 30.29, d.253).
 
 Ba điểm khác nhau. Thứ nhất, Basel đòi ngân hàng định kỳ bán hoặc repo một phần đại diện của kho để thử khả năng tiếp cận thị trường, và coi giao dịch kinh doanh thông thường là đạt (basel_lcr, LCR30, Operational requirements, 30.15, d.199) (basel_lcr, LCR30, Operational requirements, 30.15 FAQ1, d.203–205). Điều 20 của TT50 không có yêu cầu thử bán định kỳ tương ứng. Điều 20 khoản 2b chỉ yêu cầu ngân hàng đánh giá khả năng chuyển đổi thành tiền và tính sẵn có của tài sản theo quy định nội bộ phù hợp với thị trường và đặc thù hoạt động của mình (tt50_2026_sbv, Điều 20, khoản 2b, d.665).
 

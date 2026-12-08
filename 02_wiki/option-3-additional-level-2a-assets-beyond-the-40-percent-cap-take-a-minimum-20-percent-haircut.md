@@ -22,6 +22,6 @@ Ngân hàng dùng Option 3 quản lý được rủi ro giá của phần Level 
 2. quy mô phát hành tối thiểu của tài sản;
 3. tỷ lệ nắm giữ tối đa của một ngân hàng trên quy mô phát hành;
 4. chênh lệch mua bán tối đa, khối lượng tối thiểu hoặc vòng quay tối thiểu;
-5. tiêu chí khác phù hợp với nước đó.
+5. tiêu chí khác phù hợp với quốc gia, khu vực đó.
 
-Theo nguyên tắc thứ hai trong [[three-principles-decide-whether-a-jurisdiction-qualifies-for-alternative-liquidity-approaches|ba nguyên tắc đủ điều kiện]], nước dùng Option 3 chứng minh phần Level 2A vượt trần có chất lượng tương đương [[level-1-assets|Level 1]] nội tệ, đặt tiêu chuẩn cao hơn và yêu cầu đa dạng hóa; chi tiết ở trang [[jurisdictions-adopting-option-3-must-show-level-2a-matches-level-1-and-tighten-standards]] (basel_lcr, LCR31, Guidance on meeting Principle 2 – managing performance, 31.45–31.47, d.706–720).
+Theo nguyên tắc thứ hai trong [[three-principles-decide-whether-a-jurisdiction-qualifies-for-alternative-liquidity-approaches|ba nguyên tắc đủ điều kiện]], quốc gia, khu vực dùng Option 3 chứng minh phần Level 2A vượt trần có chất lượng tương đương [[level-1-assets|Level 1]] nội tệ, đặt tiêu chuẩn cao hơn và yêu cầu đa dạng hóa; chi tiết ở trang [[jurisdictions-adopting-option-3-must-show-level-2a-matches-level-1-and-tighten-standards]] (basel_lcr, LCR31, Guidance on meeting Principle 2 – managing performance, 31.45–31.47, d.706–720).

@@ -4,14 +4,14 @@ type: concept
 tags: [basel-iii, intraday-liquidity, monitoring-tool, payment-systems]
 sources: [basel_srp50]
 status: draft
-last_updated: 2026-11-29
+last_updated: 2026-12-08
 reviewed: 2026-11-29
 reviewed_by: model
 part_of: [basel-intraday-liquidity-monitoring-tools]
 related: [large-value-payment-system-lvps, combining-intraday-monitoring-tools-reveals-a-banks-resilience-to-intraday-liquidity-shocks]
 ---
 
-Tỷ lệ hoàn thành thanh toán theo giờ (intraday throughput), công cụ C(i) trong [[basel-intraday-liquidity-monitoring-tools|bộ công cụ giám sát của Basel]], là phần trăm giá trị tiền gửi đi đã quyết toán tính đến từng mốc giờ trong ngày. Công cụ chỉ áp cho thành viên trực tiếp của [[large-value-payment-system-lvps|hệ thống thanh toán giá trị lớn]], và số báo cáo là trung bình ngày trong kỳ trên tài khoản quyết toán (basel_srp50, SRP50, 50.80, d.409). Theo thời gian, cơ quan giám sát nhận ra thay đổi trong hành vi trả tiền và quyết toán của ngân hàng. Một số nước đã có quy tắc hoặc hướng dẫn về chỉ tiêu này (basel_srp50, SRP50, 50.80 chú thích 28, d.411).
+Tỷ lệ hoàn thành thanh toán theo giờ (intraday throughput), công cụ C(i) trong [[basel-intraday-liquidity-monitoring-tools|bộ công cụ giám sát của Basel]], là phần trăm giá trị tiền gửi đi đã quyết toán tính đến từng mốc giờ trong ngày. Công cụ chỉ áp cho thành viên trực tiếp của [[large-value-payment-system-lvps|hệ thống thanh toán giá trị lớn]], và số báo cáo là trung bình ngày trong kỳ trên tài khoản quyết toán (basel_srp50, SRP50, 50.80, d.409). Theo thời gian, cơ quan giám sát nhận ra thay đổi trong hành vi trả tiền và quyết toán của ngân hàng. Một số quốc gia, khu vực đã có quy tắc hoặc hướng dẫn về chỉ tiêu này (basel_srp50, SRP50, 50.80 chú thích 28, d.411).
 
 Tỷ lệ tại mốc giờ $t$ viết được như sau, theo cách tính của bảng ví dụ (basel_srp50, SRP50, 50.80 và 50.90, d.409–562):
 

@@ -4,7 +4,7 @@ type: concept
 tags: [lcr, basel-iii, liquidity-regulation, currency-mismatch]
 sources: [basel_lcr, tt50_2026_sbv, basel_srp50, bindseil_monetary_policy]
 status: draft
-last_updated: 2026-12-06
+last_updated: 2026-12-08
 reviewed: 2026-11-29
 reviewed_by: model
 part_of: [lcr-applies-to-internationally-active-banks-on-a-consolidated-basis]
@@ -16,9 +16,9 @@ related: [significant-currency, foreign-currency-lcr, central-bank-fx-swap-lines
 
 [[liquidity-coverage-ratio-lcr|LCR]] được đáp ứng [[lcr-applies-to-internationally-active-banks-on-a-consolidated-basis|trên cơ sở hợp nhất]] và báo cáo bằng một đồng tiền chung, nhưng cơ quan giám sát và ngân hàng vẫn theo dõi và nắm bắt nhu cầu thanh khoản theo từng [[significant-currency|đồng tiền trọng yếu]], theo dẫn chiếu tới LCR30.29 (basel_lcr, LCR10, Currencies, 10.9, d.62).
 
-Chuẩn mực không đặt mức LCR tối thiểu cho từng đồng tiền (basel_srp50, SRP50, 50.38, d.146). Chương SRP50 coi [[foreign-currency-lcr|LCR theo ngoại tệ]] là công cụ giám sát và cho phép cơ quan giám sát từng nước đặt mức theo dõi tối thiểu để cảnh báo (basel_srp50, SRP50, 50.38, d.146). Về phía chuẩn LCR, thay cho mức tối thiểu là yêu cầu về cơ cấu: thành phần đồng tiền của kho [[high-quality-liquid-assets-hqla|HQLA]] tương đồng với nhu cầu hoạt động của ngân hàng. Ngân hàng và cơ quan giám sát không được giả định các đồng tiền vẫn giữ được khả năng chuyển nhượng và chuyển đổi trong thời kỳ căng thẳng, kể cả những đồng tiền mà thời bình chuyển nhượng tự do và có tính chuyển đổi cao (basel_lcr, LCR10, Currencies, 10.9, d.62).
+Chuẩn mực không đặt mức LCR tối thiểu cho từng đồng tiền (basel_srp50, SRP50, 50.38, d.146). Chương SRP50 coi [[foreign-currency-lcr|LCR theo ngoại tệ]] là công cụ giám sát và cho phép cơ quan giám sát từng quốc gia, khu vực đặt mức theo dõi tối thiểu để cảnh báo (basel_srp50, SRP50, 50.38, d.146). Về phía chuẩn LCR, thay cho mức tối thiểu là yêu cầu về cơ cấu: thành phần đồng tiền của kho [[high-quality-liquid-assets-hqla|HQLA]] tương đồng với nhu cầu hoạt động của ngân hàng. Ngân hàng và cơ quan giám sát không được giả định các đồng tiền vẫn giữ được khả năng chuyển nhượng và chuyển đổi trong thời kỳ căng thẳng, kể cả những đồng tiền mà thời bình chuyển nhượng tự do và có tính chuyển đổi cao (basel_lcr, LCR10, Currencies, 10.9, d.62).
 
-Chương về HQLA nêu yêu cầu này cụ thể hơn. Ngân hàng có khả năng dùng kho HQLA để tạo thanh khoản bằng đúng đồng tiền và tại đúng nước nơi dòng tiền ra ròng phát sinh. LCR theo từng đồng tiền được theo dõi và báo cáo để phát hiện lệch pha đồng tiền, theo khung công cụ theo dõi SRP50. Khi quản trị rủi ro thanh khoản ngoại tệ, ngân hàng tính đến khả năng tiếp cận thị trường hoán đổi và thị trường ngoại hối suy giảm nhanh trong căng thẳng. Biến động tỷ giá đột ngột cũng có thể nới rộng trạng thái lệch pha sẵn có và làm giảm hiệu quả phòng hộ ngoại hối (basel_lcr, LCR30, Operational requirements, 30.27, d.245).
+Chương về HQLA nêu yêu cầu này cụ thể hơn. Ngân hàng có khả năng dùng kho HQLA để tạo thanh khoản bằng đúng đồng tiền và tại đúng quốc gia, khu vực nơi dòng tiền ra ròng phát sinh. LCR theo từng đồng tiền được theo dõi và báo cáo để phát hiện lệch pha đồng tiền, theo khung công cụ theo dõi SRP50. Khi quản trị rủi ro thanh khoản ngoại tệ, ngân hàng tính đến khả năng tiếp cận thị trường hoán đổi và thị trường ngoại hối suy giảm nhanh trong căng thẳng. Biến động tỷ giá đột ngột cũng có thể nới rộng trạng thái lệch pha sẵn có và làm giảm hiệu quả phòng hộ ngoại hối (basel_lcr, LCR30, Operational requirements, 30.27, d.245).
 
 Một LCR hợp nhất trên 100% vì vậy có thể che một khoảng thiếu ở một đồng tiền cụ thể (suy từ hai đoạn trên, nguồn không nói thẳng). Minh hoạ ngoài nguồn: ngân hàng giữ HQLA bằng nội tệ trong khi dòng tiền ra bằng USD sẽ phải đổi tiền giữa lúc căng thẳng. Đây là tình huống mà [[central-bank-fx-swap-lines-and-cross-border-liquidity|đường hoán đổi ngoại tệ giữa các ngân hàng trung ương]] được dùng làm cầu nối ngoại tệ khi thị trường hoán đổi kém hiệu quả hoặc tê liệt (bindseil_monetary_policy, Ch.17, §17.2, d.3917–3919).
 

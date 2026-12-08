@@ -4,7 +4,7 @@ type: entity
 tags: [basel-iii, intraday-liquidity, liquidity-regulation, supervision]
 sources: [basel_srp50]
 status: draft
-last_updated: 2026-11-29
+last_updated: 2026-12-08
 reviewed: 2026-11-29
 reviewed_by: model
 governs: [intraday-liquidity]
@@ -14,7 +14,7 @@ related: [liquidity-coverage-ratio-lcr, large-value-payment-system-lvps, intrada
 
 Bộ công cụ giám sát thanh khoản trong ngày của Basel gồm bảy chỉ tiêu trong chương SRP50 để cơ quan giám sát theo dõi rủi ro [[intraday-liquidity|thanh khoản trong ngày]]. Ủy ban lập bảy chỉ tiêu vì không một chỉ tiêu đơn lẻ nào đủ thông tin để nhận diện rủi ro này (basel_srp50, SRP50, 50.51, d.222). Các công cụ trong SRP50 chỉ để giám sát. Ngân hàng hoạt động quốc tế phải áp dụng, còn mức áp dụng cho ngân hàng khác trong nước do cơ quan giám sát quốc gia quyết định (basel_srp50, SRP50, 50.4, d.24).
 
-Ngân hàng báo cáo công cụ trong ngày hằng tháng, cùng nhịp báo cáo [[liquidity-coverage-ratio-lcr|LCR]], và thỏa thuận với cơ quan giám sát về phạm vi áp dụng cùng cách báo cáo giữa nước nhà và nước sở tại (basel_srp50, SRP50, 50.5, d.34).
+Ngân hàng báo cáo công cụ trong ngày hằng tháng, cùng nhịp báo cáo [[liquidity-coverage-ratio-lcr|LCR]], và thỏa thuận với cơ quan giám sát về phạm vi áp dụng cùng cách báo cáo giữa cơ quan quản lý, giám sát ngân hàng tại nước nhà và cơ quan quản lý, giám sát ngân hàng tại nước sở tại (basel_srp50, SRP50, 50.5, d.34).
 
 Bảy công cụ chia ba nhóm theo đối tượng áp dụng (basel_srp50, SRP50, 50.51, d.226–240):
 
