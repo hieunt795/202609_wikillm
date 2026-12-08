@@ -2027,3 +2027,35 @@ Rà lại bảng cân đối MA/DMB (Box 5.1/5.2/5.5/5.6) và công thức số 
 - Merge: `unencumbered-assets` (30.24 chú thích 6, vị thế bán khống → LCR40.79), `intraday-liquidity` (30.26 hệ thống thanh toán vận hành trơn tru), `principles-for-sound-liquidity-…` (Nguyên tắc 8). 30.21–30.23, 30.25, 30.27–30.28 đã đủ.
 - Link mới hai chiều `intraday-liquidity` ↔ `principles-for-sound-liquidity-…` (governed_by/governs); --graph lượt này +2 link.
 - LCR30 81% phủ, 0 mục chưa phủ; mục Operational requirements (30.13–30.28) xong.
+
+## [2026-12-08:18-29-12] ingest | basel_lcr LCR30.29 (Diversification of the stock of HQLA)
+Merge: high-quality-liquid-assets-hqla (lý do đa dạng hoá, hạn mức đồng tiền theo dòng tiền ra ròng; link concentration-risk, lcr-is-met-…-significant-currency), concentration-risk (thêm claim Basel về đa dạng hoá HQLA, source basel_lcr).
+Không trang mới, không stub; --graph: +2 link, không thay đổi vượt ngưỡng. Chunk LCR30 vẫn phu, 0 mục chưa phủ.
+
+## [2026-12-08:18-34-42] ingest | basel_lcr LCR30.35–30.37 (Definition of HQLA, trần Level 2)
+Merge: level-2-assets-are-capped-at-40-percent-and-level-2b-at-15-percent-of-the-hqla-stock (thêm 30.36 câu 1, chú thích 7; sửa đoạn "công thức dựng lại" theo bản chuẩn hoá d.277–287). 30.37 đã phủ ở adjusted-hqla-amounts-…, không đổi.
+Không trang mới, không stub; --graph: không thay đổi vượt ngưỡng. Chunk LCR30 phu 82%, 0 mục chưa phủ.
+
+## [2026-12-08:18-39-31] ingest | basel_lcr LCR30.40 (Level 1 assets)
+Sửa claim: level-1-assets, the-sbv-may-apply-a-lower-liquidity-coefficient-to-hqla-or-exclude-level-2b-assets (thêm "rủi ro thị trường" vào căn cứ đặt haircut Level 1, d.291).
+Không trang mới, không stub; --graph: không thay đổi vượt ngưỡng. _inbox: chú thích LCR99 cũ trên 5 trang. Chunk LCR30 phu 82%.
+
+## [2026-12-08:18-43-23] ingest | basel_lcr LCR30.41 (Level 1 assets)
+Merge: level-1-assets (chú thích 11 phân loại theo CRE20; chú thích 12 trọng số 0% do tuỳ chọn quốc gia xếp theo nhóm 4–5).
+Không trang mới, không stub; --graph: không thay đổi vượt ngưỡng. level-1-assets 1.062 từ, vượt ngưỡng mềm §4. Chunk LCR30 phu 83%.
+
+## [2026-12-08:18-46-19] ingest | basel_lcr LCR30.43 (Level 2A assets)
+Merge: level-2a-assets (xếp hạng ngắn hạn tương đương; thang xếp hạng nội địa theo chú thích 18, áp cả Level 2B; sửa claim phép thử 10% của nhóm 2 khác nhóm 1).
+Không trang mới, không stub; --graph: không thay đổi vượt ngưỡng. Chunk LCR30 phu 83%.
+
+## [2026-12-08:18-47-43] ingest | basel_lcr LCR30.44 (Level 2B assets)
+Sửa claim: level-2b-assets (thêm "kiểm soát" rủi ro theo 30.44; đặt lại chú thích câu đầu: 30.44 cho quyền quốc gia, 30.45 cho haircut 25–50%, 30.33 cho trần 15%).
+Không trang mới, không stub; --graph: không thay đổi vượt ngưỡng. Chunk LCR30 phu 83%.
+
+## [2026-12-08:18-50-44] ingest | basel_lcr LCR30.45 (Level 2B assets)
+Tạo: tt50-level-2b-adds-foreign-public-sector-debt-and-requires-every-group-to-be-listed (tách phần TT50 khỏi level-2b-assets). Merge: level-2b-assets (FAQ5 chỉ số theo nước, FAQ6, vế tăng haircut 20/40 điểm, xếp hạng ngắn hạn và PD nội bộ); tt50-hqla-tiers-… chèn link.
+--graph: +1 trang; circular-50-2026-tt-nhnn-prudential-limits-and-ratios vào top 25, subsidies ra. Chunk LCR30 phu 87%; 30.46 (RCLF) để lượt sau.
+
+## [2026-12-08:18-53-33] ingest | basel_lcr LCR30.46 (RCLF)
+Sửa claim: restricted-use-committed-liquidity-facility-rclf (đánh dấu diễn giải về động cơ tự bảo hiểm là suy luận, nguồn không nêu). Nội dung 30.46 đã phủ đủ, dải dòng khớp bản chuẩn hoá.
+Không trang mới, không stub; --graph: không thay đổi vượt ngưỡng. Chunk LCR30 phu 87%.

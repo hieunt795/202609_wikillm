@@ -1247,6 +1247,7 @@
 - [[tt50-binds-the-solo-vnd-equivalent-lcr-while-basel-applies-a-consolidated-ratio-in-one-reporting-currency]] — khác: cấp riêng lẻ và quy VNĐ so với hợp nhất và một đồng tiền chung
 - [[tt50-and-basel-hqla-operational-requirements-overlap-closely-except-for-the-periodic-monetisation-test]] — HQLA: mười điểm khớp, hai điểm khác (thử bán định kỳ, tài sản bị ràng buộc một phần)
 - [[tt50-hqla-tiers-differ-from-basel-on-vietnam-government-debt-covered-bonds-and-committed-facilities]] — cấu phần HQLA: hệ số trùng Basel; khác ở phép thử giá cấp 1, covered bond, hạn mức cam kết, nợ chính phủ trong nước
+- [[tt50-level-2b-adds-foreign-public-sector-debt-and-requires-every-group-to-be-listed]] — cấp 2B của TT50: RMBS 75%, ba nhóm 50% gồm nợ khu vực công nước ngoài, mọi nhóm phải niêm yết
 - [[tt50-sets-intraday-liquidity-duties-while-basel-srp50-sets-supervisory-measurement-tools]] — thanh khoản trong ngày: TT50 nặng về nghĩa vụ quản lý nội bộ, SRP50 nặng về đo lường để giám sát
 
 **Chế độ báo cáo tài chính của TCTD Việt Nam (QĐ 16/2007, VBHN 04/2022 — Chương I–III)**

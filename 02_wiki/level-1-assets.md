@@ -4,7 +4,7 @@ type: concept
 tags: [lcr, basel-iii, liquidity-regulation, hqla]
 sources: [basel_lcr, tt50_2026_sbv]
 status: draft
-last_updated: 2026-11-14
+last_updated: 2026-12-08
 reviewed: 2026-11-14
 reviewed_by: model
 part_of: [high-quality-liquid-assets-hqla]
@@ -17,7 +17,7 @@ related: [level-2a-assets, tt50-hqla-tiers-differ-from-basel-on-vietnam-governme
 
 Tài sản Level 1 là cấp cao nhất của [[high-quality-liquid-assets-hqla|HQLA]]: được tính vào kho không giới hạn tỷ trọng và không chịu haircut trong LCR (basel_lcr, LCR30, Level 1 assets, 30.40, d.291).
 
-Level 1 được đo ở mức không cao hơn giá trị thị trường hiện tại. Cơ quan giám sát quốc gia vẫn có thể đặt [[haircut]] cho chứng khoán Level 1, dựa trên độ nhạy lãi suất, rủi ro tín dụng và thanh khoản, và mức haircut repo thông thường (basel_lcr, LCR30, Level 1 assets, 30.40, d.291–293).
+Level 1 được đo ở mức không cao hơn giá trị thị trường hiện tại. Cơ quan giám sát quốc gia vẫn có thể đặt [[haircut]] cho chứng khoán Level 1, dựa trên độ nhạy với rủi ro lãi suất và rủi ro thị trường, rủi ro tín dụng và thanh khoản, và mức haircut repo thông thường (basel_lcr, LCR30, Level 1 assets, 30.40, d.291–293).
 
 Level 1 chỉ gồm năm nhóm (basel_lcr, LCR30, Level 1 assets, 30.41, d.295–305):
 
@@ -28,6 +28,8 @@ Level 1 chỉ gồm năm nhóm (basel_lcr, LCR30, Level 1 assets, 30.41, d.295�
 5. Khi chính phủ có trọng số rủi ro khác 0%: chứng khoán nợ bằng ngoại tệ của chính phủ hoặc ngân hàng trung ương trong nước, tối đa bằng dòng tiền ra ròng căng thẳng của ngân hàng bằng chính ngoại tệ đó, phát sinh từ hoạt động tại nước nơi ngân hàng chịu rủi ro thanh khoản.
 
 Dự trữ tại ngân hàng trung ương ở nhóm 2 gồm tiền gửi qua đêm và tiền gửi có kỳ hạn thuộc một trong hai loại: ngân hàng được rút khi báo trước theo hợp đồng, hoặc khoản tiền gửi là cơ sở để ngân hàng vay lại có kỳ hạn hay qua đêm tự động gia hạn. Tiền gửi có kỳ hạn khác không thuộc kho HQLA; nếu đáo hạn trong 30 ngày, nó được tính là dòng tiền vào trong [[total-expected-cash-inflows|tổng dòng vào dự kiến]]. Cơ quan giám sát thoả thuận với ngân hàng trung ương về mức dự trữ được tính (basel_lcr, LCR30, Level 1 assets, 30.41 chú thích 9–10, d.309–311).
+
+PSE và các tổ chức phát hành khác ở nhóm 3 được phân loại theo chương CRE20 của Basel (basel_lcr, LCR30, Level 1 assets, 30.41 chú thích 11, d.313). Nhóm 3 chỉ nhận trọng số 0% theo CRE20.7; trọng số 0% nhờ tuỳ chọn quốc gia ở CRE20.8 thì xếp theo nhóm 4 hoặc 5 (basel_lcr, LCR30, Level 1 assets, 30.41 chú thích 12, d.315).
 
 Điều kiện "không phải nghĩa vụ của định chế tài chính" loại cả trái phiếu ngân hàng được chính phủ bảo lãnh phát hành trong khủng hoảng tài chính, vì chúng vẫn là nợ của ngân hàng. Ngoại lệ duy nhất là ngân hàng đồng thời là PSE (basel_lcr, LCR30, Level 1 assets, 30.41 chú thích 13, d.317).
 

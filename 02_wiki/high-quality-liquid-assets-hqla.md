@@ -4,14 +4,14 @@ type: concept
 tags: [lcr, basel-iii, liquidity-regulation, hqla]
 sources: [basel_lcr, tt50_2026_sbv]
 status: draft
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 reviewed: 2026-11-14
 reviewed_by: model
 part_of: [liquidity-coverage-ratio-lcr]
 has_part: [level-1-assets, level-2a-assets, level-2b-assets, sharia-compliant-banks-may-count-products-such-as-sukuk-as-alternative-hqla-at-supervisory-discretion]
 governed_by: [level-2-assets-are-capped-at-40-percent-and-level-2b-at-15-percent-of-the-hqla-stock, hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics, hqla-operational-requirements, unencumbered-assets, total-net-cash-outflows, banks-may-use-hqla-and-fall-below-the-lcr-minimum-during-stress, liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr, lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency]
 drives: [mechanics-of-liquidity-crises-and-feedback-loops]
-related: [alternative-liquidity-approaches, liquidity-regulation-and-central-bank-operations-arbitrage, the-hqla-stock-weights-three-asset-levels-by-haircut-under-40-and-15-percent-caps, circular-50-2026-tt-nhnn-prudential-limits-and-ratios, tt50-and-basel-hqla-operational-requirements-overlap-closely-except-for-the-periodic-monetisation-test]
+related: [concentration-risk, alternative-liquidity-approaches, liquidity-regulation-and-central-bank-operations-arbitrage, the-hqla-stock-weights-three-asset-levels-by-haircut-under-40-and-15-percent-caps, circular-50-2026-tt-nhnn-prudential-limits-and-ratios, tt50-and-basel-hqla-operational-requirements-overlap-closely-except-for-the-periodic-monetisation-test]
 ---
 
 Tài sản thanh khoản chất lượng cao (high-quality liquid assets, HQLA) là kho tài sản làm tử số của [[liquidity-coverage-ratio-lcr|LCR]], được định giá trong điều kiện căng thẳng chứ không theo giá thời bình (basel_lcr, LCR20, 20.4, d.96–103) (basel_lcr, LCR30, Introduction, 30.1, d.148).
@@ -24,7 +24,7 @@ Kho HQLA gồm ba cấp: [[level-1-assets|Level 1]], [[level-2a-assets|Level 2A]
 
 Chuẩn mực coi kho HQLA [[unencumbered-assets|không bị ràng buộc (unencumbered)]] là lớp phòng vệ trước khả năng căng thẳng thanh khoản bùng phát. Vì vậy ngoài thời kỳ căng thẳng, kho này ít nhất bằng [[total-net-cash-outflows|tổng dòng tiền ra ròng]] 30 ngày (basel_lcr, LCR30, Introduction, 30.1, d.148). Khi căng thẳng xảy ra, [[banks-may-use-hqla-and-fall-below-the-lcr-minimum-during-stress|ngân hàng được dùng kho HQLA]]; HQLA là tài sản để dùng, không phải để giữ nguyên (basel_lcr, LCR20, 20.5, d.105).
 
-Hai quy tắc giữ cho thành phần của kho ổn định. Kho phải đa dạng trong từng cấp tài sản, trừ nợ chính phủ của nước nhà hoặc nước nơi ngân hàng hoạt động, dự trữ và chứng khoán nợ của ngân hàng trung ương, và tiền mặt; vì không biết trước tài sản nào sẽ gặp cú sốc, ngân hàng có chính sách và hạn mức chống tập trung theo loại tài sản, đợt phát hành, loại tổ chức phát hành và đồng tiền (basel_lcr, LCR30, Diversification of the stock of HQLA, 30.29, d.253). Để tránh hiệu ứng vách, một tài sản mất tư cách HQLA, ví dụ do bị hạ xếp hạng, được ở lại kho thêm 30 ngày lịch, đủ để ngân hàng điều chỉnh kho hoặc thay tài sản (basel_lcr, LCR30, Operational requirements, 30.28, d.247). Với ngân hàng tuân thủ Shari'ah, cơ quan giám sát có một cách xử lý riêng, ở trang [[sharia-compliant-banks-may-count-products-such-as-sukuk-as-alternative-hqla-at-supervisory-discretion]].
+Hai quy tắc giữ cho thành phần của kho ổn định. Kho phải đa dạng trong từng cấp tài sản, trừ nợ chính phủ của nước nhà hoặc nước nơi ngân hàng hoạt động, dự trữ và chứng khoán nợ của ngân hàng trung ương, và tiền mặt. Vì không biết trước tài sản nào trong nhóm sẽ gặp cú sốc, ngân hàng đặt hạn mức chống [[concentration-risk|tập trung]] theo loại tài sản, đợt phát hành, tổ chức phát hành và đồng tiền; hạn mức đồng tiền bám theo cơ cấu dòng tiền ra ròng, như ở trang [[lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency|LCR theo đồng tiền trọng yếu]] (basel_lcr, LCR30, Diversification of the stock of HQLA, 30.29, d.253). Để tránh hiệu ứng vách, một tài sản mất tư cách HQLA, ví dụ do bị hạ xếp hạng, được ở lại kho thêm 30 ngày lịch, đủ để ngân hàng điều chỉnh kho hoặc thay tài sản (basel_lcr, LCR30, Operational requirements, 30.28, d.247). Với ngân hàng tuân thủ Shari'ah, cơ quan giám sát có một cách xử lý riêng, ở trang [[sharia-compliant-banks-may-count-products-such-as-sukuk-as-alternative-hqla-at-supervisory-discretion]].
 
 Ở cấp tập đoàn, một tài sản đủ chuẩn HQLA vẫn có thể không được tính. [[liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr|Phần HQLA dư bị kẹt ở một pháp nhân]] vì hạn chế chuyển thanh khoản bị loại khỏi LCR hợp nhất (basel_lcr, LCR10, Treatment of liquidity transfer restrictions, 10.7, d.54). Cơ cấu đồng tiền của kho HQLA cũng phải gần với nhu cầu hoạt động của ngân hàng, theo quy tắc [[lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency|theo dõi thanh khoản theo từng đồng tiền trọng yếu]] (basel_lcr, LCR10, Currencies, 10.9, d.62).
 

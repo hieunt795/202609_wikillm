@@ -4,7 +4,7 @@ type: concept
 tags: [lcr, basel-iii, liquidity-regulation, hqla, central-bank]
 sources: [basel_lcr]
 status: draft
-last_updated: 2026-10-13
+last_updated: 2026-12-08
 part_of: [level-2b-assets]
 driven_by: [liquidity-regulation-and-central-bank-operations-arbitrage, collateral-constraint-on-central-bank-credit]
 contrasts: [alternative-liquidity-approaches, committed-credit-and-liquidity-facilities, option-1-counts-a-fee-based-committed-central-bank-liquidity-facility-as-hqla]
@@ -25,6 +25,6 @@ RCLF chỉ được tính khi chưa được đưa vào HQLA theo [[alternative-
 
 5. Công bố. Ngân hàng trung ương công bố ý định cấp RCLF và nhóm ngân hàng được cấp. Cơ quan quản lý công bố RCLF có được tính vào HQLA hay không, và thời điểm họ coi là căng thẳng toàn thị trường để nới điều khoản.
 
-Điều kiện phí làm việc giữ RCLF đắt hơn giữ HQLA thật ít nhất 25 điểm cơ bản. Mức chênh này giữ lại động cơ tự bảo hiểm thanh khoản của ngân hàng. Điều kiện thứ ba chặn việc đếm một tài sản hai lần, cùng nguyên tắc với [[unencumbered-assets|yêu cầu không bị ràng buộc]].
+Theo công thức phí, giữ RCLF đắt hơn giữ HQLA thật ít nhất 25 điểm cơ bản. Suy từ quy tắc, nguồn không nói thẳng: mức chênh này giữ lại động cơ tự bảo hiểm thanh khoản của ngân hàng. Điều kiện thứ ba chặn việc đếm một tài sản hai lần, cùng nguyên tắc với [[unencumbered-assets|yêu cầu không bị ràng buộc]].
 
 RCLF đưa cam kết của ngân hàng trung ương vào tử số của LCR một cách có điều kiện. Nó là lời đáp ở cấp chuẩn mực cho khoảng lệch giữa HQLA và tài sản được ngân hàng trung ương chấp nhận, vốn là điểm xuất phát của trang [[liquidity-regulation-and-central-bank-operations-arbitrage]] và của [[collateral-constraint-on-central-bank-credit|ràng buộc tài sản bảo đảm đối với tín dụng ngân hàng trung ương]]. Hạn mức này do ngân hàng trung ương cấp cho ngân hàng; các hạn mức ngân hàng cấp cho khách hàng là dòng ra, ở trang [[committed-credit-and-liquidity-facilities]]. Hạn mức tương ứng ở nước thiếu HQLA là [[option-1-counts-a-fee-based-committed-central-bank-liquidity-facility-as-hqla|Option 1 của LCR31]], cũng đòi hợp đồng không hủy trước hạn, đáo hạn ngoài 30 ngày và phí thu bất kể ngân hàng có rút hay không (basel_lcr, LCR31, General rules governing the use of alternative liquidity approaches, 31.12, d.510).
