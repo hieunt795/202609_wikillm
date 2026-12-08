@@ -2059,3 +2059,82 @@ Tạo: tt50-level-2b-adds-foreign-public-sector-debt-and-requires-every-group-to
 ## [2026-12-08:18-53-33] ingest | basel_lcr LCR30.46 (RCLF)
 Sửa claim: restricted-use-committed-liquidity-facility-rclf (đánh dấu diễn giải về động cơ tự bảo hiểm là suy luận, nguồn không nêu). Nội dung 30.46 đã phủ đủ, dải dòng khớp bản chuẩn hoá.
 Không trang mới, không stub; --graph: không thay đổi vượt ngưỡng. Chunk LCR30 phu 87%.
+
+## [2026-12-08:19-01-53] ingest | basel_lcr LCR31.1–31.3 (Introduction)
+Merge: alternative-liquidity-approaches (thiếu cả L1 lẫn L2, Option 1 theo hợp đồng, tiêu chí 31.20); thêm chú thích 31.17, 31.4 ở the-hqla-stock-weights-….
+Sửa bảng hỏng ở three-principles-… (lỗi định dạng). Không trang mới.
+
+## [2026-12-08:19-03-45] ingest | basel_lcr LCR31.4–31.6 (General rules)
+Merge: usage-of-alternative-liquidity-approaches-… (Option 1 có trả phí, ví dụ 65% so với trần 80%, cách đặt trần theo 31.6). Không trang mới.
+
+## [2026-12-08:19-05-53] ingest | basel_lcr LCR31.7–31.11 (General rules)
+Merge: usage-of-alternative-liquidity-approaches-… (theo dõi tuân thủ 31.7, rà soát định kỳ 31.9, giữ Level 1 tối thiểu 31.11, thêm chú thích 31.17). Không trang mới.
+
+## [2026-12-08:19-07-59] ingest | basel_lcr LCR31.12 (Option 1)
+Merge: option-1-… (bên ký hợp đồng; câu RCLF viết lại theo 30.46, phần cùng logic phí ghi là suy luận).
+Sửa tên mục chú thích 31.12 ở option-1-… (5) và restricted-use-committed-liquidity-facility-rclf (1). Không trang mới.
+
+## [2026-12-08:19-09-22] ingest | basel_lcr LCR31.13–31.14 (Option 2)
+Merge: option-2-… (sửa công thức chú thích 25 thành trung bình + 3 độ lệch chuẩn, điều chỉnh kỳ 30 ngày; thêm điều kiện đồng tiền 31.13). Không trang mới.
+
+## [2026-12-08:19-10-48] ingest | basel_lcr LCR31.15–31.16 (Option 2)
+Merge: option-2-… (cơ quan giám sát chỉ cho ngân hàng kiểm soát được rủi ro ngoại hối dùng Option 2; ngân hàng tự đánh giá khả năng chuyển đổi từng đồng tiền). Không trang mới.
+
+## [2026-12-08:19-31-56] ingest | basel_lcr LCR31.17–31.19 (Option 3)
+Merge: option-3-… (chú thích 27 sửa thành "tìm cách tránh"; giải trình mức haircut; lý do rủi ro giá 31.18; độ sâu thị trường và chú thích 31.19). Không trang mới.
+
+## [2026-12-08:19-34-24] ingest | basel_lcr LCR31.20 (Principles)
+Merge: three-principles-… (tiêu chí 1a–1c đầy đủ, thêm ngân hàng vào nhu cầu cạnh tranh, ví dụ ràng buộc; chi tiết nghĩa vụ 3a–3c); tách câu tiêu chí Nguyên tắc 1. Không trang mới.
+
+## [2026-12-08:19-36-02] ingest | basel_lcr LCR31.21–31.23 (Principles)
+Merge: three-principles-… (31.23 thêm mục đích peer review, tùy số liệu sẵn có); tách câu Nguyên tắc 3 thành 4 câu, chú thích theo dòng d.563–566. Không trang mới.
+
+## [2026-12-08:19-48-40] ingest | basel_lcr LCR31.24–31.26 (Guidance Principle 1)
+Merge: hqla-insufficiency-… (bảng 4 nhóm số liệu 31.26 bổ sung đủ chi tiết; nhóm người nắm giữ khác ghi không bắt buộc). Không trang mới.
+Trang ở khoảng 960 từ; lượt sau cân nhắc tách bảng ràng buộc 31.33–31.37.
+
+## [2026-12-08:19-52-17] ingest | basel_lcr LCR31.27–31.28 (Guidance Principle 1)
+Tạo: hqla-insufficiency-must-stem-from-non-temporary-fiscal-capital-market-or-monetary-constraints (chuyển nguyên phần 31.33–31.37). Merge: hqla-insufficiency-… (ước tính hợp lý 31.27; phương pháp, biểu mẫu, chứng minh phù hợp 31.28).
+--graph: +1 trang, +3 link, 0 link mất. --size phát hiện 3 trang vượt mức sau các lượt hôm nay, chờ duyệt cách sửa.
+
+## [2026-12-08:19-56-16] ingest | basel_lcr LCR31 sửa cỡ trang
+Tạo: jurisdictions-adopting-option-2-must-designate-currencies-and-control-fx-mismatch-by-bank (chuyển nguyên đoạn 31.44 từ option-2-…).
+Tách 2 đoạn ở usage-of-…; dòng người nắm giữ khác ở hqla-insufficiency-… chuyển thành văn xuôi. --size: 0 trang vượt trong các trang sửa hôm nay.
+
+## [2026-12-08:19-58-01] ingest | basel_lcr LCR31.29–31.32 (Guidance Principle 1)
+Tạo: hqla-insufficiency-evidence-covers-supply-market-bank-demand-and-other-holders (chuyển nguyên phần số liệu 31.26). Merge: hqla-insufficiency-… (nội dung bình luận 31.29, cung trung hạn 31.30, repo trong ngày 31.31, yếu tố khác 31.32).
+--graph: +1 trang, +8 link so với HEAD, 0 link mất.
+
+## [2026-12-08:20-01-59] ingest | basel_lcr LCR31.33–31.37 (Guidance Principle 1, ràng buộc)
+Merge: hqla-insufficiency-must-stem-from-… (biện pháp xử lý 31.33; bảng tài khóa, thị trường vốn, currency board đủ chi tiết; chú thích 30; mục đích tỷ lệ 31.35; sửa dòng chú thích 31.34 d.628→d.630). Không trang mới.
+
+## [2026-12-08:20-18-50] ingest | basel_lcr LCR31.38–31.40 (Guidance Principle 2)
+Merge: three-principles-… (khớp LCR31.1–31.19; chứng minh mức dùng tối đa, link usage-of-…), option-1-… (bằng chứng tài chính khác, khủng hoảng ngắn hạn, CRE20). Không trang mới.
+
+## [2026-12-08:20-20-17] ingest | basel_lcr LCR31.41–31.43 (Guidance Principle 2)
+Merge: option-1-… (31.41 tách đoạn, giải trình giới hạn, link usage-of-…; 31.42 mục đích, hủy trước hạn, bên công bố, cơ sở dự báo), jurisdictions-adopting-option-2-… (31.43 mới).
+Chú thích 33–36 không viết: chỉ dẫn ngược về 31.12 đã có trên trang.
+
+## [2026-12-08:20-22-41] ingest | basel_lcr LCR31.44 (Guidance Principle 2, Option 2)
+Merge: jurisdictions-adopting-option-2-… (viết lại thành 5 phần có chú thích riêng; thêm chú thích 37, 39, ngưỡng 25%, đánh giá cả hệ thống, link haircut).
+Chú thích 40 không viết: lặp định nghĩa đồng tiền chính ở chú thích 24.
+
+## [2026-12-08:20-31-00] ingest | basel_lcr LCR31.45–31.47 (Guidance Principle 2, Option 3)
+Tạo: jurisdictions-adopting-option-3-must-show-level-2a-matches-level-1-and-tighten-standards (chuyển phần 31.45–31.47 từ option-3-…). Merge: lý do rủi ro tập trung, tiêu chuẩn cao hơn, minh họa đa dạng hóa, mục đích theo dõi.
+--graph: +1 trang, +15 link so với HEAD, 0 link mất. Chú thích 41 không viết: lặp 31.17.
+
+## [2026-12-08:20-32-08] ingest | basel_lcr LCR31.48–31.50 (Guidance Principle 3)
+Merge: jurisdictions-using-alternative-liquidity-approaches-… (peer review khi cần; hệ thống theo dõi 31.49; yêu cầu khác theo phương án, chi tiết phần 1, 2, 4 của 31.50). Không trang mới.
+Trang sát 1.000 từ; lượt 31.51+ cần tách trước.
+
+## [2026-12-08:20-35-40] ingest | basel_lcr LCR31.51–31.55 (Guidance Principle 3)
+Tạo: alternative-liquidity-approach-supervision-requires-bank-requirements-data-collection-and-enforcement-powers (chuyển 31.49–31.54 từ trang mẹ; bổ sung yêu cầu báo cáo 31.51, mục đích thanh tra Option 2 31.52, công cụ và quyền 31.53 là ví dụ). Merge: jurisdictions-using-… (câu tóm tắt + has_part; 31.55 website, minh bạch, cách giám sát).
+Graph: 2 link mất có chủ ý (trang mẹ -> Option 2, Option 3, chuyển sang trang mới). Còn LCR31.56–31.61.
+
+## [2026-12-08:20-36-53] ingest | basel_lcr LCR31.56 (nội dung công bố)
+Merge: jurisdictions-using-… (bảng công bố: dòng tự đánh giá thêm loại yếu tố và khớp tự đánh giá định kỳ; dòng Option 1 thêm chứng khoán bảo đảm, điều khoản khác; link related sang hqla-insufficiency-evidence-…). Không trang mới.
+Còn LCR31.57–31.61.
+
+## [2026-12-08:20-38-11] ingest | basel_lcr LCR31.57–31.61 (công bố, tự đánh giá)
+Merge: jurisdictions-using-… (31.57 ví dụ cập nhật; 31.59 quy trình đáng tin cậy, công bố truy cập được; 31.61 ngưỡng thay đổi căn bản, sớm nhất có thể, lý do Ủy ban yêu cầu trước hạn; tách đoạn 31.60–31.61). Không trang mới.
+Hết chương LCR31; còn LCR90, LCR99.
