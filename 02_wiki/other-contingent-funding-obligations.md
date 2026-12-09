@@ -17,7 +17,7 @@ Nghĩa vụ tài trợ tiềm tàng khác (other contingent funding obligations)
 
 Một số nghĩa vụ loại này phụ thuộc rõ ràng vào một sự kiện tín dụng hoặc sự kiện khác không phải lúc nào cũng gắn với các sự kiện thanh khoản của kịch bản, nhưng vẫn có thể rút thanh khoản đáng kể lúc căng thẳng (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.69, d.1203). Từng cơ quan giám sát và ngân hàng xét nghĩa vụ nào có thể thành hiện thực theo [[lcr-stress-scenario-combines-idiosyncratic-and-market-wide-shocks-over-30-days|kịch bản căng thẳng]]; mức đưa vào LCR là một giả định hành vi do quốc gia quyết định (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.69, d.1203). Mọi nghĩa vụ tiềm tàng đã nhận diện, theo hợp đồng và ngoài hợp đồng, được báo cáo cùng giả định và điều kiện kích hoạt; khi xác định dòng ra, cơ quan giám sát và ngân hàng ít nhất dùng hành vi lịch sử (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.69, d.1203).
 
-Chuẩn mực liệt kê các sản phẩm và công cụ thuộc nhóm (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.73, d.1220):
+Chuẩn mực liệt kê các sản phẩm và công cụ thuộc nhóm (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.73 khoản 1–5, d.1220–1229):
 1. hạn mức tín dụng và thanh khoản "không cam kết", hủy được vô điều kiện;
 2. bảo lãnh và thư tín dụng không gắn với nghĩa vụ tài trợ thương mại; phần gắn với tài trợ thương mại nằm ở trang [[trade-finance-contingent-obligations-may-receive-a-run-off-of-5-percent-or-less]];
 3. các nghĩa vụ ngoài hợp đồng, ở trang [[non-contractual-contingent-obligations-arise-from-reputational-pressure-to-support-sold-or-sponsored-products]];

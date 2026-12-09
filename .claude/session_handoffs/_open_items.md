@@ -11,7 +11,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `b04-changes-in-operating-assets-and-liabilities-are-period-changes-of-b02-lines` | đổi title (dòng 13, 22 không phải chênh lệch B02) | —
 - Trang tổng B04 | giữ hay bỏ câu "hai mẫu trực tiếp/gián tiếp, wiki chỉ ghi phương pháp trực tiếp"; B04a, B04b giữa niên độ ghi "trực tiếp hoặc gián tiếp" | d.2098, d.2585
 - Hub TT83 | giữ hay chỉ để link câu về bốn báo cáo năm (nằm ngoài bảng merge đã duyệt) | Đ9.K2
-- `downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade` | ⚠️ Conflict cần đối chiếu bản gốc bis.org: ghi "40.51, 40.52 and 40.56" và "…40.55" | `LCR.md` d.978–980 và d.1008–1010
+- `downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade` | ⚠️ Conflict cần đối chiếu bản gốc bis.org: ghi "40.51, 40.52 and 40.56" (40.51 FAQ2) và "…40.55" (40.52 FAQ6) | `LCR_normalized` d.1070–1072 và d.1098–1100
 - `the-hqla-stock-weights-…` | ⚠️ Conflict cần đối chiếu bản gốc bis.org: ngưỡng dưới Level 2B là BBB− ở 30.45, bảng 99.1 ghi "A+ and BBB" | `LCR.md` d.325–332 và d.1352
 - Các trang LCR | giữ hay bỏ câu minh hoạ ngoài nguồn (150/100, repo 7 ngày, chênh phí 25 điểm cơ bản…) | —
 - Ba commit sửa văn phong `8c32c43`, `51d5c3c`, `b8ee3d6` | áp hay không | —
@@ -38,6 +38,9 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - Trang `basel_srp50` (2026-11-29) | `reviewed_by: model` do chính model viết trang; muốn kiểm độc lập thì đọc tay hoặc cho dùng `source-verifier` | `basel/Liquidity/`
 - Trang sửa 2026-12-08 chưa review lại | trang mới `tt50-level-2b-adds-foreign-public-sector-debt-and-requires-every-group-to-be-listed` (tách từ `level-2b-assets`); `level-1-assets`, `level-2a-assets`, `level-2b-assets`, trang trần 40%/15%, `the-sbv-may-apply-…`, `restricted-use-…`, `high-quality-liquid-assets-hqla`, `concentration-risk` có `last_updated` mới hơn `reviewed` | —
 - Trang LCR40 sửa phiên 2026-12-08 tối chưa review lại | 2 trang mới `regulatory-funding-ratios-measure-only-a-slice-…`, `operational-deposit-excess-balances-are-treated-as-non-operational-deposits`; `prime-brokerage` (stub → draft); các trang LCR40 cụm A có `last_updated` 2026-12-08 mới hơn `reviewed`; câu 40.39 trên `deposits-within-cooperative-bank-networks-…` viết theo cách đọc người dùng chốt | `log.md` 2026-12-08
+- Trang LCR40 sửa phiên 2026-12-09 chưa review lại | 21 trang trong `git status` (LCR40.42–40.74), phần lớn chỉ sửa chú thích; 10 trang nâng `last_updated` 2026-12-09 | `log.md` 2026-12-09
+- `downgrade-triggers-require-liquidity-…` | câu "Giả định hạ 3 bậc khớp với một hệ quả của kịch bản căng thẳng LCR" không có chú thích | —
+- `forward-repos-and-unsettled-trades-…`, `securities-lent-or-borrowed-unsecured-…` | lượt 40.74 chỉ kiểm dải dòng chú thích, chưa đọc lại thân bài | `LCR_normalized` d.1239–1273
 - Trang so sánh TT50–SRP50 | kết luận "TT50 không định nghĩa chỉ tiêu, không nêu báo cáo trong ngày" mới đối chiếu khoản 6 Điều 14, chưa rà phần khác của TT50 | TT50 d.493–521
 
 ## C. Ingest
@@ -55,7 +58,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `tata_bank_alm` bản chuẩn hoá | 44 chú thích trên 25 trang rơi vào dòng sửa nội dung (đảo 15 cặp gạch đầu dòng, Δ, 8 công thức); chạy `/review-node`, danh sách trong `Claude outputs/doi-chieu-2026-12-06-tata-bank-alm.md`; d.1551 PDF in "+" nhưng phép tính cần "−"; 6 bảng hỏng (Table 1.1, 2.1, 2.8, 2.34, 2.35, d.2958) chưa dựng lại | báo cáo đối chiếu
 - `imf_macro_accounting` bản chuẩn hoá | chữ giữ lỗi OCR (≥12,7% dòng văn xuôi); bảng xoay 2.9–2.14 (d.1698–1953), Chart 3.1/3.2 hỏng; muốn sạch thì OCR lại thành bản riêng kèm bản đồ dòng | `Claude outputs/doi-chieu-2026-12-06-imf-macro-accounting.md`
 - Nguồn ALM mới chuyển md chưa ingest | BCBS stress testing 201810, FSI Insight 59, LiST 2019, ICAAP 202607, EBA GL 2022/14, SRP31, SRP98, FTP FSI 10, intraday 201304/ECB 2024, MBI 201401, LCR/NSFR FAQ, 2023 turmoil, NMD review; lỗi PDF ghi trong từng `Claude outputs/doi-chieu-2026-12-06-*.md` | —
-- `basel_lcr` ingest lại theo file `_normalized` | LCR10–LCR31 và LCR40.1–40.41 đã làm lại từng đoạn (2026-12-08); tiếp theo LCR40.42 (d.983+) đến hết LCR40, rồi LCR90, LCR99; 5 trang dẫn 99.1 bằng d.1337–1421 cũ (rơi vào chunk LCR40 cụm B) cần sửa trước khi nạp LCR99, xem `_inbox.md` 2026-12-08; `vietnam-lcr-minimum-for-vnd-phases-in-…` xem lại khi nạp LCR90 | `--coverage basel_lcr`
+- `basel_lcr` ingest lại theo file `_normalized` | LCR10–LCR31 và LCR40.1–40.74 (hết cụm A) đã làm lại từng đoạn (2026-12-08, 2026-12-09); tiếp theo LCR40.75 (d.1275, cụm B cash inflows) đến hết LCR40, rồi LCR90, LCR99; 5 trang dẫn 99.1 bằng d.1337–1421 cũ (rơi vào chunk LCR40 cụm B) cần sửa trước khi nạp LCR99, xem `_inbox.md` 2026-12-08; `vietnam-lcr-minimum-for-vnd-phases-in-…` xem lại khi nạp LCR90 | `--coverage basel_lcr`
 - Stub chờ nguồn | `foreign-currency-position` (cách xác định trạng thái ngoại tệ, vàng; TT14 Phụ lục IV mục IV.2 d.3759–3773), `capital-adequacy-ratio-car` (chờ TT14), `large-value-payment-system-lvps`, `deposit-insurance` (chờ `cargill_central_bank_policy`), `loan-to-deposit-ratio-ldr` (chờ Đ12 TT50); khoảng 37 stub | —
 
 ## D. Lint và hook

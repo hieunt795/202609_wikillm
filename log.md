@@ -2198,3 +2198,48 @@ Merge: deposits-within-cooperative-bank-networks-… (câu cuối 40.39 viết t
 ## [2026-12-08:22-08-18] ingest | basel_lcr LCR40.40–40.41 (bổ sung)
 Merge: non-financial-corporate-and-sovereign-… (đối chiếu chú thích 43 bán lẻ + suy luận: bảo hiểm một phần giữ 40% cả khoản); backlink related từ deposit-insurance, public-sector-entity-pse, multilateral-development-bank-mdb; stable-retail-… đổi nhãn chú thích 43.
 --graph: +39/−7 link so HEAD (7 link mất có chủ ý); non-financial-corporate-and-sovereign-… vào hạng 148. Còn LCR40 từ 40.42 (d.983+).
+
+## [2026-12-09:19-19-10] ingest | basel_lcr LCR40.42–40.44
+Merge: funding-from-financial-institutions-and-other-legal-entities-runs-off-at-100-percent (40.44 đầy đủ, ghi dẫn chiếu LCR40.87 theo nguồn kèm câu nêu 40.88), prime-brokerage (thêm 40.44); backlink từ maturing-securities-outside-the-hqla-stock-…
+Không trang mới, không stub; --graph: +3 link, không thay đổi vượt ngưỡng.
+Cụm A còn lại: LCR40.45 trở đi (secured funding run-off).
+
+## [2026-12-09:19-21-37] ingest | basel_lcr LCR40.45–40.48
+Merge: secured-funding-run-off-rates-… (sửa chú thích bảng d.917→d.1034–1041, thêm liên hệ LCR30.16), the-lcr-scenario-assumes-only-…-rolls-over (đủ FAQ2, bỏ ghi chú bản cũ bị cắt); chú thích 55/56 ghi rõ ở customer-short-positions-…; backlink từ unencumbered-assets
+Không trang mới, không stub; --graph: +5 link, không thay đổi vượt ngưỡng.
+Cụm A còn lại: LCR40.49 trở đi (Cash outflows – Additional requirements).
+
+## [2026-12-09:19-28-27] ingest | basel_lcr LCR40.49–40.51
+Merge: downgrade-triggers-require-liquidity-… (thêm vế Level 1 tách biệt ở CCP theo 40.52 từ 40.51 FAQ1); net-derivative-cash-outflows-… ghi rõ chú thích 57
+Không trang mới, không stub, không link mới; ⚠️ Conflict 40.55/40.56 giữ nguyên chờ người xử lý.
+Cụm A còn lại: LCR40.52 trở đi.
+
+## [2026-12-09:19-35-54] ingest | basel_lcr LCR40.52–40.55
+Merge: non-level-1-collateral-posted-for-derivatives-… (câu cấm bù trừ khác của 40.52, phạm vi theo FAQ6, CRE20), excess-uncalled-and-substitutable-collateral-… (FAQ phạm vi trùng ở 40.53/40.54/40.55, vế Level 1 ở CCP)
+Không trang mới, không stub; +1 link (→ secured-funding, contrasts); --graph không thay đổi vượt ngưỡng.
+Cụm A còn lại: LCR40.56 trở đi.
+
+## [2026-12-09:19-41-44] ingest | basel_lcr LCR40.56–40.58
+Merge: maturing-own-issued-abs-and-covered-bonds-… (dòng vào phần dư theo 40.93, chú thích 58), structured-financing-facilities-require-look-through-… (chú thích bảng 2 d.1148→d.1151–1154, câu 2 chú thích 59, CRE40.21); backlink từ total-expected-cash-inflows
+Không trang mới, không stub; +2 link; --graph không thay đổi vượt ngưỡng.
+Cụm A còn lại: LCR40.59 trở đi (committed facilities).
+
+## [2026-12-09:19-48-42] ingest | basel_lcr LCR40.59–40.61
+Sửa chú thích: committed-credit-and-liquidity-facilities (40.59 d.1161 + 40.64 chú thích 60 d.1191, thay d.1072, d.1161–1193); undrawn-facilities-are-netted-… ghi rõ đoạn 40.4
+Không trang mới, không stub, không link mới; coverage cụm A 94%→92% do bỏ dải rộng, sẽ phủ lại ở 40.62–40.64.
+Cụm A còn lại: LCR40.62 trở đi.
+
+## [2026-12-09:19-50-58] ingest | basel_lcr LCR40.62–40.64
+Merge: committed-facility-drawdown-rates-rise-… (chú thích bảng d.1181→d.1181–1189, chú thích 61 dẫn cả 40.57 và 40.58, FAQ1 theo 40.64 khoản 7); backlink từ maturing-own-issued-abs-and-covered-bonds-…
+Không trang mới, không stub; +2 link; coverage cụm A về lại 94%; --graph không thay đổi vượt ngưỡng.
+Cụm A còn lại: LCR40.65 trở đi.
+
+## [2026-12-09:19-56-36] ingest | basel_lcr LCR40.65–40.67
+Đối chiếu: contractual-lending-obligations-count-as-outflows-… (40.65–40.66) và other-contingent-funding-obligations (40.67) đã đủ, chú thích đúng dòng; không sửa trang
+Không trang mới, không stub, không link mới.
+Cụm A còn lại: LCR40.68 trở đi (nghĩa vụ tiềm tàng, d.1201–1273).
+
+## [2026-12-09:19-57-32] ingest | basel_lcr LCR40.68–40.74
+Sửa chú thích danh sách theo khoản: other-contingent-funding-obligations (40.73 d.1220–1229), non-contractual-contingent-obligations-… (khoản 3 d.1224–1227), trade-finance-contingent-obligations-… (40.71 d.1213–1216, 40.73 khoản 2 d.1223), customer-shorts-covered-by-other-customers-… (khoản 5 d.1229)
+Không trang mới, không stub, không link mới; không đổi claim.
+Cụm A (d.772–1274) đã đối chiếu xong với bản chuẩn hoá; kế tiếp cụm B (LCR40.75 trở đi).

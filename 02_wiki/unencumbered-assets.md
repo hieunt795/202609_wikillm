@@ -9,7 +9,7 @@ part_of: [hqla-operational-requirements]
 governs: [high-quality-liquid-assets-hqla]
 contrasts: [asset-encumbrance-and-subordination-of-unsecured-creditors]
 analogous: [collateral-rehypothecation-chains-amplify-cascading-settlement-delays-across-counterparties]
-related: [total-expected-cash-outflows, available-unencumbered-assets-metric]
+related: [total-expected-cash-outflows, available-unencumbered-assets-metric, secured-funding-run-off-rates-mirror-the-lcr-haircut-of-the-pledged-collateral]
 ---
 
 Tài sản không bị ràng buộc (unencumbered assets) là tài sản không chịu hạn chế pháp lý, quy định, hợp đồng hay hạn chế nào khác đối với khả năng ngân hàng thanh lý, bán, chuyển nhượng hoặc chuyển giao nó (basel_lcr, LCR30, Operational requirements, 30.16, d.207).
@@ -22,7 +22,7 @@ Chuẩn mực nêu các trường hợp ở vùng ranh giới:
 
 2. Tài sản đủ chuẩn đã đặt trước, ký gửi hoặc cầm cố tại ngân hàng trung ương hay tổ chức công (PSE) nhưng chưa dùng để vay thì được tính (basel_lcr, LCR30, Operational requirements, 30.16, d.207).
 
-3. Khi nhiều loại tài sản nằm chung một rổ bảo đảm và không gán chứng khoán cụ thể cho giao dịch nào, ngân hàng được giả định tài sản bị ràng buộc theo thứ tự giá trị thanh khoản tăng dần: tài sản không đủ chuẩn HQLA trước, rồi Level 2B, Level 2A, cuối cùng là Level 1. Giả định này vẫn phải tuân theo yêu cầu của ngân hàng trung ương hoặc PSE, chẳng hạn về mức tập trung hay đa dạng hoá (basel_lcr, LCR30, Operational requirements, 30.16 chú thích 5, d.209).
+3. Khi nhiều loại tài sản nằm chung một rổ bảo đảm và không gán chứng khoán cụ thể cho giao dịch nào, ngân hàng được giả định tài sản bị ràng buộc theo thứ tự giá trị thanh khoản tăng dần: tài sản không đủ chuẩn HQLA trước, rồi Level 2B, Level 2A, cuối cùng là Level 1; dòng ra LCR dùng cùng thứ tự gán cho giao dịch tài trợ có bảo đảm, ở trang [[secured-funding-run-off-rates-mirror-the-lcr-haircut-of-the-pledged-collateral]]. Giả định này vẫn phải tuân theo yêu cầu của ngân hàng trung ương hoặc PSE, chẳng hạn về mức tập trung hay đa dạng hoá (basel_lcr, LCR30, Operational requirements, 30.16 chú thích 5, d.209).
 
 4. Tài sản đủ chuẩn nằm trong một rổ bảo đảm nhận về được tính, sau haircut tương ứng, trong phạm vi bán riêng được (basel_lcr, LCR30, Operational requirements, 30.16 FAQ1, d.211–213). Phần tài sản đủ chuẩn đã nộp vào rổ bảo đảm ở đối tác bù trừ trung tâm mà cuối ngày chưa dùng cũng được tính sau haircut; không xác định được tài sản nào chưa dùng thì áp thứ tự giả định ở trường hợp 3. Tài sản trong rổ dùng để bảo đảm giao dịch phái sinh thì không được coi là sẵn có (basel_lcr, LCR30, Operational requirements, 30.16 FAQ2, d.215–217).
 
