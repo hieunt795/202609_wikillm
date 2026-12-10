@@ -1,0 +1,18 @@
+---
+title: market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress
+type: concept
+tags: [bcbs, liquidity-risk-management, funding-strategy, market-access]
+sources: [bcbs144]
+status: draft
+last_updated: 2026-12-10
+part_of: [funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity]
+drives: [contingency-funding-plan]
+---
+
+Principle 7 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] coi việc duy trì khả năng tiếp cận thị trường là thành phần thiết yếu của đa dạng hóa nguồn vốn, vì nó quyết định cả khả năng huy động vốn mới lẫn khả năng bán tài sản (bcbs144, Principle 7, Managing market access, đoạn 68, d.331–333). Ban điều hành bảo đảm khả năng này được nhân sự phù hợp quản lý, theo dõi và thử chủ động (bcbs144, Principle 7, Managing market access, đoạn 68, d.333). Quản lý tiếp cận thị trường có thể gồm phát triển thị trường bán tài sản hoặc củng cố thỏa thuận vay có và không có bảo đảm. Ngân hàng duy trì hiện diện tích cực trên các thị trường liên quan, với đầu tư liên tục vào hạ tầng, quy trình và thu thập thông tin (bcbs144, Principle 7, Managing market access, đoạn 69, d.335). Đây là một phần của [[funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity|chiến lược huy động theo Principle 7]].
+
+Ngân hàng không giả định tiếp cận kịp thời được thị trường mà nó chưa có hệ thống và hồ sơ, chưa dùng định kỳ, hoặc chưa xác nhận có đối tác sẵn lòng (bcbs144, Principle 7, Managing market access, đoạn 69, d.335). Điều khoản cho phép bán khoản vay trong hồ sơ cho vay và việc dùng đều đặn một số thị trường bán tài sản giúp ngân hàng bán được tài sản cho nhiều đối tác khi căng thẳng (bcbs144, Principle 7, Managing market access, đoạn 69, d.335). Ngân hàng nắm đủ khung pháp lý của việc bán tài sản và bảo đảm hồ sơ chắc chắn về pháp lý (bcbs144, Principle 7, Managing market access, đoạn 69, d.335).
+
+Thị trường vốn vốn ổn định có thể bị gián đoạn nặng khi căng thẳng (bcbs144, Principle 7, Managing market access, đoạn 70, d.337). Ngân hàng xét tác động của gián đoạn thị trường và rủi ro gắn với tên mình (name risk) lên dòng tiền và khả năng tiếp cận thị trường vốn ngắn, dài hạn. Khi căng thẳng, một phần tài sản có thể không bán hoặc không cầm cố được ở giá hợp lý (bcbs144, Principle 7, Managing market access, đoạn 70, d.337). Ngân hàng xây quan hệ chặt với nhà đầu tư hiện tại và tiềm năng, kể cả trên thị trường qua môi giới, và với ngân hàng trung ương khi phù hợp (bcbs144, Principle 7, Managing market access, đoạn 71, d.339). Quan hệ này cho ngân hàng hiểu hành vi của nhà cung cấp vốn khi có cú sốc và là một tuyến phòng thủ; tần suất liên lạc và tần suất dùng nguồn vốn là hai chỉ báo độ bền quan hệ (bcbs144, Principle 7, Managing market access, đoạn 71, d.339).
+
+Principle 7 đồng thời yêu cầu nhìn thận trọng về độ bền của quan hệ khi căng thẳng (bcbs144, Principle 7, Managing market access, đoạn 72, d.341). Tổ chức cấp vốn đều đặn lúc bình thường có thể dừng khi căng thẳng lan rộng, vì chính họ không chắc về nhu cầu thanh khoản của mình. Stress test và [[contingency-funding-plan|kế hoạch tài trợ dự phòng]] tính tới hiệu ứng bậc hai này và khả năng nguồn vốn cạn, thị trường đóng (bcbs144, Principle 7, Managing market access, đoạn 72, d.341). Khi đối tác nghi ngờ khả năng trả nợ của ngân hàng, mức sẵn lòng cấp vốn giảm mạnh; chất lượng và độ dày của vốn tự có giúp giữ quan hệ cấp vốn (bcbs144, Principle 7, Managing market access, đoạn 73, d.345). Vì vậy stress test và kế hoạch dự phòng xét tác động của lỗ và vốn giảm lên khả năng giữ quan hệ cấp vốn (bcbs144, Principle 7, Managing market access, đoạn 73, d.345).

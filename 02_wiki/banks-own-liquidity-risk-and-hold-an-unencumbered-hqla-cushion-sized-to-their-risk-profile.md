@@ -1,0 +1,20 @@
+---
+title: banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile
+type: concept
+tags: [bcbs, liquidity-risk-management, hqla, liquidity-regulation, supervision]
+sources: [bcbs144]
+status: draft
+last_updated: 2026-12-10
+part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
+governs: [liquidity-risk]
+analogous: [liquidity-risk-controls-and-hqla-size-are-insulated-from-competitive-and-earnings-pressure-in-stress]
+related: [the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds, high-quality-liquid-assets-hqla, liquidity-supervision-compensates-for-weaker-bank-incentives-under-central-bank-support-and-deposit-insurance, hqla-size-must-cover-stress-net-outflows-and-the-lcr-minimum]
+---
+
+Principle 1 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] đặt trách nhiệm quản lý [[liquidity-risk|rủi ro thanh khoản]] lên chính ngân hàng. Ngân hàng lập một khung quản lý rủi ro thanh khoản đủ vững để luôn giữ đủ thanh khoản, gồm một cushion [[high-quality-liquid-assets-hqla|tài sản thanh khoản chất lượng cao]] không bị cầm cố, đủ chịu nhiều loại sự kiện căng thẳng, kể cả khi mất hoặc suy giảm cả nguồn vốn không có bảo đảm lẫn có bảo đảm (bcbs144, Principle 1, Fundamental principle for the management and supervision of liquidity risk, d.95–99). BCBS tách nguyên tắc này thành nhóm nền tảng riêng, đứng trước 16 nguyên tắc còn lại về quản trị, đo lường và quản lý, công bố thông tin và vai trò cơ quan giám sát (bcbs144, Summary, Principles for the management and supervision of liquidity risk, d.43–93).
+
+Khung quản lý rủi ro thanh khoản gắn vào quy trình quản lý rủi ro của toàn ngân hàng, không đứng riêng (bcbs144, Principle 1, đoạn 8, d.101). Mục tiêu chính của khung là bảo đảm với độ tin cậy cao rằng ngân hàng vừa trả được nghĩa vụ thanh khoản hằng ngày, vừa vượt qua một giai đoạn căng thẳng làm ảnh hưởng cả nguồn vốn có và không có bảo đảm, dù căng thẳng xuất phát từ riêng ngân hàng hay từ toàn thị trường (bcbs144, Principle 1, đoạn 8, d.101). Ngoài quản trị và thực hành quản lý, ngân hàng giữ một cushion gồm tài sản dễ bán trên thị trường để sống qua giai đoạn đó (bcbs144, Principle 1, đoạn 8, d.101).
+
+Principle 1 không đặt một quy mô cố định cho cushion; cách xác định quy mô và thành phần nằm ở [[the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds|Principle 12 trong Sound Principles]]. Ngân hàng phải chứng minh cushion tương xứng với bốn yếu tố: độ phức tạp của hoạt động nội bảng và ngoại bảng, thanh khoản của tài sản và nợ phải trả, mức chênh lệch kỳ hạn nguồn vốn, và độ đa dạng của mảng kinh doanh cùng chiến lược huy động (bcbs144, Principle 1, đoạn 8, d.101). Giả định về khả năng bán tài sản và tiếp cận vốn trong giai đoạn căng thẳng phải thận trọng ở mức phù hợp (bcbs144, Principle 1, đoạn 8, d.101). Áp lực cạnh tranh không được làm suy yếu tính toàn vẹn của việc quản lý rủi ro thanh khoản, các chức năng kiểm soát, hệ thống hạn mức và cushion (bcbs144, Principle 1, đoạn 8, d.101). TT50 chép gần như nguyên ý câu này vào Điều 14 khoản 2, ghi ở trang [[liquidity-risk-controls-and-hqla-size-are-insulated-from-competitive-and-earnings-pressure-in-stress]]. Yêu cầu định lượng của TT50 cho cùng kho tài sản này nằm ở trang [[hqla-size-must-cover-stress-net-outflows-and-the-lcr-minimum]].
+
+Vế thứ hai của Principle 1 trong Sound Principles dành cho cơ quan giám sát. Cơ quan giám sát đánh giá mức đầy đủ của cả khung quản lý rủi ro thanh khoản lẫn trạng thái thanh khoản của ngân hàng, và hành động kịp thời khi ngân hàng thiếu ở một trong hai mặt, để bảo vệ người gửi tiền và hạn chế thiệt hại cho hệ thống tài chính (bcbs144, Principle 1, Fundamental principle for the management and supervision of liquidity risk, d.99). Lý do BCBS giao vai trò này cho cơ quan giám sát được ghi ở trang [[liquidity-supervision-compensates-for-weaker-bank-incentives-under-central-bank-support-and-deposit-insurance]].

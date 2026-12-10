@@ -584,7 +584,7 @@
 - [[macroprudential-regulation-bridges-financial-stability-and-macroeconomic-policy-despite-informational-limits]] — quy định an toàn vĩ mô: hợp nhất ổn định tài chính và chính sách vĩ mô; 4 thách thức và giới hạn nhận diện bong bóng tài sản
 - [[non-performing-loans]] — nợ xấu: các khoản tín dụng quá hạn hoặc có nguy cơ cao không thu hồi được đầy đủ
 - [[financial-intermediation]] — trung gian tài chính: quá trình định chế tài chính kết nối đơn vị thặng dư và thâm hụt qua chuyển đổi kỳ hạn và rủi ro
-- [[deposit-insurance]] — bảo hiểm tiền gửi: cam kết bảo vệ người gửi tiền, cấu phần cốt lõi của mạng lưới an toàn ngăn ngừa bank run
+- [[deposit-insurance]] — bảo hiểm tiền gửi: FDIC, hạn mức 250.000 USD, rủi ro đạo đức; bốn tiêu chí cơ chế hiệu quả của LCR và ba tiêu chí cho mức 3%
 - [[adverse-selection]] — lựa chọn đối nghịch: thất bại thị trường do bất đối xứng thông tin tiền giao dịch thu hút đối tác rủi ro cao
 - [[asset-bubble]] — bong bóng tài sản: hiện tượng giá tài sản tăng vọt phi lý vượt xa giá trị cơ bản nội tại do đầu cơ và tiền rẻ
 - [[asymmetric-information]] — bất cân xứng thông tin: tình trạng chênh lệch thông tin giữa các bên sinh ra lựa chọn đối nghịch và rủi ro đạo đức
@@ -717,7 +717,7 @@
 - [[lagged-compounded-overnight-rates-lack-term-risk-premia-and-delay-policy-transmission]] — lãi suất qua đêm dồn lãi có độ trễ thiếu phần bù rủi ro kỳ hạn và gây trễ hạn truyền dẫn chính sách tiền tệ
 - [[futures-convexity-adjustment-arises-from-daily-variation-margining-cash-flows]] — khoản điều chỉnh lồi của hợp đồng tương lai phát sinh từ luồng tiền ký quỹ biến đổi (VM) hàng ngày
 - [[general-collateral-and-specials-repo-separate-cash-driven-from-collateral-driven-financing]] — phân định giữa repo tài sản chung GC (định hướng tiền mặt) và repo specials (định hướng chứng khoán)
-- [[haircut]] — haircut: tỷ lệ khấu trừ trên giá trị thị trường của tài sản bảo đảm
+- [[haircut]] — haircut: phần giá trị tài sản bảo đảm bị loại khi tính số tiền vay được; trong repo, khung tài sản bảo đảm của NHTW và HQLA của LCR
 - [[repo-haircuts-manage-liquidation-volatility-but-generate-asymmetric-wrong-way-risk]] — tỷ lệ khấu trừ haircut quản trị biến động thanh lý nhưng tạo rủi ro sai chiều bất đối xứng cho bên cung cấp tài sản
 - [[collateral-rehypothecation-chains-amplify-cascading-settlement-delays-across-counterparties]] — chuỗi tái thế chấp tài sản bảo đảm khuếch đại tình trạng chậm trễ thanh toán dây chuyền giữa các đối tác
 - [[tri-party-repo-centralizes-collateral-administration-and-economizes-on-cash-transfers]] — repo ba bên tập trung hóa quản trị tài sản bảo đảm và tiết giảm chi phí luân chuyển tiền mặt
@@ -932,7 +932,39 @@
 - [[consolidated-lcr-applies-home-parameters-except-host-rules-for-retail-and-small-business-deposits]] — tham số nước nhà, trừ tiền gửi bán lẻ và doanh nghiệp nhỏ theo nước sở tại; 3 trường hợp quay lại nước nhà
 - [[liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr]] — HQLA dư không chuyển được bị loại khỏi LCR hợp nhất
 - [[lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency]] — LCR báo cáo một đồng tiền, nhu cầu theo dõi theo từng đồng tiền trọng yếu
-- [[principles-for-sound-liquidity-risk-management-and-supervision]] — Sound Principles (bcbs144): các nguyên tắc mà LCR và SRP50 dẫn chiếu
+- [[principles-for-sound-liquidity-risk-management-and-supervision]] — Sound Principles (bcbs144): 17 nguyên tắc chia năm nhóm, được LCR và SRP50 dẫn chiếu
+- [[banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile]] — Nguyên tắc 1 bcbs144: ngân hàng tự chịu trách nhiệm, giữ cushion HQLA tương xứng bốn yếu tố rủi ro; giám sát đánh giá khung và trạng thái
+- [[liquidity-supervision-compensates-for-weaker-bank-incentives-under-central-bank-support-and-deposit-insurance]] — vì sao BCBS giao cơ quan giám sát vai trò thanh khoản: ngân hàng đủ vốn vẫn có thể thiếu thanh khoản, rủi ro hiếm, kỳ vọng hỗ trợ của NHTW và bảo hiểm tiền gửi
+- [[liquidity-risk-tolerance]] — Principle 2 trong Sound Principles: HĐQT đặt mức rủi ro thanh khoản chấp nhận, theo chiến lược và khẩu vị rủi ro chung
+- [[senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually]] — Principle 3 trong Sound Principles: năm mảng chính sách của chiến lược thanh khoản, vai trò ban điều hành và HĐQT
+- [[independent-liquidity-control-functions-can-challenge-business-line-assumptions]] — Principle 3 trong Sound Principles: kiểm soát độc lập, kiểm toán nội bộ, escalation khi vượt hạn mức
+- [[the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs]] — Principle 3 trong Sound Principles: sáu dấu hiệu thanh khoản phải báo ngay cho HĐQT
+- [[liquidity-costs-benefits-and-risks-are-charged-to-business-lines-through-internal-pricing]] — Principle 4 trong Sound Principles: gán chi phí thanh khoản vào định giá nội bộ, đo hiệu quả, duyệt sản phẩm mới
+- [[liquidity-risk-identification-covers-embedded-options-market-liquidity-and-other-risk-types]] — Principle 5: nhận diện rủi ro thanh khoản ở mọi pháp nhân, embedded option, tương tác funding và market liquidity, illiquidity spiral
+- [[liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]] — Principle 5: đo dòng tiền theo kỳ hạn trong ngày đến trên 1 năm, bốn nhóm vị thế, liquidity gap, giả định có văn bản
+- [[funding-stickiness-is-assessed-for-wholesale-providers-and-retail-deposits]] — Principle 5: độ bám của vốn bán buôn và tiền gửi bán lẻ, vốn có bảo đảm qua đêm không mặc định gia hạn
+- [[off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]] — Principle 5: cam kết ngoại bảng, sự kiện kích hoạt, bảo lãnh tạo cầu thanh khoản tiềm tàng
+- [[a-bank-counts-spv-liquidity-draws-but-never-spv-surplus-liquidity]] — Principle 5: tính phần SPV rút thanh khoản, không tính thanh khoản dư của SPV
+- [[foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility]] — Principle 5–7: chênh lệch thanh khoản ngoại tệ theo bốn yếu tố, rủi ro thị trường swap đóng
+- [[liquidity-limits-cap-cumulative-cash-flow-mismatches-and-keep-stressed-liquidity-above-needs]] — Principle 5: hạn mức gap dòng tiền lũy kế, thanh khoản sẵn có vượt nhu cầu khi căng thẳng
+- [[liquidity-early-warning-indicators]] — Principle 5: 18 chỉ báo cảnh báo sớm thanh khoản và chỉ báo điều khoản kích hoạt
+- [[liquidity-management-information-systems-report-positions-by-currency-entity-and-horizon]] — Principle 5: MIS thanh khoản theo đồng tiền, pháp nhân, kỳ hạn; tiêu chí và tần suất báo cáo
+- [[intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion]] — Principle 6: quản lý thanh khoản giữa các pháp nhân, hạn mức nội tập đoàn, lây lan danh tiếng
+- [[funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity]] — Principle 7: đa dạng hóa nguồn và kỳ hạn vốn, tám nguồn vốn thay thế, rủi ro chứng khoán hóa
+- [[market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress]] — Principle 7: duy trì và thử khả năng tiếp cận thị trường, quan hệ nhà cấp vốn khi căng thẳng
+- [[intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8]] — Principle 8: hai mục tiêu và sáu yếu tố vận hành của quản lý thanh khoản trong ngày
+- [[liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]] — Principle 10: stress test kịch bản ngắn hạn và kéo dài, riêng và toàn thị trường, nhiều đồng tiền và hệ thống
+- [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas]] — Principle 10: 17 giả định stress test thận trọng, phân tích độ nhạy
+- [[liquidity-stress-test-results-feed-limits-strategy-and-the-contingency-funding-plan]] — Principle 10: kết quả stress test đi vào chiến lược, hạn mức nội bộ và CFP
+- [[contingency-funding-plans-assign-crisis-roles-escalation-paths-and-communication-plans]] — Principle 11: CFP phân vai, crisis team, escalation và kế hoạch truyền thông
+- [[contingency-funding-plan-design-accounts-for-asset-sale-limits-central-bank-lending-intraday-payments-and-transfer-constraints]] — Principle 11: thiết kế CFP theo bốn yếu tố, vay NHTW, thanh toán thiết yếu trong ngày, chuyển vốn
+- [[contingency-funding-plans-are-tested-regularly-approved-annually-and-aligned-with-business-continuity]] — Principle 11: thử CFP định kỳ, HĐQT duyệt hằng năm, gắn với kế hoạch liên tục kinh doanh
+- [[the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds]] — Principle 12: quy mô cushion theo nhu cầu khi căng thẳng, lõi tiền mặt và trái phiếu chính phủ, năm đặc điểm dễ bán
+- [[liquidity-disclosure-covers-management-structure-quantitative-position-and-qualitative-practices]] — Principle 13: công bố cơ cấu quản lý thanh khoản, số liệu định lượng (cushion, gap, tỷ lệ) và 11 ví dụ định tính
+- [[supervisors-regularly-assess-a-banks-liquidity-framework-and-position-with-scrutiny-scaled-to-systemic-importance]] — Principle 14: cơ quan giám sát đánh giá định kỳ khung và trạng thái thanh khoản, soi kỹ ngân hàng quan trọng hệ thống, chú ý stress test, CFP, thanh khoản trong ngày
+- [[supervisors-monitor-liquidity-through-internal-prudential-and-market-information-with-standardised-reporting]] — Principle 15: theo dõi qua báo cáo nội bộ, báo cáo an toàn, thông tin thị trường; hệ thống cảnh báo sớm và báo cáo chuẩn hoá
+- [[supervisors-require-proportionate-remedial-action-with-a-timetable-and-escalation-for-liquidity-deficiencies]] — Principle 16: năm phản ứng khắc phục tương xứng với rủi ro, có lịch thực hiện và thủ tục leo thang
+- [[supervisors-share-liquidity-information-with-central-banks-and-home-host-authorities-more-intensively-in-stress]] — Principle 17: trao đổi với ngân hàng trung ương và cơ quan giám sát nước nhà, nước sở tại; tám sự kiện cần tăng liên lạc; bảo mật và MoU
 - [[basel-liquidity-monitoring-metrics]] — SRP50: sáu nhóm chỉ tiêu giám sát thanh khoản, vai trò và trách nhiệm báo cáo
 - [[contractual-maturity-mismatch-profile]] — chênh lệch kỳ hạn theo hợp đồng: dải kỳ hạn và bốn giả định dòng tiền
 - [[contractual-maturity-data-exclude-behaviour-so-banks-run-their-own-going-concern-mismatch-analysis]] — số hợp đồng không có hành vi, ngân hàng tự phân tích và giải trình cách lấp khoảng thiếu
@@ -958,7 +990,7 @@
 - [[intraday-liquidity-stress-scenarios]] — bốn kịch bản căng thẳng trong ngày và chỉ tiêu cần xét
 - [[combining-intraday-monitoring-tools-reveals-a-banks-resilience-to-intraday-liquidity-shocks]] — năm cách ghép chỉ tiêu để đánh giá sức chịu đựng
 - [[large-value-payment-system-lvps]] — stub: hệ thống thanh toán giá trị lớn, RTGS
-- [[run-off-rate]] — stub: tỷ lệ run-off, phần của một khoản nợ mà LCR giả định bị rút trong 30 ngày căng thẳng
+- [[run-off-rate]] — tỷ lệ run-off và drawdown của LCR: hài hòa và quyền quốc gia, mức sàn tiền gửi bán lẻ, gắn với haircut; TT50 gọi là hệ số rút tiền
 - [[correspondent-banking]] — ngân hàng đại lý: giữ tiền gửi để quyết toán; khoản trả nội bộ hóa và thanh khoản trong ngày
 - [[prime-brokerage]] — gói dịch vụ bù trừ, lưu ký, tài trợ, cho vay chứng khoán, giới thiệu vốn cho quỹ phòng hộ; tiền gửi từ đây không là tiền gửi vận hành trong LCR
 - [[public-sector-entity-pse]] — stub: tổ chức khu vực công ngoài chính phủ trung ương và ngân hàng trung ương

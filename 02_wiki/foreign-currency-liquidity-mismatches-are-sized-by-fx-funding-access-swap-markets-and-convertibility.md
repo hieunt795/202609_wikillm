@@ -1,0 +1,17 @@
+---
+title: foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility
+type: concept
+tags: [bcbs, liquidity-risk-management, foreign-currency, fx-swap]
+sources: [bcbs144]
+status: draft
+last_updated: 2026-12-10
+part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]
+analogous: [lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency]
+related: [central-bank-fx-swap-lines-and-cross-border-liquidity]
+---
+
+Principle 5 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng đánh giá tổng nhu cầu thanh khoản ngoại tệ và xác định mức chênh lệch đồng tiền chấp nhận được (bcbs144, Principle 5, c. Currencies in which a bank is active, đoạn 43, d.230–232). Ngân hàng phân tích riêng chiến lược cho từng đồng tiền có hoạt động đáng kể, tính tới ràng buộc khi căng thẳng (bcbs144, Principle 5, c. Currencies in which a bank is active, đoạn 43, d.232). Quy mô chênh lệch ngoại tệ xét bốn yếu tố (bcbs144, Principle 5, c. Currencies in which a bank is active, đoạn 43, d.232). Đó là khả năng huy động trên thị trường ngoại tệ, hạn mức dự phòng ngoại tệ có thể có ở thị trường trong nước, và khả năng chuyển thanh khoản dư giữa các đồng tiền, quốc gia, khu vực và pháp nhân. Yếu tố cuối là khả năng chuyển đổi của đồng tiền, kể cả rủi ro thị trường hoán đổi ngoại tệ (FX swap) của một cặp tiền bị suy giảm hoặc đóng hẳn. Đây là nhóm thứ ba trong [[liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress|khung đo lường thanh khoản theo Principle 5]].
+
+Ngân hàng phải quản lý được rủi ro khi dùng tiền gửi ngoại tệ và hạn mức tín dụng ngắn hạn để tài trợ tài sản nội tệ, và khi dùng nội tệ tài trợ tài sản ngoại tệ (bcbs144, Principle 5, c. Currencies in which a bank is active, đoạn 44, d.234). Biến động đột ngột của tỷ giá, của thanh khoản thị trường hoặc cả hai có thể nới rộng chênh lệch thanh khoản và làm giảm hiệu quả của giao dịch phòng ngừa tỷ giá (bcbs144, Principle 5, c. Currencies in which a bank is active, đoạn 44, d.234). Ngân hàng đánh giá khả năng mất tiếp cận thị trường ngoại hối. Nếu có vị thế rủi ro thanh khoản đáng kể ở một đồng tiền, ngân hàng đàm phán hạn mức hỗ trợ thanh khoản (back-stop facility) cho đồng tiền đó hoặc lập chiến lược dự phòng rộng hơn (bcbs144, Principle 5, c. Currencies in which a bank is active, đoạn 45, d.236).
+
+Principle 6 trong Sound Principles bổ sung rằng đặc điểm thị trường và rủi ro thanh khoản của vị thế ngoại tệ được tính riêng, nhất là khi thị trường ngoại hối chưa phát triển đầy đủ (bcbs144, Principle 6, đoạn 63, d.315). Với đồng tiền giao dịch trên thị trường ngoại hối phát triển, ngân hàng có thể quản lý theo cách tổng thể hơn, kể cả dùng swap, nhưng phải đánh giá rủi ro khả năng swap suy giảm nhanh khi căng thẳng (bcbs144, Principle 6, đoạn 63, d.315). Principle 7 trong Sound Principles thêm rằng ngân hàng hoạt động ở nhiều đồng tiền cần nguồn thanh khoản đa dạng trong từng đồng tiền, vì không phải lúc nào cũng swap dễ dàng (bcbs144, Principle 7, đoạn 66, d.325). LCR giữ cùng ý khi cho đáp ứng tỷ lệ bằng một đồng tiền nhưng vẫn theo dõi nhu cầu theo [[lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency|từng đồng tiền trọng yếu]]. Ở cấp hệ thống, [[central-bank-fx-swap-lines-and-cross-border-liquidity|hạn mức hoán đổi giữa các ngân hàng trung ương]] là nguồn ngoại tệ khi thị trường swap tư nhân gián đoạn.

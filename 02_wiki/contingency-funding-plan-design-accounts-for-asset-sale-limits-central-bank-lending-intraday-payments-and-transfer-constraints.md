@@ -1,0 +1,18 @@
+---
+title: contingency-funding-plan-design-accounts-for-asset-sale-limits-central-bank-lending-intraday-payments-and-transfer-constraints
+type: concept
+tags: [bcbs, contingency-funding-plan, liquidity-risk-management, central-bank-lending]
+sources: [bcbs144]
+status: draft
+last_updated: 2026-12-10
+part_of: [contingency-funding-plan]
+related: [intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8, intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion, collateral-constraint-on-central-bank-credit, liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]
+---
+
+Principle 11 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng tính bốn yếu tố khi thiết kế [[contingency-funding-plan|kế hoạch tài trợ dự phòng (CFP)]] (bcbs144, Principle 11, đoạn 117, d.513–515). Thứ nhất là tác động của thị trường căng thẳng lên khả năng bán hoặc chứng khoán hóa tài sản. Thứ hai là liên hệ giữa thanh khoản thị trường tài sản và thanh khoản nguồn vốn, như mất phần lớn hoặc toàn bộ kênh vốn thị trường thường có. Thứ ba là hiệu ứng vòng hai và hiệu ứng danh tiếng khi thực hiện các biện pháp dự phòng. Thứ tư là khả năng chuyển thanh khoản giữa pháp nhân, quốc gia và mảng kinh doanh, có tính ràng buộc pháp lý, quy định, vận hành và múi giờ. Các yếu tố này dựa trên trải nghiệm của chính ngân hàng hoặc tổ chức khác, phán đoán chuyên gia, thông lệ thị trường và kết quả [[liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios|stress test]] (bcbs144, Principle 11, đoạn 117, d.515).
+
+CFP và quản lý thanh khoản hằng ngày phản ánh chương trình cho vay và yêu cầu tài sản bảo đảm của ngân hàng trung ương, kể cả công cụ thuộc nghiệp vụ thông thường như tín dụng mùa vụ (bcbs144, Principle 11, đoạn 118, d.519). Khi đưa vay ngân hàng trung ương vào CFP, ngân hàng xét loại công cụ, tài sản bảo đảm được chấp nhận, thủ tục vận hành để tiếp cận và vấn đề danh tiếng khi dùng (bcbs144, Principle 11, đoạn 118, d.519). Lượng vay này bị giới hạn bởi [[collateral-constraint-on-central-bank-credit|tài sản đủ điều kiện ngân hàng có]].
+
+CFP có bước xử lý thanh toán thiết yếu trong ngày theo [[intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8|Principle 8 trong Sound Principles]] (bcbs144, Principle 11, đoạn 119, d.521). Khi nguồn thanh khoản trong ngày khan hiếm, ngân hàng xác định khoản thanh toán thiết yếu và sắp thứ tự chi theo ưu tiên. Khi gián đoạn nặng, ngân hàng lấy thêm nguồn thanh khoản trong ngày, kể cả bằng cách huy động thêm tài sản bảo đảm (bcbs144, Principle 11, đoạn 119, d.521). Nhu cầu quyết toán cấp bách có thể đến từ giao dịch của khách hàng và từ dịch vụ ngân hàng cấp cho hệ thống thanh toán, như vai trò bên cấp thanh khoản dự phòng. Vì vậy CFP tính tới thủ tục quản lý rủi ro của mọi hệ thống liên quan và chịu được gián đoạn đồng thời ở nhiều hệ thống (bcbs144, Principle 11, đoạn 119, d.521).
+
+Nhân sự lập CFP và kịch bản stress test nắm thủ tục vận hành để chuyển thanh khoản và tài sản bảo đảm giữa pháp nhân và hệ thống, cùng các hạn chế đi kèm (bcbs144, Principle 11, đoạn 120, d.523). Thời gian chuyển thực tế được đưa vào mô hình thanh khoản (bcbs144, Principle 11, đoạn 120, d.523). Tài sản định cầm cố khi dùng nguồn vốn dự phòng phải nằm ở pháp nhân và địa điểm khớp với kế hoạch huy động của ban điều hành (bcbs144, Principle 11, đoạn 120, d.523). Yêu cầu này lặp lại giả định chuyển vốn minh bạch của [[intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion|Principle 6 trong Sound Principles]].

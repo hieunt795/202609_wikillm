@@ -1,0 +1,21 @@
+---
+title: the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds
+type: concept
+tags: [bcbs, hqla, liquidity-buffer, liquidity-risk-management]
+sources: [bcbs144]
+status: draft
+last_updated: 2026-12-10
+part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
+governs: [high-quality-liquid-assets-hqla]
+driven_by: [liquidity-risk-tolerance, liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]
+analogous: [hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics]
+related: [banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile, unencumbered-assets, collateral-constraint-on-central-bank-credit]
+---
+
+Principle 12 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng giữ một cushion tài sản thanh khoản cao, [[unencumbered-assets|không bị ràng buộc]], làm bảo hiểm trước nhiều kịch bản căng thẳng, kể cả kịch bản mất hoặc suy giảm vốn không bảo đảm và vốn có bảo đảm thường có (bcbs144, Principle 12, Principle 12, d.531–533). Không được có trở ngại pháp lý, quy định hay vận hành nào khi dùng các tài sản này để huy động vốn (bcbs144, Principle 12, Principle 12, d.533). Principle 1 trong Sound Principles đã nêu cushion như một phần của [[banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile|nguyên tắc nền tảng]]; Principle 12 nói cách xác định quy mô và thành phần của kho [[high-quality-liquid-assets-hqla|HQLA]] này.
+
+Quy mô cushion gắn tường minh với ước tính nhu cầu thanh khoản khi căng thẳng (bcbs144, Principle 12, đoạn 123, d.537). Ước tính gồm dòng tiền theo hợp đồng và ngoài hợp đồng, kể cả khả năng tiền bị rút. Ước tính giả định ngân hàng không vay được vốn không bảo đảm và mất hoặc giảm khả năng vay có bảo đảm bằng mọi tài sản trừ loại an toàn, thanh khoản nhất (bcbs144, Principle 12, đoạn 123, d.537). Giả định chi tiết đến từ [[liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios|stress test theo Principle 10]]. Quy mô cushion cũng khớp với [[liquidity-risk-tolerance]]. Các yếu tố chính là quy mô chênh lệch dòng tiền, thời gian và mức nghiêm trọng của căng thẳng, và giá trị thanh lý hoặc giá trị vay của tài sản khi căng thẳng (bcbs144, Principle 12, đoạn 124, d.539). Cushion phải đủ để ngân hàng chịu được căng thẳng bất ngờ trong khi vẫn trả đúng hạn nghĩa vụ thanh toán, quyết toán hằng ngày suốt giai đoạn đó (bcbs144, Principle 12, đoạn 124, d.539).
+
+Về thành phần, ngân hàng giữ một phần lõi gồm tài sản thanh khoản đáng tin nhất như tiền mặt và trái phiếu chính phủ chất lượng cao, để chống kịch bản nghiêm trọng nhất (bcbs144, Principle 12, đoạn 125, d.541). Với căng thẳng nhẹ hơn nhưng kéo dài, ngân hàng có thể mở rộng sang tài sản thanh khoản không bị ràng buộc khác, bán hoặc repo được mà không chịu lỗ hay chiết khấu quá mức (bcbs144, Principle 12, đoạn 125, d.541). Năm đặc điểm làm tài sản dễ bán hơn là cấu trúc và rủi ro minh bạch, định giá dễ và chắc chắn, đủ điều kiện với ngân hàng trung ương, thị trường sâu so với lượng ngân hàng nắm giữ, và tên tuổi, sự hiện diện của ngân hàng trên thị trường đó (bcbs144, Principle 12, đoạn 126, d.543). Đủ điều kiện với ngân hàng trung ương tự nó không bảo đảm tài sản dễ bán trên thị trường (bcbs144, Principle 12, đoạn 126, d.543). LCR năm 2013 phát triển nhóm đặc điểm này thành [[hqla-eligibility-rests-on-four-fundamental-and-three-market-related-characteristics|bốn đặc điểm cơ bản và ba đặc điểm thị trường của HQLA]].
+
+Ngân hàng không giả định một tài sản có thị trường thanh khoản trong mọi kịch bản căng thẳng chỉ vì thị trường đó tồn tại lúc bình thường (bcbs144, Principle 12, đoạn 126, d.543). Tài sản trong cushion luôn sẵn sàng để dùng, và ngân hàng chuẩn bị dùng chúng khi căng thẳng nặng; tuy vậy cushion là chốt chặn cuối (backstop), không phải tuyến phòng thủ đầu tiên (bcbs144, Principle 12, đoạn 126, d.543). Ngân hàng ước tính thực tế lượng tiền vay được từ ngân hàng trung ương bằng tài sản đủ điều kiện, và không trông vào việc ngân hàng trung ương thay đổi lượng hay điều kiện cấp thanh khoản (bcbs144, Principle 12, đoạn 127, d.545). Lượng vay đó bị giới hạn bởi [[collateral-constraint-on-central-bank-credit|tài sản bảo đảm đủ điều kiện]].

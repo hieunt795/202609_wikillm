@@ -1,0 +1,20 @@
+---
+title: liquidity-risk-identification-covers-embedded-options-market-liquidity-and-other-risk-types
+type: concept
+tags: [bcbs, liquidity-risk-management, funding-liquidity, market-liquidity]
+sources: [bcbs144]
+status: draft
+last_updated: 2026-12-10
+part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
+governs: [liquidity-risk]
+analogous: [mechanics-of-liquidity-crises-and-feedback-loops, tt83-liquidity-risk-is-identified-from-other-risk-types-and-measured-on-four-fronts]
+related: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress, off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]
+---
+
+Principle 5 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng có quy trình nhận diện, đo lường, theo dõi và kiểm soát [[liquidity-risk|rủi ro thanh khoản]], kèm một khung dự báo đầy đủ dòng tiền từ tài sản, nợ phải trả và khoản mục ngoại bảng trên nhiều kỳ hạn (bcbs144, Principle 5, Measurement and management of liquidity risk, d.153–157). Bước nhận diện áp cho mọi pháp nhân, chi nhánh và công ty con ở các quốc gia, khu vực ngân hàng hoạt động (bcbs144, Principle 5, đoạn 22, d.159). Nhu cầu thanh khoản và nguồn đáp ứng phụ thuộc vào cơ cấu kinh doanh và sản phẩm, cấu trúc bảng cân đối và dòng tiền của nghĩa vụ nội, ngoại bảng. Vì vậy ngân hàng đánh giá từng vị thế lớn, kể cả tác động của quyền chọn gắn kèm (embedded option) và phơi nhiễm tiềm tàng khác lên nguồn và sử dụng vốn (bcbs144, Principle 5, đoạn 22, d.159). Phần đo lường của Principle 5 nằm ở trang [[liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]], phần phơi nhiễm tiềm tàng ở trang [[off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]].
+
+Principle 5 trong Sound Principles yêu cầu ngân hàng xét tương tác giữa funding liquidity risk và market liquidity risk (bcbs144, Principle 5, đoạn 23, d.161). Vốn huy động từ thị trường vốn có thể biến động hơn tiền gửi bán lẻ truyền thống: khi căng thẳng, nhà đầu tư công cụ thị trường tiền tệ có thể đòi bù rủi ro cao hơn, chỉ gia hạn ở kỳ hạn ngắn hơn nhiều, hoặc từ chối cấp vốn (bcbs144, Principle 5, đoạn 23, d.161). Thị trường tài sản và thị trường vốn có thể cạn khi căng thẳng. Khi thị trường kém thanh khoản, ngân hàng khó bán tài sản để có tiền, và nhu cầu funding liquidity tăng lên (bcbs144, Principle 5, đoạn 23, d.161).
+
+Tài sản được định giá thận trọng theo chuẩn mực báo cáo tài chính và chuẩn mực giám sát. Khi đánh giá việc bán tài sản lúc căng thẳng, ngân hàng tính tới khả năng giá trị tài sản giảm (bcbs144, Principle 5, đoạn 24, d.165). Principle 5 nêu ba hệ quả của bán tài sản dưới áp lực: lợi nhuận và vốn bị ép; niềm tin của đối tác giảm làm ngân hàng khó tiếp cận thị trường vốn hơn; và một đợt bán lớn của một ngân hàng kéo giá loại tài sản đó xuống tiếp vì thị trường khó hấp thụ (bcbs144, Principle 5, đoạn 24, d.165). Tương tác giữa hai loại rủi ro có thể dẫn tới vòng xoáy kém thanh khoản (illiquidity spiral). Khi đó các ngân hàng tích trữ thanh khoản và không cho vay lại trên thị trường liên ngân hàng có kỳ hạn, vì giả định bi quan về thị trường và về khả năng tự huy động nhanh khi có cú sốc (bcbs144, Principle 5, đoạn 24, d.165). Bindseil mô tả vòng phản hồi giữa hai loại thanh khoản này ở trang [[mechanics-of-liquidity-crises-and-feedback-loops]].
+
+Rủi ro thanh khoản gắn chặt với các rủi ro khác. Rủi ro lãi suất, tín dụng, hoạt động, pháp lý và danh tiếng có thể thay đổi hồ sơ thanh khoản, và rủi ro thanh khoản thường phát sinh từ yếu kém thật hoặc bị cảm nhận trong quản lý các rủi ro đó (bcbs144, Principle 5, đoạn 25, d.167). Ngân hàng xác định các sự kiện có thể ảnh hưởng tới cách thị trường và công chúng nhìn nhận mức lành mạnh của mình, nhất là trên thị trường bán buôn (bcbs144, Principle 5, đoạn 25, d.167). TT83 có cách tiếp cận tương tự ở [[tt83-liquidity-risk-is-identified-from-other-risk-types-and-measured-on-four-fronts|khung nhận dạng rủi ro thanh khoản sinh ra từ rủi ro khác]].

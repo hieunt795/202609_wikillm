@@ -1,10 +1,15 @@
 ---
 title: haircut
 type: concept
-tags: [collateral, repo, risk-control]
-sources: [fixed_income_during, bindseil_monetary_policy]
-status: stub
-last_updated: 2026-10-10
+tags: [collateral, repo, risk-control, lcr, hqla]
+sources: [fixed_income_during, bindseil_monetary_policy, basel_lcr]
+status: draft
+last_updated: 2026-12-10
+related: [repo-haircuts-manage-liquidation-volatility-but-generate-asymmetric-wrong-way-risk, central-bank-collateral-framework-design-and-risk-control, endogenous-risk-and-upward-sloping-haircut-loss-curve, the-hqla-stock-weights-three-asset-levels-by-haircut-under-40-and-15-percent-caps, secured-funding-run-off-rates-mirror-the-lcr-haircut-of-the-pledged-collateral, run-off-rate]
 ---
 
-Haircut là tỷ lệ khấu trừ trên giá trị thị trường của tài sản bảo đảm, phần chênh giữa giá trị tài sản và số tiền bên cho vay chịu ứng ra.
+Haircut là phần trăm giá trị thị trường của tài sản bảo đảm bị loại ra khi tính số tiền vay được trên tài sản đó: với haircut 1% trên tài sản bảo đảm trị giá 10 tỷ yên, bên vay chỉ nhận 9,9 tỷ yên (fixed_income_during, Ch.14, Haircut, file -15, d.30). Haircut bảo vệ bên cho vay tiền trước biến động giá trong thời gian tháo giao dịch hoặc bổ sung tài sản bảo đảm. Vì vậy mức haircut tăng khi chất lượng tài sản kém đi và giá biến động mạnh hơn: trái phiếu chính phủ thường chịu 0–1% tùy kỳ hạn, cổ phiếu quanh 50% (fixed_income_during, Ch.14, Haircut, file -15, d.30). Haircut cao chuyển rủi ro sang bên đưa tài sản, và tính bất đối xứng đó cùng rủi ro wrong-way được bàn ở [[repo-haircuts-manage-liquidation-volatility-but-generate-asymmetric-wrong-way-risk]] (fixed_income_during, Ch.14, Haircut, file -15, d.32).
+
+Ngân hàng trung ương dùng haircut làm công cụ kiểm soát rủi ro trong khung tài sản bảo đảm, mô tả ở [[central-bank-collateral-framework-design-and-risk-control]]. Mỗi loại tài sản có một haircut từ 0 đến 1; haircut bằng 1 tương đương tài sản không đủ điều kiện, và hạn mức vay ngân hàng trung ương của một ngân hàng bằng tổng giá trị tài sản sau haircut, ký hiệu CVPH (bindseil_monetary_policy, Ch.9, The Collateral Constraint in Accessing Central Bank Credit, d.1605). Bindseil giả định hàm haircut liên tục $h(x)=x^{\delta}$ trên tài sản xếp từ thanh khoản nhất đến kém nhất; khi đó haircut bình quân bằng $1/(\delta+1)$. Với Eurosystem năm 2012, 32 nghìn tỷ euro tài sản ngân hàng cho khoảng 5 nghìn tỷ euro tài sản đủ điều kiện sau haircut, tương ứng haircut bình quân khoảng 84% và $\delta \approx 0{,}2$ (bindseil_monetary_policy, Ch.9, A Continuous Haircut Function, d.1613–1619). Quan hệ giữa mức haircut và tổn thất dự kiến của ngân hàng trung ương nằm ở [[endogenous-risk-and-upward-sloping-haircut-loss-curve]].
+
+Trong LCR, haircut là hệ số quy định áp lên giá trị thị trường của HQLA. Tài sản Level 1 không chịu haircut, dù cơ quan giám sát quốc gia có thể đặt haircut cho chúng (basel_lcr, LCR30, Level 1 assets, 30.40, d.291). Tài sản Level 2A chịu 15% (basel_lcr, LCR30, Level 2 assets, 30.43, d.333). Tài sản Level 2B chịu 25% với RMBS và 50% với trái phiếu doanh nghiệp, cổ phiếu (basel_lcr, LCR30, Level 2B assets, 30.45, d.369–384). Cách gộp các cấp vào kho HQLA dưới trần 40% và 15% nằm ở [[the-hqla-stock-weights-three-asset-levels-by-haircut-under-40-and-15-percent-caps]]. Vế dòng ra dùng lại cùng thang này: giao dịch tài trợ có bảo đảm đáo hạn chịu [[run-off-rate|tỷ lệ run-off]] bằng haircut LCR của tài sản bảo đảm, ở [[secured-funding-run-off-rates-mirror-the-lcr-haircut-of-the-pledged-collateral]] (basel_lcr, LCR40, Secured funding run-off, 40.48, d.1034–1041).

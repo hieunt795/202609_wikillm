@@ -34,6 +34,7 @@ Xuất xứ và checksum của các nguồn trong `01_sources/`.
 | `basel` | `basel/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `basel_lcr` | `alm/01. Liquidity & Funding Risk/` | Nguồn dài | `03_state/basel_lcr.md` |
 | `basel_srp50` | `alm/01. Liquidity & Funding Risk/` | Nguồn ngắn | — |
+| `bcbs144` | `alm/01. Liquidity & Funding Risk/` | Nguồn dài | `03_state/bcbs144.md` |
 | `alm` | `alm/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `vietnam_regulator` | `vietnam-regulator/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
 | `tt50_2026_sbv` | `vietnam-regulator/alm/TT50_2026_SBV/` | Nguồn dài | `03_state/tt50_2026_sbv.md` |
@@ -436,6 +437,22 @@ Chú thích của wiki trỏ tới file `_normalized.md`. Đầu file `.md` vẫ
 | `01_sources/alm/01. Liquidity & Funding Risk/SRP-50-basel-framework-SRP50_normalized.md` | 64.461 | 584 | `7685d3fc41491db6f7e38409caa16a6d769bcbeb69208ebbdc8c2b3171df4ca4` |
 | `01_sources/alm/01. Liquidity & Funding Risk/SRP-50-Liq-basel-framework-chapter-SRP-50-81531.pdf` | 187.398 | — | `d7ea719d096ad01361d5bbe7548d95833ec51c36c2720562d9daa0a315dadd36` |
 
+## bcbs144
+
+| | |
+|---|---|
+| Nhan đề | *Principles for Sound Liquidity Risk Management and Supervision* (bcbs144) |
+| Tác giả | Basel Committee on Banking Supervision (BCBS) |
+| Xuất bản | Bank for International Settlements, 09/2008; ISBN 92-9197-767-5 (bản web) |
+| Phân loại | Nguồn dài (`00_schema.md` §10) — 126.702 byte / 679 dòng, 1 file `.md`; vượt ngưỡng dung lượng |
+| Nguồn file | File `_normalized.md` chuyển đổi từ PDF cùng thư mục, ngoài dự án. Bản chuyển đổi trước `bcbs144-principles-sound-liquidity_normalized.md` (676 dòng, kê ở mục `alm`) khác cách ghi dấu trang và lệch dòng; chú thích của wiki chỉ trỏ tới bản dưới |
+| Tiến độ ingest | Tách khỏi source id `alm` ngày 2026-12-10; xem `--coverage bcbs144` |
+
+| Đường dẫn | Bytes | Dòng | SHA-256 |
+|---|---|---|---|
+| `01_sources/alm/01. Liquidity & Funding Risk/bcbs144-200809-guidelines-principles-sound-liquidity-risk-management-and-supervision_normalized.md` | 126.702 | 679 | `8ec344af58b058c6a6d51f60fc695be54be4fa7c07c923f04d55e110c7863aae` |
+| `01_sources/alm/01. Liquidity & Funding Risk/bcbs144-200809-guidelines-principles-sound-liquidity-risk-management-and-supervision.pdf` | 156.793 | — | `37f3a8babd0a6161fc7cc97988656173506b5d0f18a4360f4dc140a354691dbf` |
+
 ## alm
 
 | | |
@@ -456,7 +473,6 @@ Chú thích của wiki trỏ tới file `_normalized.md`. Đầu file `.md` vẫ
 | `01_sources/alm/01. Liquidity & Funding Risk/LQ20-Supervisory market-based indicators of liquidity_normalized.md` | 39.784 | 243 | `16082a9c176c62beb498a0c1b861f94f6539ccceca1ae8afa549b83041da01b8` |
 | `01_sources/alm/01. Liquidity & Funding Risk/NSFR-201410-standards-basel-iii-net-stable-funding-ratio.pdf` | 413.992 | — | `b0b4108cf49fdafb11381b56361770c6a8d037523757eba2c15956b7aab00666` |
 | `01_sources/alm/01. Liquidity & Funding Risk/NSFR-basel-framework-standard-NSF.pdf` | 229.250 | — | `496bc01deed90e5da5c0487231bb667af96ba677c6a68532c536028402f011ae` |
-| `01_sources/alm/01. Liquidity & Funding Risk/bcbs144-200809-guidelines-principles-sound-liquidity-risk-management-and-supervision.pdf` | 156.793 | — | `37f3a8babd0a6161fc7cc97988656173506b5d0f18a4360f4dc140a354691dbf` |
 | `01_sources/alm/01. Liquidity & Funding Risk/bcbs144-principles-sound-liquidity_normalized.md` | 127.017 | 676 | `02d65b0fb5e1c4e54ab65c54036760230d59c9b43c4624158e7f673d866bda3a` |
 | `01_sources/alm/01. Liquidity & Funding Risk/intraday-201304-standards-monitoring-tools-intraday-liquidity-management.pdf` | 349.864 | — | `7a4c06267ed84ccd789a802152a4c039eb97a1e5b2c5c3846e1da9b6023094a1` |
 | `01_sources/alm/01. Liquidity & Funding Risk/intraday-ECB-ssm.Sound_practices_for_managing_intraday_liquidity_risk_202411~aec6d34ffa.en.pdf` | 797.208 | — | `b943a1325cc076333a64acbc108455d5eea769688d2e4e09471086a7fbb64598` |

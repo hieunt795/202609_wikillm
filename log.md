@@ -2318,3 +2318,38 @@ Cụm A (d.772–1274) đã đối chiếu xong với bản chuẩn hoá; kế t
 - Deep: S4, đọc 13, enrich 6 trang TT50; map xong cả 4 sub
 - 6 C, 7 L, 1 N (tt50-copies-basel-inflow-rates-…); inbox: bỏ việc (1) mục phần C; chặn: không
 - Báo cáo: Claude outputs/research-2026-12-10-tt50-vs-basel-lcr-run-off-S4.md
+
+## [2026-12-10:21-37-18] ingest | stub LCR: haircut, run-off-rate, deposit-insurance (lint S1, S3, S8)
+- 3 stub → draft: haircut (fixed_income_during Ch.14, bindseil Ch.9, basel_lcr 30.40–30.45, 40.48), run-off-rate (basel_lcr 40.1–40.3, 40.6, 40.13, 40.48; tt50 Đ21 K2a), deposit-insurance (cargill 9.4.1, basel_lcr 40.7–40.11)
+- cargill 9.4.1 Deposit Insurance chuyển sang phủ; --graph: +14 link, 0 mất; secured-funding-run-off-… vào top 125
+- Còn lại: S2, S4–S7, S9, S10 chưa làm theo yêu cầu người dùng; S5 chờ basel_srp50
+
+## [2026-12-10:21-50-12] ingest | bcbs144 Principle 1 (d.43–106)
+- Đăng ký source id bcbs144 (nguồn dài, 679 dòng) + 03_state/bcbs144.md; tạo banks-own-liquidity-risk-…-cushion-…, liquidity-supervision-compensates-…; merge principles-for-sound-…, liquidity-risk-controls-and-hqla-size-are-insulated-…
+- --graph: +2 trang, +27 link, 0 mất; --coverage: chunk Principle 1 phủ 97%
+- Còn lại: Introduction (d.1–42) và Principle 2–17 chưa ingest
+
+## [2026-12-10:21-58-23] ingest | bcbs144 Principle 2–4 (d.107–152)
+- Tạo liquidity-risk-tolerance, senior-management-builds-…-liquidity-risk-strategy-…, independent-liquidity-control-functions-…, the-board-is-alerted-…-six-…-warning-signs, liquidity-costs-benefits-and-risks-are-charged-…; merge liquidity-risk-is-monitored-at-entity-…, principles-for-sound-…
+- --coverage: chunk Principle 2–4 phủ 96%; --graph: +5 trang, +61 link, 0 mất; TT83 thanh khoản ↔ Thanh khoản và nguồn vốn 19→25
+- Còn lại: Introduction (d.1–42), Principle 5–17
+
+## [2026-12-10:22-22-49] ingest | bcbs144 Principle 5–8 (d.153–398)
+- Tạo 13 trang (nhận diện, đo lường, stickiness, cầu tiềm tàng ngoại bảng, SPV, ngoại tệ, hạn mức, early warning indicators, MIS, nội tập đoàn, chiến lược huy động, tiếp cận thị trường, Principle 8); merge correspondent-banking, downgrade-triggers-…, liquidity-risk-is-monitored-…
+- --graph: +13 trang, +135 link, 0 mất; principles-for-sound-… hạng 116→30; asset-backed-securitization-… là điểm nối duy nhất Thanh khoản ↔ ABS/RMBS
+- Còn lại: Introduction, Principle 9–17; chunk Principle 8–9 còn Principle 9
+
+## [2026-12-10:22-30-09] ingest | bcbs144 Principle 9–12 (d.399–548)
+- Tạo 7 trang (3 stress test, 3 CFP, cushion Principle 12); merge collateral-position-management, contingency-funding-plan, principles-for-sound-… (nhóm Principle 5–12)
+- --graph: +7 trang, +187 link, 0 mất; principles-for-sound-… vào top 25 (30→19); contingency-funding-plan ngoài 200→128
+- Còn lại: Introduction (d.1–42), Principle 13–17
+
+## [2026-12-10:22-33-01] ingest | bcbs144 Principle 13 (d.549–574)
+- Tạo liquidity-disclosure-covers-management-structure-…; merge principles-for-sound-… (nhóm công bố)
+- --graph: +1 trang, 0 link mất; --coverage: chunk Principle 13 phủ 100%
+- Còn lại: Introduction (d.1–42), Principle 14–17
+
+## [2026-12-10:22-41-44] ingest | bcbs144 Principle 14–17 (The Role of Supervisors)
+- Tạo 4 trang: supervisors-regularly-assess-…, supervisors-monitor-liquidity-…, supervisors-require-proportionate-remedial-action-…, supervisors-share-liquidity-information-…; merge principles-for-sound-liquidity-risk-management-and-supervision
+- Chèn link: liquidity-supervision-compensates-…, the-sbv-may-order-remedial-actions-…, basel-liquidity-monitoring-metrics; --graph: +4 trang, 0 link mất
+- Chunk d.575–649 phủ 88%, 0 mục chưa phủ; bcbs144 còn Introduction (d.1–42)

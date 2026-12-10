@@ -2,10 +2,10 @@
 title: downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade
 type: concept
 tags: [lcr, basel-iii, liquidity-regulation, cash-outflows, collateral, credit-rating]
-sources: [basel_lcr]
+sources: [basel_lcr, bcbs144]
 status: draft
-last_updated: 2026-12-09
-part_of: [total-expected-cash-outflows]
+last_updated: 2026-12-10
+part_of: [total-expected-cash-outflows, off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]
 governed_by: [lcr-stress-scenario-combines-idiosyncratic-and-market-wide-shocks-over-30-days]
 driven_by: [credit-ratings-represent-ordinal-ranking-scales-distorted-by-the-issuer-pays-conflict-and-curse-of-the-commons]
 related: [collateral-rehypothecation-chains-amplify-cascading-settlement-delays-across-counterparties, non-level-1-collateral-posted-for-derivatives-needs-a-20-percent-hqla-add-on, excess-uncalled-and-substitutable-collateral-each-count-as-a-100-percent-lcr-outflow]
@@ -19,3 +19,5 @@ Hợp đồng phái sinh và các giao dịch khác thường có điều khoả
 Giả định hạ 3 bậc khớp với một hệ quả của [[lcr-stress-scenario-combines-idiosyncratic-and-market-wide-shocks-over-30-days|kịch bản căng thẳng LCR]]. Về phạm vi, hai câu hỏi thường gặp nêu: quy định áp chung cho mọi phái sinh, dù giao dịch OTC hay trên sàn, có bù trừ tập trung hay không, trừ khi nêu rõ khác, còn tài sản Level 1 trong tài khoản tách biệt do đối tác bù trừ trung tâm giữ đứng tên ngân hàng được xử lý theo đoạn 40.52 (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.51 FAQ1, d.1066–1068); và các quy định về tài sản bảo đảm ở đoạn 40.51, 40.52 và 40.56 chỉ áp cho phái sinh và các giao dịch khác chưa được khung LCR xử lý riêng, tức không áp cho tài trợ có bảo đảm và cho vay có bảo đảm (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.51 FAQ2, d.1070–1072). ⚠️ Conflict: cùng câu hỏi này được lặp lại dưới đoạn 40.52 nhưng câu trả lời ở đó ghi các đoạn 40.51, 40.52 và 40.55, không phải 40.56 (basel_lcr, LCR40, Cash outflows – Additional requirements, 40.52 FAQ6, d.1098–1100). Đoạn 40.52 là yêu cầu cộng 20% ở trang [[non-level-1-collateral-posted-for-derivatives-needs-a-20-percent-hqla-add-on]]; ba dòng ra 100% về tài sản bảo đảm ở các đoạn 40.53–40.55 nằm ở trang [[excess-uncalled-and-substitutable-collateral-each-count-as-a-100-percent-lcr-outflow]].
 
 Quy định tương ứng của TT50 nằm ở trang [[a-rating-downgrade-of-up-to-three-notches-adds-the-full-triggered-calls-to-tt50-lcr-outflows]].
+
+Principle 5 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] đã yêu cầu ngân hàng đưa vào phân tích rủi ro thanh khoản dòng tiền từ việc định giá lại, thực hiện hoặc đáo hạn hợp đồng phái sinh, kể cả khả năng đối tác đòi thêm tài sản bảo đảm khi xếp hạng hoặc chất lượng tín dụng của ngân hàng giảm, hoặc khi giá tài sản cơ sở giảm (bcbs144, Principle 5, Financial derivatives, đoạn 40, d.218–220). Xác nhận kịp thời giao dịch phái sinh OTC là điều kiện của phân tích này, vì giao dịch chưa xác nhận làm số đo phơi nhiễm tiềm năng thiếu chính xác (bcbs144, Principle 5, Financial derivatives, đoạn 40, d.220). Bcbs144 (2008) nêu yêu cầu ở dạng định tính và xếp phái sinh vào một trong ba nhóm [[off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model|cầu thanh khoản tiềm tàng ngoại bảng]]; LCR lượng hóa nó thành dòng ra cho mức hạ tới ba bậc như trên.
