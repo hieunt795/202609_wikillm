@@ -4,10 +4,10 @@ type: analysis
 tags: [lcr, basel-iii, liquidity-regulation, hqla]
 sources: [basel_lcr]
 status: draft
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
-Tử số của [[liquidity-coverage-ratio-lcr|LCR]] là kho [[high-quality-liquid-assets-hqla|HQLA]], tính bằng cách nhân giá trị thị trường của từng tài sản với hệ số của cấp tài sản đó rồi áp hai trần tỷ trọng (basel_lcr, LCR99, 99.1, d.1341–1353). Bảng tóm tắt của chuẩn mực ghi hệ số giữ lại, tức 100% trừ [[haircut]]:
+Tử số của [[liquidity-coverage-ratio-lcr|LCR]] là kho [[high-quality-liquid-assets-hqla|HQLA]], tính bằng cách nhân giá trị thị trường của từng tài sản với hệ số của cấp tài sản đó rồi áp hai trần tỷ trọng (basel_lcr, LCR99, 99.1, d.1454, d.1459–1466). Bảng tóm tắt của chuẩn mực ghi hệ số giữ lại, tức 100% trừ [[haircut]]:
 
 | Cấp | Thành phần | Hệ số | Haircut | Trần trong kho | Trang |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Tử số của [[liquidity-coverage-ratio-lcr|LCR]] là kho [[high-quality-liqu
 | | Cổ phiếu phổ thông đủ điều kiện | 50% | 50% | | |
 | | Nợ chính phủ, ngân hàng trung ương, PSE từ BBB−, ngoài Level 1 và 2A | 50% | 50% | | |
 
-Cột hệ số và hai trần lấy từ bảng tóm tắt (basel_lcr, LCR99, 99.1, d.1345–1353). Level 1 không chịu haircut và không có trần (basel_lcr, LCR30, Level 1 assets, 30.40, d.291); Level 2A chịu 15% (basel_lcr, LCR30, Level 2 assets, 30.43, d.333); Level 2B chỉ được tính khi cơ quan giám sát cho phép (basel_lcr, LCR30, Level 2B assets, 30.44, d.365). ⚠️ Conflict: về ngưỡng dưới của trái phiếu doanh nghiệp Level 2B, chương LCR30 ghi xếp hạng tối thiểu BBB− (basel_lcr, LCR30, Level 2B assets, 30.45, d.379–383), còn bảng tóm tắt ghi "từ A+ tới BBB" (basel_lcr, LCR99, 99.1, d.1352); bảng trên theo LCR30. Cơ quan giám sát còn có thể tính vào Level 2B phần chưa rút của [[restricted-use-committed-liquidity-facility-rclf|hạn mức thanh khoản cam kết dùng hạn chế]] của ngân hàng trung ương (basel_lcr, LCR30, Level 2B assets, 30.46, d.430).
+Cột hệ số và hai trần lấy từ bảng tóm tắt (basel_lcr, LCR99, 99.1, d.1459–1466). Level 1 không chịu haircut và không có trần (basel_lcr, LCR30, Level 1 assets, 30.40, d.291); Level 2A chịu 15% (basel_lcr, LCR30, Level 2 assets, 30.43, d.333); Level 2B chỉ được tính khi cơ quan giám sát cho phép (basel_lcr, LCR30, Level 2B assets, 30.44, d.365). Về ngưỡng dưới của trái phiếu doanh nghiệp Level 2B, chương LCR30 ghi xếp hạng tối thiểu BBB− (basel_lcr, LCR30, Level 2B assets, 30.45, d.379–383); bảng tóm tắt ghi cùng ngưỡng, từ A+ tới BBB− (basel_lcr, LCR99, 99.1, d.1466). Cơ quan giám sát còn có thể tính vào Level 2B phần chưa rút của [[restricted-use-committed-liquidity-facility-rclf|hạn mức thanh khoản cam kết dùng hạn chế]] của ngân hàng trung ương (basel_lcr, LCR30, Level 2B assets, 30.46, d.430).
 
 Hai trần được tính sau haircut, theo công thức ở trang [[level-2-assets-are-capped-at-40-percent-and-level-2b-at-15-percent-of-the-hqla-stock]], trên [[adjusted-hqla-amounts-unwind-secured-transactions-maturing-within-30-days|số đã tháo ngược các giao dịch có bảo đảm đáo hạn trong 30 ngày]] (basel_lcr, LCR30, Definition of HQLA, 30.34, d.265).
 

@@ -2243,3 +2243,44 @@ Cụm A còn lại: LCR40.68 trở đi (nghĩa vụ tiềm tàng, d.1201–1273)
 Sửa chú thích danh sách theo khoản: other-contingent-funding-obligations (40.73 d.1220–1229), non-contractual-contingent-obligations-… (khoản 3 d.1224–1227), trade-finance-contingent-obligations-… (40.71 d.1213–1216, 40.73 khoản 2 d.1223), customer-shorts-covered-by-other-customers-… (khoản 5 d.1229)
 Không trang mới, không stub, không link mới; không đổi claim.
 Cụm A (d.772–1274) đã đối chiếu xong với bản chuẩn hoá; kế tiếp cụm B (LCR40.75 trở đi).
+
+## [2026-12-10:18-48-01] ingest | basel_lcr LCR40.75–40.77
+- Không trang mới; sửa 1 claim ở only-contractual-inflows-… (40.75 FAQ1: thêm điều kiện kỳ hạn trên 30 ngày, dòng ra tiềm tàng); +1 mục _inbox (câu thiếu chú thích).
+- Cụm B d.1275–1427 phủ 84%, 0 mục chưa phủ; tiếp theo LCR40.78.
+
+## [2026-12-10:18-50-37] ingest | basel_lcr LCR40.78
+- Không trang mới; sửa 1 claim ở margin-loans-against-non-hqla-collateral-… (mức 50% dòng ra dẫn sang 40.73 khoản 5 d.1229 và FAQ1 d.1231–1233 thay vì 40.78); +1 mục _inbox.
+- Cụm B d.1275–1427 phủ 84%, 0 mục chưa phủ; tiếp theo LCR40.79.
+
+## [2026-12-10:18-53-12] ingest | basel_lcr LCR40.79
+- Không trang mới; merge 1 claim (40.79 FAQ2, vị thế khách hàng) vào collateral-re-used-to-cover-short-positions-…; sửa chú thích bảng (d.1302–1309, 40.48 d.1034–1041, d.1038, d.1308) ở secured-lending-inflow-rates-… và lcr-cash-inflows-…; xoá 1 mục _inbox đã xử lý.
+- Cụm B d.1275–1427 phủ 91%, 0 mục chưa phủ; tiếp theo LCR40.80.
+
+## [2026-12-10:18-55-10] ingest | basel_lcr LCR40.80–40.81
+- Đã đối chiếu 40.80, 40.81, chú thích 62, FAQ1 với firm-short-positions-…, banks-must-be-able-to-return-collateral-…, principles-for-sound-liquidity-…: khớp nguồn, không thay đổi trang.
+- Cụm B d.1275–1427 phủ 91%, 0 mục chưa phủ; tiếp theo LCR40.82 (Committed facilities).
+
+## [2026-12-10:18-58-37] ingest | basel_lcr LCR40.82
+- Không trang mới, không đổi claim; sửa chú thích: facilities-held-at-other-institutions-… (+40.64 khoản 4 d.1186), lcr-cash-inflows-… (40.82 d.1336, 40.89 d.1376, 40.64 khoản 4 d.1186), lcr-net-outflows-… (40.64 khoản 4 d.1186).
+- Cụm B d.1275–1427 phủ 91%, 0 mục chưa phủ; tiếp theo LCR40.83.
+- Bổ sung sau duyệt: lcr-net-outflows-… đoạn d.16, 40.64 d.1181 → 40.64 khoản 1–7, d.1181–1189.
+
+## [2026-12-10:19-04-30] ingest | basel_lcr LCR40.83–40.85
+- Không trang mới; merge 1 claim (40.84, chỉ tính khoản vay trả đủ, ngày muộn nhất) vào other-inflows-assume-continued-lending-…; +2 link hai chiều với only-contractual-inflows-… (governed_by/governs).
+- Cụm B d.1275–1427 phủ 91%, 0 mục chưa phủ; tiếp theo LCR40.86 (sửa chú thích d.1252 cũ ở other-inflows-…).
+
+## [2026-12-10:19-05-42] ingest | basel_lcr LCR40.86–40.90
+- Không trang mới, không đổi claim; sửa 3 chú thích d.1252 cũ → 40.86–40.87, d.1348, d.1363–1366 ở other-inflows-… (2) và lcr-net-outflows-… (1).
+- Mục other inflows by counterparty (d.1338–1378) đã đối chiếu xong; tiếp theo LCR40.91–40.93.
+
+## [2026-12-10:19-07-31] ingest | basel_lcr LCR40.91–40.93
+- Đã đối chiếu 40.91–40.93 và FAQ1–FAQ4 với total-expected-cash-inflows, forward-repos-…, securities-lent-…, other-contractual-cash-outflows-…: khớp nguồn, không thay đổi trang.
+- Cụm B (d.1275–1427) đối chiếu xong với bản chuẩn hoá; tiếp theo LCR90, rồi LCR99 (sửa trước 5 trang dẫn 99.1 theo dải cũ).
+
+## [2026-12-10:19-11-33] ingest | basel_lcr LCR90
+- Không trang mới; liquidity-coverage-ratio-lcr: sửa chú thích 90.1 d.1438, 90.2 d.1440; vietnam-lcr-minimum-for-vnd-…: merge 90.1–90.2 (thay câu "không có thang tăng dần"), +basel_lcr vào sources.
+- Chunk LCR90 (d.1428–1443) chuyển phu; tiếp theo LCR99 (sửa trước 5 trang dẫn 99.1 theo dải cũ).
+
+## [2026-12-10:19-14-28] ingest | basel_lcr LCR99
+- Không trang mới; sửa 7 chú thích 99.1 theo bản chuẩn hoá (high-quality-liquid-assets-hqla, the-hqla-stock-weights-…, lcr-cash-outflows-…, lcr-cash-inflows-…, liquidity-coverage-ratio-lcr); gỡ ⚠️ Conflict BBB− ở the-hqla-stock-weights-… (người dùng duyệt: d.1466 ghi "A+ and BBB-", khớp 30.45).
+- basel_lcr: 8 chunk phu, 1 mien, đối chiếu xong toàn bộ với bản chuẩn hoá; xoá mục _inbox 2026-12-08 về chú thích cũ LCR99.
