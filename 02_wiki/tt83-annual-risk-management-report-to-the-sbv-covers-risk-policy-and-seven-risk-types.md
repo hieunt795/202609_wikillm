@@ -6,10 +6,11 @@ sources: [tt83_2025_sbv, tt50_2026_sbv]
 status: draft
 last_updated: 2026-11-18
 part_of: [circular-83-2025-tt-nhnn-internal-control-systems-of-banks]
-has_part: [tt83-annual-risk-report-repeats-one-template-per-risk-type-and-requires-stress-tests-for-four]
-driven_by: [risk-appetite, tt83-risk-data-must-be-accurate-complete-and-quickly-aggregable-across-material-risks, tt83-material-risks-are-measured-by-short-and-long-term-impact-on-income-capital-and-liquidity]
-analogous: [tt83-icaap-is-reviewed-independently-and-reported-to-the-sbv-annually-within-90-days, tt83-annual-internal-audit-report-is-approved-by-the-supervisory-board-and-sent-within-60-days]
+has_part: [tt83-annual-risk-report-repeats-one-template-per-risk-type-and-requires-stress-tests-for-four, risk-appetite]
+driven_by: [tt83-risk-data-must-be-accurate-complete-and-quickly-aggregable-across-material-risks, tt83-material-risks-are-measured-by-short-and-long-term-impact-on-income-capital-and-liquidity]
+analogous: [tt83-icaap-is-reviewed-independently-and-reported-to-the-sbv-annually-within-90-days]
 contrasts: [tt83-chapter-iii-sets-strategy-limits-measurement-and-internal-reporting-for-each-risk-type, liquidity-stress-test-reports-go-to-the-sbv-within-30-days-of-quarter-end]
+related: [tt83-annual-internal-audit-report-is-approved-by-the-supervisory-board-and-sent-within-60-days]
 ---
 
 [[circular-83-2025-tt-nhnn-internal-control-systems-of-banks|TT83]] yêu cầu ngân hàng gửi Ngân hàng Nhà nước (NHNN) mỗi năm một báo cáo quản lý rủi ro theo mẫu Phụ lục II, trong 90 ngày kể từ ngày kết thúc năm tài chính (tt83_2025_sbv, Điều 9, khoản 2, điểm b, d.351) (tt83_2025_sbv, Điều 9, khoản 3, điểm a, d.359) (tt83_2025_sbv, Phụ lục II, phần đầu, d.2036–2051).

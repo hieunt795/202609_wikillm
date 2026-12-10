@@ -2,14 +2,14 @@
 title: stable-retail-deposits-run-off-at-5-percent-and-less-stable-and-foreign-currency-at-10-percent-in-tt50
 type: concept
 tags: [vietnam, tt50, lcr, retail-deposits, run-off-rates, deposit-insurance]
-sources: [tt50_2026_sbv]
+sources: [tt50_2026_sbv, basel_lcr]
 status: draft
-last_updated: 2026-11-14
+last_updated: 2026-12-10
 reviewed: 2026-11-14
 reviewed_by: model
 part_of: [liquidity-coverage-ratio-lcr]
-analogous: [sme-deposits-up-to-30-billion-dong-run-off-like-retail-deposits-in-tt50, tt50-nsfr-asf-weights-retail-and-sme-funding-at-95-and-90-percent-with-100-percent-for-non-withdrawable-term-deposits, lcr-retail-deposits-split-into-stable-and-less-stable-portions-with-run-off-floors]
-related: [liquidity-stress-scenarios-use-10-years-of-history-and-run-off-rates-no-lower-than-the-circular, term-funding-with-over-30-days-remaining-leaves-the-outflow-only-when-no-withdrawal-is-possible-within-30-days]
+analogous: [sme-deposits-up-to-30-billion-dong-run-off-like-retail-deposits-in-tt50, tt50-nsfr-asf-weights-retail-and-sme-funding-at-95-and-90-percent-with-100-percent-for-non-withdrawable-term-deposits, lcr-retail-deposits-split-into-stable-and-less-stable-portions-with-run-off-floors, stable-retail-deposits-run-off-at-5-percent-or-3-percent-under-effective-deposit-insurance]
+related: [liquidity-stress-scenarios-use-10-years-of-history-and-run-off-rates-no-lower-than-the-circular, term-funding-with-over-30-days-remaining-leaves-the-outflow-only-when-no-withdrawal-is-possible-within-30-days, tt50-copies-basel-deposit-and-wholesale-run-off-rates-but-drops-the-national-discounts-and-quantifies-the-qualitative-tests]
 ---
 
 TT50 áp hệ số rút tiền 5% cho tiền gửi bán lẻ ổn định và 10% cho tiền gửi bán lẻ kém ổn định trong [[liquidity-coverage-ratio-lcr|LCR]] (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 2.2 và 3.2, d.1460, d.1466). Cách chuẩn Basel chia hai phần này và đặt mức sàn nằm ở trang [[lcr-retail-deposits-split-into-stable-and-less-stable-portions-with-run-off-floors]]. Khách hàng bán lẻ là cá nhân, tổ hợp tác và hộ kinh doanh tại ngân hàng, không gồm doanh nghiệp tư nhân và tổ chức khác không có tư cách pháp nhân (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 1.1, d.1432–1434).
@@ -19,5 +19,9 @@ Tiền gửi bán lẻ tính vào LCR được phân loại thành tiền gửi 
 Tiền gửi kém ổn định là phần còn lại. Số dư vượt giới hạn bảo hiểm của một khoản tiền gửi thuộc nhóm này (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 2.1b, d.1456), và mọi tiền gửi bán lẻ khác không đủ điều kiện ổn định cũng vậy (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 3.1, d.1464). Tiền gửi bán lẻ bằng ngoại tệ, tức bất kỳ tiền tệ nào không phải VNĐ, luôn là tiền gửi kém ổn định (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 1.3, d.1444).
 
 Trong biểu mẫu tính dòng ra, hai loại này nằm ở mục 1.1 và 1.2 với hệ số 5% và 10% (tt50_2026_sbv, Phụ lục I, Phần B, mục VII, d.1810–1811). Khi kiểm tra sức chịu đựng, ngân hàng phải chia tiền gửi kém ổn định thành các nhóm rủi ro tương đồng để đặt hệ số rút tiền khác nhau theo quy định nội bộ (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 3.3, d.1468), xem [[liquidity-stress-scenarios-use-10-years-of-history-and-run-off-rates-no-lower-than-the-circular]]. Tiền gửi của doanh nghiệp nhỏ và vừa đủ điều kiện dùng cùng hai hệ số, xem [[sme-deposits-up-to-30-billion-dong-run-off-like-retail-deposits-in-tt50]]. Điều kiện để một khoản tiền gửi có kỳ hạn dài còn được loại khỏi dòng ra nằm ở [[term-funding-with-over-30-days-remaining-leaves-the-outflow-only-when-no-withdrawal-is-possible-within-30-days]]. Mức bảo hiểm tiền gửi cụ thể không nêu trong phần này của TT50.
+
+Điều kiện ổn định của TT50 cụ thể hơn của chuẩn Basel. Basel chỉ đòi người gửi có quan hệ khác với ngân hàng khiến việc rút tiền rất khó xảy ra, hoặc tiền nằm trong tài khoản giao dịch, ở trang [[stable-retail-deposits-run-off-at-5-percent-or-3-percent-under-effective-deposit-insurance]] (basel_lcr, LCR40, Cash outflows – Retail deposit run-off, 40.7, d.827). TT50 đổi hai điều kiện đó thành khoản vay trung hoặc dài hạn và tài khoản thanh toán có giao dịch trong 6 tháng. Basel cho quốc gia, khu vực áp 3% cho tiền gửi ổn định khi cơ chế bảo hiểm tiền gửi đạt thêm ba tiêu chí (basel_lcr, LCR40, Cash outflows – Retail deposit run-off, 40.11, d.845). Basel cũng yêu cầu cơ quan giám sát lập thêm các nhóm kém ổn định, mỗi nhóm từ 10% trở lên, và công bố các tỷ lệ đó (basel_lcr, LCR40, Cash outflows – Retail deposit run-off, 40.13, d.863). TT50 không có mức 3% và chỉ dùng một mức 10% trong LCR; việc chia nhóm kém ổn định chỉ có trong kiểm tra sức chịu đựng theo quy định nội bộ (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 3.2 và 3.3, d.1466–1468).
+
+Với tiền gửi ngoại tệ, Basel để cơ quan giám sát quyết định hệ số và chỉ coi là kém ổn định khi có lý do tin chúng biến động hơn tiền gửi nội tệ (basel_lcr, LCR40, Cash outflows – Retail deposit run-off, 40.15, d.867). TT50 xếp mọi tiền gửi bán lẻ ngoại tệ vào nhóm kém ổn định (tt50_2026_sbv, Phụ lục I, Phần B, mục II khoản 1.3, d.1444). Các khác biệt hệ số dòng ra của tiền gửi và vốn bán buôn giữa hai văn bản được tổng hợp ở [[tt50-copies-basel-deposit-and-wholesale-run-off-rates-but-drops-the-national-discounts-and-quantifies-the-qualitative-tests]].
 
 Phía NSFR dùng cùng phân loại ổn định và kém ổn định với hệ số ASF 95% và 90% (tt50_2026_sbv, Phụ lục II, Phần A, mục II khoản 9, d.2047–2055), xem [[tt50-nsfr-asf-weights-retail-and-sme-funding-at-95-and-90-percent-with-100-percent-for-non-withdrawable-term-deposits]].

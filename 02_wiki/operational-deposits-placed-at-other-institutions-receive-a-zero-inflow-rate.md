@@ -9,7 +9,7 @@ reviewed: 2026-10-13
 reviewed_by: model
 part_of: [total-expected-cash-inflows]
 contrasts: [operational-deposits]
-analogous: [deposits-within-cooperative-bank-networks-run-off-at-25-percent-under-a-mutual-protection-scheme]
+analogous: [deposits-within-cooperative-bank-networks-run-off-at-25-percent-under-a-mutual-protection-scheme, operational-and-correspondent-deposits-placed-with-other-institutions-run-in-at-0-percent-except-the-excess-in-tt50]
 related: [correspondent-banking, clearing-custody-and-cash-management-relationships-define-qualifying-operational-activities]
 ---
 
@@ -18,3 +18,5 @@ Tiền gửi mà ngân hàng giữ ở tổ chức tài chính khác cho mục �
 Ngân hàng dùng cùng phương pháp như ở vế dòng ra để xác định khoản tiền gửi của mình ở tổ chức khác có phải tiền gửi vận hành hay không (basel_lcr, LCR40, Cash inflows – other inflows by counterparty, 40.89, d.1376). Nguyên tắc chung là đối xứng: nếu ngân hàng nhận tiền gửi xếp khoản đó là vận hành thì ngân hàng gửi cũng xếp như vậy (basel_lcr, LCR40, Cash inflows – other inflows by counterparty, 40.89, d.1376). Có một điểm không đối xứng: ở vế dòng ra, tiền gửi huy động từ hoạt động [[correspondent-banking|ngân hàng đại lý]] bị loại khỏi cách xử lý vận hành, nhưng tiền gửi đặt vì mục đích ngân hàng đại lý vẫn được coi là giữ cho mục đích vận hành và chịu dòng vào 0% (basel_lcr, LCR40, Cash inflows – other inflows by counterparty, 40.89, d.1376).
 
 Tỷ lệ 100% được áp cho phần mà ngân hàng xác định được là số dư thừa, tức không gắn với mục đích vận hành và rút được trong 30 ngày (basel_lcr, LCR40, Cash inflows – other inflows by counterparty, 40.89, d.1376). Tiền gửi ở tổ chức trung tâm của một mạng lưới ngân hàng hợp tác xã theo cùng cách xử lý: ngân hàng gửi không tính dòng vào nào cho các khoản này (basel_lcr, LCR40, Cash inflows – other inflows by counterparty, 40.90, d.1378), như ở trang [[deposits-within-cooperative-bank-networks-run-off-at-25-percent-under-a-mutual-protection-scheme]].
+
+Quy định tương ứng của TT50 nằm ở trang [[operational-and-correspondent-deposits-placed-with-other-institutions-run-in-at-0-percent-except-the-excess-in-tt50]].

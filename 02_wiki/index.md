@@ -1250,6 +1250,10 @@
 
 **So sánh TT50 và Basel về LCR (analysis)**
 - [[tt50-and-basel-share-the-lcr-formula-30-day-horizon-and-75-percent-inflow-cap]] — trùng khớp: công thức, chân trời 30 ngày, trần 75%, chống tính trùng
+- [[tt50-copies-basel-deposit-and-wholesale-run-off-rates-but-drops-the-national-discounts-and-quantifies-the-qualitative-tests]] — hệ số dòng ra tiền gửi, vốn bán buôn: trùng Basel; bỏ mức 3% và 20%, lượng hoá phép thử, gán tài sản bảo đảm ngược chiều
+- [[tt50-copies-basel-derivative-and-collateral-outflows-but-omits-the-substitution-rule-and-narrows-the-netting-exceptions]] — phái sinh, tài sản bảo đảm: sáu hệ số trùng Basel; bỏ quy tắc thay thế 40.55, thu hẹp ngoại lệ bù trừ, cố định 25% cho tài sản không phải HQLA
+- [[tt50-copies-basel-facility-and-lending-rules-but-fixes-the-contingent-funding-rates-basel-leaves-to-national-discretion]] — hạn mức cam kết, nghĩa vụ giải ngân, nghĩa vụ tiềm ẩn: bảng hạn mức và phép thử 50% trùng Basel; TT50 cố định tỷ lệ tiềm ẩn Basel để quốc gia đặt
+- [[tt50-copies-basel-inflow-rates-but-quantifies-the-performing-test-and-drops-the-short-cover-and-open-maturity-rules]] — dòng vào: mọi hệ số trùng Basel; TT50 lượng hoá phép thử trả nợ đầy đủ, bỏ cột bán khống, khoản vay không kỳ hạn, mạng lưới hợp tác xã và ô quyền quyết định quốc gia
 - [[tt50-makes-the-lcr-minimum-a-binding-threshold-with-penalties-where-basel-lets-banks-draw-down-hqla-in-stress]] — khác: tính ràng buộc, nhịp báo cáo, ngưỡng cảnh báo sớm; trùng ở nội dung giải trình và công cụ giám sát
 - [[tt50-binds-the-solo-vnd-equivalent-lcr-while-basel-applies-a-consolidated-ratio-in-one-reporting-currency]] — khác: cấp riêng lẻ và quy VNĐ so với hợp nhất và một đồng tiền chung
 - [[tt50-and-basel-hqla-operational-requirements-overlap-closely-except-for-the-periodic-monetisation-test]] — HQLA: mười điểm khớp, hai điểm khác (thử bán định kỳ, tài sản bị ràng buộc một phần)

@@ -2284,3 +2284,37 @@ Cụm A (d.772–1274) đã đối chiếu xong với bản chuẩn hoá; kế t
 ## [2026-12-10:19-14-28] ingest | basel_lcr LCR99
 - Không trang mới; sửa 7 chú thích 99.1 theo bản chuẩn hoá (high-quality-liquid-assets-hqla, the-hqla-stock-weights-…, lcr-cash-outflows-…, lcr-cash-inflows-…, liquidity-coverage-ratio-lcr); gỡ ⚠️ Conflict BBB− ở the-hqla-stock-weights-… (người dùng duyệt: d.1466 ghi "A+ and BBB-", khớp 30.45).
 - basel_lcr: 8 chunk phu, 1 mien, đối chiếu xong toàn bộ với bản chuẩn hoá; xoá mục _inbox 2026-12-08 về chú thích cũ LCR99.
+
+## [2026-12-10:19-30-39] lint | 1280 trang
+- Mục: K4, C58, O0, S33, L0, R5, G3, I27; báo nguồn: 2 file lệch byte, 5 file thiếu (4 file thay bằng bản _normalized khác nội dung), 35 file chưa kê.
+- Đã sửa: R1–R5 (0 cặp lệch), I1, I4, I6, I19, I27 (xoá), I22 (repurchase-agreement sources), I17 (+1 câu Basel 40.52, +1 link); G1 chưa sửa vì không phải đổi tên thuần.
+- Báo cáo: Claude outputs/lint-2026-12-10-1280.md
+
+## [2026-12-10:19-32-17] lint | G1 đăng ký lại nguồn alm
+- Đính chính mục lint trước: G1 làm một phần; bản kê alm thay 3 dòng LQ10, LQ20, ssm-list2019 bằng bản _normalized mới (đo bytes, dòng, sha256), tổng alm 934 KB / 6.724 dòng.
+- Chưa làm: SRP50 (basel_srp50) bản mới lệch số dòng so với 161 chú thích trên 29 trang, cần nạp lại như basel_lcr; --verify-sources còn 4 lệch/thiếu, 32 chưa kê.
+
+## [2026-12-10:19-43-21] research | tt50 vs basel lcr run-off — map
+- Map: 50 node, 4 sub (S1 tiền gửi và vốn bán buôn 14, S2 phái sinh và TSBĐ 12, S3 hạn mức và nghĩa vụ tiềm ẩn 10, S4 dòng vào 13), 10 node rìa
+- Từ các mục I lint 2026-12-10: I5 đã có trên wiki; I7 chờ basel_srp50 ổn định dòng
+- Báo cáo: Claude outputs/research-map-tt50-vs-basel-lcr-run-off.md
+
+## [2026-12-10:20-04-16] research | tt50 vs basel lcr run-off — S1
+- Deep: S1, đọc 14, enrich 6 trang TT50
+- 14 C, 4 L, 1 N (tt50-copies-basel-deposit-and-wholesale-run-off-rates-…); inbox: xoá I5, thu hẹp I10; chặn: không
+- Báo cáo: Claude outputs/research-2026-12-10-tt50-vs-basel-lcr-run-off-S1.md
+
+## [2026-12-10:20-38-38] research | tt50 vs basel lcr run-off — S2
+- Deep: S2, đọc 12, enrich 6 trang TT50
+- 13 C, 6 L, 1 N (tt50-copies-basel-derivative-and-collateral-outflows-…); chặn: không
+- Báo cáo: Claude outputs/research-2026-12-10-tt50-vs-basel-lcr-run-off-S2.md
+
+## [2026-12-10:20-45-46] research | tt50 vs basel lcr run-off — S3
+- Deep: S3, đọc 10, enrich 3 trang TT50
+- 7 C, 5 L, 1 N (tt50-copies-basel-facility-and-lending-rules-…); inbox: bỏ việc (3) mục B2; chặn: không
+- Báo cáo: Claude outputs/research-2026-12-10-tt50-vs-basel-lcr-run-off-S3.md
+
+## [2026-12-10:21-21-56] research | tt50 vs basel lcr run-off — S4
+- Deep: S4, đọc 13, enrich 6 trang TT50; map xong cả 4 sub
+- 6 C, 7 L, 1 N (tt50-copies-basel-inflow-rates-…); inbox: bỏ việc (1) mục phần C; chặn: không
+- Báo cáo: Claude outputs/research-2026-12-10-tt50-vs-basel-lcr-run-off-S4.md

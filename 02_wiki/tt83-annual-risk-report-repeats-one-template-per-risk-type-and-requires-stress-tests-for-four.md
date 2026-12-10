@@ -7,9 +7,8 @@ status: draft
 last_updated: 2026-11-18
 part_of: [tt83-annual-risk-management-report-to-the-sbv-covers-risk-policy-and-seven-risk-types]
 related: [credit-risk, market-risk, concentration-risk, operational-risk, model-risk, tt83-outsourcing-technology-and-insurance-support-operational-risk-management-without-shifting-the-banks-responsibility]
-driven_by: [tt83-liquidity-stress-tests-run-idiosyncratic-system-wide-and-combined-scenarios, tt83-business-continuity-plans-cover-data-loss-it-failure-and-force-majeure-and-are-tested-annually, contingency-funding-plan, tt83-models-are-tiered-high-medium-or-low-risk-and-irb-models-are-high-risk-by-default, tt83-in-house-models-are-validated-before-use-on-material-change-and-at-least-annually]
-has_part: [tt83-irrbb-reporting-runs-quarterly-internally-and-annually-to-the-sbv]
-governed_by: [tt83-credit-and-market-risk-stress-tests-use-sensitivity-scenario-or-reverse-analysis]
+driven_by: [tt83-liquidity-stress-tests-run-idiosyncratic-system-wide-and-combined-scenarios, tt83-business-continuity-plans-cover-data-loss-it-failure-and-force-majeure-and-are-tested-annually, tt83-models-are-tiered-high-medium-or-low-risk-and-irb-models-are-high-risk-by-default, tt83-in-house-models-are-validated-before-use-on-material-change-and-at-least-annually, tt83-credit-and-market-risk-stress-tests-use-sensitivity-scenario-or-reverse-analysis]
+has_part: [tt83-irrbb-reporting-runs-quarterly-internally-and-annually-to-the-sbv, contingency-funding-plan]
 contrasts: [tt83-internal-model-risk-reports-run-at-least-annually-with-six-items]
 ---
 

@@ -2,7 +2,7 @@
 title: repurchase-agreement
 type: concept
 tags: [monetary-policy, money-market, central-bank-operations]
-sources: [bindseil_monetary_policy, cargill_central_bank_policy, clippings, fixed_income_during]
+sources: [clippings, fixed_income_during]
 status: stable
 last_updated: 2026-11-17
 reviewed: 2026-11-17
