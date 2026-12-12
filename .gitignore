@@ -4,6 +4,7 @@
 
 # Cấu hình máy cục bộ (chứa đường dẫn người dùng)
 .claude/settings.local.json
+/.claude/local/
 
 # OS
 .DS_Store

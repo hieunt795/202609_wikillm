@@ -65,7 +65,7 @@ $H --graph                  # sau khi --all sạch
 
 - Tạo trang mới cho khái niệm đã có trang dưới tên khác → wiki phình mà không hợp nhất. Bảng merge ở bước 2 là chỗ chặn.
 - Gộp cả cụm chủ đề vào 1 trang dài → vi phạm Atomic. Cần heading để tách ý nghĩa là phải tách trang.
-- Sao chép nguyên văn nguồn → công thức giữ ký hiệu được, phần diễn giải phải viết lại.
+- Sao chép nguyên văn nguồn → công thức giữ ký hiệu được, phần diễn giải phải viết lại. Ngoại lệ bcbs144 (§7 luật 4): chép nguyên văn bằng script từ đúng dòng nguồn, không gõ lại; `--quotes` phải sạch.
 - Dồn link thành mục "xem thêm" cuối trang.
 - Bỏ qua bước 2 vì "nguồn đơn giản".
 - Tự ghi `bỏ qua:` cho mục người dùng chưa duyệt → cổng coverage mất tác dụng.

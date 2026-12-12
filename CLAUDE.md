@@ -26,11 +26,16 @@ Wiki tri thức 3 lớp theo mô hình Karpathy, kèm 1 vùng trạng thái ph�
 | Ý tưởng dang dở | `_inbox.md` (§11) |
 | Báo cáo lint, audit, research | `Claude outputs/` (§3) |
 
+## Git
+
+- Commit message viết bằng tiếng Việt, giữ prefix Conventional Commits tiếng Anh (`feat(wiki): …`). Quy tắc này thay quy định commit tiếng Anh của cấu hình global.
+- Thủ tục đóng phiên chuẩn: ghi handoff, `git add`, commit, push. Khi người dùng yêu cầu "handoff + commit/push", làm cả bốn bước trong một lượt theo `/close-session` (`.claude/skills/close-session/SKILL.md`). Không có yêu cầu đó thì không commit, không push.
+
 ## Quy tắc bắt buộc — không vi phạm trong mọi trường hợp
 
 1. **Không bao giờ sửa nội dung trong `01_sources/`.** Không ngoại lệ: không sửa, không thêm file, không đổi tên, không xoá, không đổi ký tự xuống dòng. Mọi thứ agent cần ghi về một nguồn đều đi ra `03_state/` (§3, §10).
 2. **Không tự xử lý mâu thuẫn giữa hai nguồn.** Đánh dấu `⚠️ Conflict` kèm cả hai claim và nguồn, rồi chờ người xử lý.
-3. **Mọi thay đổi claim trong `02_wiki/` đi qua một lần duyệt danh sách thay đổi**: ý chính và bảng merge ở ingest, proposal ở research, mã mục ở lint, trang `type: analysis` ở query. Ngoại lệ duy nhất: `/review-node` sửa claim cho khớp chính nguồn nó dẫn. Sổ sách agent tự làm, không hỏi: `index.md`, backlink, stub, bản kê, state file, loại quan hệ của link (§6).
+3. **Mọi thay đổi claim trong `02_wiki/` đi qua một lần duyệt danh sách thay đổi**: ý chính và bảng merge ở ingest, proposal ở research, mã mục ở lint, trang `type: analysis` ở query. Ngoại lệ duy nhất: `/review-node` sửa claim cho khớp chính nguồn nó dẫn. Sổ sách agent tự làm, không hỏi: `index.md`, backlink, stub, bản kê, state file, loại quan hệ của link (§6). Chỉ sửa trong phạm vi đề xuất đã duyệt; thay đổi thêm phải nêu rõ và xin duyệt trước khi áp. Lời duyệt mơ hồ (ví dụ "duyệt") khi có nhiều đề xuất đang chờ thì hỏi lại nó áp cho đề xuất nào.
 4. Mỗi operation ghi đúng 1 mục vào **cuối** `log.md`, dạng `## [YYYY-MM-DD:hh-MM-ss] <op> | <tiêu đề>` + tối đa 3 dòng (§12). Lập luận không nằm trong log.
 
 ## Khởi động
@@ -63,4 +68,5 @@ Các lệnh theo nhu cầu (`--backlinks`, `--neighbors`, `--relations`, `--map`
 ## Ghi chú vận hành
 
 - Không sửa `00_schema.md` / `CLAUDE.md` / skill vụn vặt từng lần — gộp theo batch để giữ prompt cache ổn định.
+- Lập lại bản kê `03_state/_sources_manifest.md` hoặc kiểm độ phủ một thư mục nguồn (ví dụ `01_sources/alm/`): liệt kê mọi file trong thư mục, không chỉ file đã có trong bản kê.
 - `python "Claude outputs/log_questions.py"` — ghi câu hỏi của người dùng vào `.claude/local/question-logger/questions.jsonl`; chỉ chạy khi người dùng yêu cầu (local-only). Tuỳ chọn: `--input <file.json|jsonl>`, `--dry-run`.

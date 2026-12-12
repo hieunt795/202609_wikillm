@@ -2412,3 +2412,7 @@ Giữ lại (title thiếu nội dung, ghi _inbox): …-assumptions-are-set-cons
 ## [2026-12-12:22-35-24] review | 2 trang
 Đổi title theo duyệt: …-seventeen-areas thành …-seventeen-areas-and-tested-for-sensitivity; …-combine-…-counterparty-responses thành liquidity-stress-scenarios-and-assumptions-cover-design-shocks-assumptions-behavioural-responses-and-review.
 Sửa link ở 12 file 02_wiki; tổng link giữ 7121. Đặt reviewed cả hai; 8/8 trang Principle 10 đã đạt. Hai mục _inbox đã xử lý, để lint xoá.
+
+## [2026-12-12:23-14-21] schema | Ngoại lệ chép nguyên văn bcbs144 và lệnh --quotes
+§7 luật 4, wiki-pages.md, review-node, ingest: thêm ngoại lệ nguyên văn + Dịch + Ý nghĩa theo decisions.md 2026-12-12.
+validate_wiki_page.py: thêm --quotes; hook và --all chặn nguyên văn bcbs144 lệch dòng nguồn; --lint gồm --quotes. Kiểm: 38/38 trích đoạn bcbs144 khớp.

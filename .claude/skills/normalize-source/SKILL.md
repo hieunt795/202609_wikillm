@@ -26,6 +26,7 @@ File `.md` trong `01_sources/` là bản chuyển đổi từ `.docx` hoặc PDF
 ### 1. Xác định cặp file
 
 - Người dùng cho đường dẫn `.md`. Tìm `.docx` cùng thư mục; nhiều file thì hỏi file nào là gốc.
+- Xác nhận `.docx`/PDF là cùng văn bản với `.md` (tiêu đề, số hiệu, đoạn đầu và đoạn cuối) trước khi đối chiếu. Không phải cùng văn bản thì dừng và báo người dùng.
 - Lấy `source id` trong `03_state/_sources_manifest.md` (cột đường dẫn). Nguồn chưa kê thì bỏ `--wiki`/`--source-id`.
 - Không có `.docx`: vẫn chạy được bước 2 chỉ với `--md` (mục A, C, E, F) và nói rõ là không đối chiếu được nội dung.
 - File `.doc` cũ hoặc `.docx` có tracked changes: gọi skill `docx` để chuyển đổi hoặc chấp nhận thay đổi, ghi kết quả vào scratchpad, rồi dùng bản đó làm `--docx`. Không ghi bản chuyển đổi vào `01_sources/`.
@@ -161,6 +162,9 @@ python -I scripts/anchors_by_marker.py --src <scratchpad>/nested.md --out "Claud
 - `anchors_by_marker.py` suy cấp từ loại ký hiệu (`1.`, `a)`, `a.1.`, `(i)`), không từ độ thụt. Điều của văn bản ban hành nằm trước Điều đầu tiên của văn bản được ban hành (`**Điều 1.** Ban hành kèm theo…`) mang tiền tố `--preamble-prefix`, để `QĐ.Đ1` không trùng `Đ1`. Điểm nằm ngoài Điều (thuyết minh, biểu mẫu) lấy đường dẫn từ nhãn heading, mở đầu bằng khóa của `--section-key`.
 - `--dieu-word` thêm một từ đọc như "Điều" khi chính docx gõ sai (`Điền 11.`); ghi vào báo cáo đó là diễn giải.
 - Sau hai script: dựng bản cuối bằng pandoc (`pandoc -f gfm -t html`) và kiểm không có `<pre>` (dòng thụt từ 4 dấu cách nằm ngoài danh sách sẽ thành khối code).
+- Comment đánh dấu trang (`<!-- trang n -->` và tương tự) không được làm vỡ danh sách hay tạo khối code: thụt nó theo mục chứa nó, hoặc đặt cuối dòng của mục.
+
+**Người dùng kiên quyết ghi output.** Bản chuẩn hóa giống hệt nguồn từng byte vẫn ghi ra `Claude outputs/` nếu người dùng yêu cầu: nhắc một lần là không có thay đổi, rồi ghi, không từ chối lại.
 
 ### 5. Kiểm sau khi ghi
 

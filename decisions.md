@@ -408,3 +408,9 @@ Schema chỉ giữ luật; lý do dời về đây theo từng mục.
 - **Bản quyền:** dòng 4 của nguồn chỉ cho phép trích hoặc dịch đoạn ngắn ("Brief excerpts"). Người dùng đã được nêu rủi ro và chọn chép toàn bộ.
 - **Phạm vi "Ý nghĩa:":** từ chữ "Ý nghĩa:" tới hết đoạn văn đó là giải thích của wiki, không có nguồn; `/review-node` đối chiếu nguyên văn và đoạn "Dịch:", không đối chiếu phần "Ý nghĩa:".
 - **Làm thử:** Principle 10 trước (2026-12-12); các Principle khác làm sau khi người dùng xem mẫu.
+
+## [2026-12-12] Batch quy tắc: Git, phạm vi duyệt, thuật ngữ, normalize-source
+
+- **Quyết định (người dùng):** commit message tiếng Việt, giữ prefix Conventional Commits tiếng Anh; "handoff + commit/push" chạy trọn trong một lượt (`CLAUDE.md` mục Git, `close-session/SKILL.md`).
+- **Đặt theo nơi chịu trách nhiệm, không dồn vào `CLAUDE.md`:** phạm vi duyệt và lời duyệt mơ hồ vào Quy tắc 3; quy ước trang (thuật ngữ, claim chỉ từ nguồn đã ingest, tự quy chiếu, 250 từ, B04 trực tiếp) vào `.claude/rules/wiki-pages.md`; kiểm cùng văn bản, comment đánh dấu trang, ghi output giống hệt vào `normalize-source/SKILL.md`.
+- **250 từ/đoạn giữ là ngưỡng mềm** như §4; `00_schema.md` không đổi.

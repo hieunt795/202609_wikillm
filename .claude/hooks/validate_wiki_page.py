@@ -28,9 +28,13 @@ Che do:
                         sot (G4) va nhom §7 luat 6 (giong khuyen nghi, nhan manh vai tro
                         khong kem so, tu quy chieu toi trang/nguon). Khong doi so -> tat ca
                         trang. Tin hieu tho cho lint doc tay, khong phan quyet.
+  - --quotes [p]      : trich doan tieng Anh trong ngoac kep dung truoc chu thich (sid, ..., d.N)
+                        phai khop tung ky tu dong nguon; khoi `> "..."` phai bang ca dai dong.
+                        Nguon trong VERBATIM_SOURCES (bcbs144): lech -> exit 2, hook va --all cung
+                        chan. Nguon khac: chi in ung vien de doc tay.
   - --now             : gio Viet Nam dang YYYY-MM-DD:hh-MM-ss cho log.md (§12).
   - --lint            : chay gop --all, --verify-sources, --coverage, --size, --style,
-                        --ocr, --relations, --graph --no-save va in mot bang tong (buoc 1 cua lint).
+                        --ocr, --quotes, --relations, --graph --no-save va in mot bang tong (buoc 1 cua lint).
   - --graph [--no-save] : do thi quan he (§6): so xep hang, do manh cap nhom voi
                         03_state/_graph_snapshot.tsv va link mat / doi loai voi HEAD cua git,
                         in thong bao, luu anh chup moi. Chay sau moi operation co ghi trang.
@@ -68,6 +72,14 @@ RELATION_FIELDS = ["part_of", "has_part", "governs", "governed_by", "drives", "d
 CITATION_RULE_FROM = datetime.date(2026, 9, 14)
 
 DEBUG = os.environ.get("WIKI_HOOK_DEBUG") == "1"
+
+PARA_SOFT_LIMIT = 250  # §4: nguong mem, vuot thi xem xet tach trang
+
+
+def long_paras(body, limit=PARA_SOFT_LIMIT):
+    """(so tu, 8 tu dau) cua moi doan vuot nguong mem (§4)."""
+    paras = [p.split() for p in body.split("\n\n") if p.strip()]
+    return [(len(p), " ".join(p[:8])) for p in paras if len(p) > limit]
 
 
 def bail(exc):
@@ -349,7 +361,133 @@ def check(path, pages=None, longsrc=None, known=None):
                     % ", ".join(from_long)
                 )
 
+    # §7 luat 4 ngoai le: trich nguyen van cua nguon chep nguyen van phai khop dong nguon.
+    if wiki_dir_of(path):
+        try:
+            problems += quote_problems(path, body, os.path.dirname(wiki_dir_of(path)), VERBATIM_SOURCES)[0]
+        except Exception as exc:
+            if DEBUG:
+                sys.stderr.write("quote check loi: %s\n" % exc)
+
     return problems
+
+
+# §7 luat 4 ngoai le (decisions.md 2026-12-12): trich nguyen van tieng Anh phai khop
+# tung ky tu dong nguon ma chu thich tro toi. Chi xet trich doan "tieng Anh" (>= 3 tu,
+# khong dau tieng Viet) de khong bat nham thuat ngu tieng Viet trong ngoac kep.
+QUOTE_RE = re.compile(r'"([^"\n]{3,}?)"')
+QCITE_RE = re.compile(r"\(([a-z0-9_]+),([^()]*?)\bd\.(\d+)(?:\s*[–-]\s*(\d+))?[^()]*\)")
+VI_MARKS = set("ăâđêôơưáàảãạấầẩẫậắằẳẵặéèẻẽẹếềểễệíìỉĩịóòỏõọốồổỗộớờởỡợúùủũụứừửữựýỳỷỹỵ")
+_QSRC = {}
+# Nguon ap quy uoc chep nguyen van (decisions.md 2026-12-12): lech thi hook chan (exit 2).
+# Nguon khac: --quotes chi bao ung vien, vi trang cu dung ngoac kep cho cum thuat ngu.
+VERBATIM_SOURCES = {"bcbs144"}
+
+
+def q_norm(s):
+    s = s.strip()
+    s = re.sub(r"^>\s*", "", s)
+    s = re.sub(r"^[-*+]\s+", "", s)
+    s = re.sub(r"^\*\*\d+\.\*\*\s*", "", s)
+    return re.sub(r"\s+", " ", s.replace("**", "")).strip()
+
+
+def q_english(q):
+    return len(q.split()) >= 3 and not any(c in VI_MARKS for c in q.lower())
+
+
+def q_source(root, sid, inner):
+    """File nguon cua mot chu thich: theo 03_state/<sid>.md; nhieu file thi theo `file <ten>`."""
+    if sid not in _QSRC:
+        try:
+            _QSRC[sid] = cov_state(root, sid)[0]
+        except OSError:
+            _QSRC[sid] = []
+    files = _QSRC[sid]
+    if len(files) == 1:
+        return files[0]
+    m = re.search(r"\bfile\s+(.+?\.md)", inner) or re.search(r"\bfile\s+([^\s,]+)", inner)
+    if m:
+        name = m.group(1).strip()
+        hit = [p for p in files if os.path.basename(p).endswith(name)
+               or os.path.basename(p).endswith(name + ".md")]
+        return hit[0] if hit else None
+    return None
+
+
+def q_lines(path):
+    if path not in _QSRC:
+        with open(path, "rb") as fh:
+            _QSRC[path] = [x.decode("utf-8", "replace").rstrip("\r") for x in fh.read().split(b"\n")]
+    return _QSRC[path]
+
+
+def quote_problems(path, body, root, only=None):
+    """-> (van de, so trich doan da kiem). Khoi `> "..." (chu thich)` phai bang ca dai dong;
+    trich doan trong cau phai la chuoi con cua dai dong (dau ... / … tach thanh nhieu doan)."""
+    out, n = [], 0
+    for para in strip_code_fences(body).split("\n\n"):
+        para = para.strip()
+        block = para.startswith('> "')
+        prev = 0
+        for c in QCITE_RE.finditer(para):
+            seg, prev = para[prev:c.start()], c.end()
+            quotes = [q for q in QUOTE_RE.findall(seg) if q_english(q)]
+            if not quotes or (only is not None and c.group(1) not in only):
+                continue
+            f = q_source(root, c.group(1), c.group(2))
+            if not f or not os.path.isfile(f):
+                continue
+            a, b = int(c.group(3)), int(c.group(4) or c.group(3))
+            src = q_lines(f)
+            if a < 1 or b > len(src):
+                out.append("Chu thich d.%d-%d vuot do dai nguon %s (§7 luat 5)." % (a, b, c.group(1)))
+                continue
+            text = " ".join(q_norm(x) for x in src[a - 1:b] if x.strip())
+            for q in quotes:
+                n += 1
+                qn = q_norm(q)
+                if block and seg.startswith('> "') and len(quotes) == 1:
+                    ok = qn == text
+                else:
+                    ok = all(p.strip() in text for p in re.split(r"\.\.\.|…", qn) if p.strip())
+                if not ok:
+                    out.append(
+                        "Trich nguyen van khong khop %s d.%s (§7 luat 4, decisions.md 2026-12-12): \"%s\"\n"
+                        "  -> Chep lai dung tung ky tu tu dong nguon; khoi `> \"...\"` phai bang ca dai dong."
+                        % (c.group(1), a if a == b else "%d-%d" % (a, b), qn[:70]))
+    return out, n
+
+
+def cmd_quotes(root, wiki_dir, target=None):
+    """Kiem moi trich doan nguyen van tieng Anh voi dong nguon. Exit 2 neu co trich doan lech."""
+    names = [target if target.endswith(".md") else target + ".md"] if target else sorted(
+        f for f in os.listdir(wiki_dir) if f.lower().endswith(".md") and f.lower() != "index.md")
+    bad = soft = total = pages = 0
+    for f in names:
+        p = os.path.join(wiki_dir, f)
+        if not os.path.isfile(p):
+            sys.stderr.write("Khong co trang %s\n" % f)
+            sys.exit(2)
+        with open(p, encoding="utf-8-sig") as fh:
+            _, body = split_frontmatter(fh.read())
+        probs, n = quote_problems(p, body or "", root)
+        strict, _ = quote_problems(p, body or "", root, VERBATIM_SOURCES)
+        total += n
+        pages += 1 if n else 0
+        if strict:
+            bad += len(strict)
+            report(p, strict, sys.stdout)
+        loose = [x for x in probs if x not in strict]
+        if loose:
+            soft += len(loose)
+            sys.stdout.write("Ung vien (nguon ngoai %s, doc tay): %s\n" % (
+                ", ".join(sorted(VERBATIM_SOURCES)), os.path.basename(p)))
+            for x in loose:
+                sys.stdout.write("  - %s\n" % x.split("\n")[0])
+    sys.stdout.write("%d trich doan tieng Anh tren %d trang: %d lech o nguon chep nguyen van (%s), "
+                     "%d ung vien o nguon khac.\n" % (total, pages, bad, ", ".join(sorted(VERBATIM_SOURCES)), soft))
+    sys.exit(2 if bad else 0)
 
 
 def report(path, problems, stream=sys.stderr):
@@ -778,7 +916,7 @@ def cmd_coverage(root, wiki_dir, sid):
 
 def cmd_size(wiki_dir, target=None):
     """Trang hoac doan vu qua 1.000 tu / 250 tu (Atomic). Dau vao: trang.md hoac khong."""
-    words_threshold, para_threshold = 1000, 250
+    words_threshold, para_threshold = 1000, PARA_SOFT_LIMIT
     rows = []
     for f in sorted(os.listdir(wiki_dir)):
         if not f.lower().endswith(".md") or f.lower() == "index.md":
@@ -859,7 +997,7 @@ def cmd_lint():
     """Chay gop cac lenh quet, moi lenh mot dong tong. Chi tiet: chay rieng lenh do."""
     worst = 0
     sys.stdout.write("Lenh\tExit\tDong tong\n")
-    for c in ("--all", "--verify-sources", "--coverage", "--size", "--style", "--ocr",
+    for c in ("--all", "--verify-sources", "--coverage", "--size", "--style", "--ocr", "--quotes",
               "--relations", "--graph --no-save"):
         try:
             r = subprocess.run(
@@ -1062,6 +1200,8 @@ def main():
             cmd_lint()
         elif cmd == "--style":
             cmd_style(wiki, args[1] if len(args) > 1 else None)
+        elif cmd == "--quotes":
+            cmd_quotes(here, wiki, args[1] if len(args) > 1 else None)
         elif cmd in ("--graph", "--neighbors", "--relations", "--map"):
             import wiki_graph
             wiki_graph.run(cmd, args[1:], here, wiki)
@@ -1088,11 +1228,24 @@ def main():
     except Exception as exc:
         bail(exc)
 
+    try:
+        with open(path, encoding="utf-8-sig") as fh:
+            _, body = split_frontmatter(fh.read())
+        warn = "".join(
+            "Canh bao mem (§4): doan %d tu > %d (\"%s ...\"). Xem xet tach trang (§5); khong bat buoc sua.\n"
+            % (n, PARA_SOFT_LIMIT, head) for n, head in long_paras(body))
+    except Exception:
+        warn = ""
+
     if problems:
         report(path, problems)
+        sys.stderr.write(warn)  # kem canh bao, nhung exit 2 la do problems
         sys.stderr.write("Sua ngay truoc khi di tiep; khong de don toi luot lint.\n")
         sys.exit(2)
 
+    if warn:
+        sys.stdout.write(json.dumps({"hookSpecificOutput": {
+            "hookEventName": "PostToolUse", "additionalContext": warn}}))
     sys.exit(0)
 
 

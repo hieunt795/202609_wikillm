@@ -28,7 +28,7 @@ Review là **kiểm chứng nội dung khớp nguồn**. Không phải lint (lin
 | Mục | Đạt khi |
 |---|---|
 | Đúng nguồn | mỗi claim khớp nghĩa đoạn nguồn; không thêm điều nguồn không nói; không bỏ điều kiện/giới hạn làm đổi nghĩa; số liệu khớp |
-| Diễn đạt lại | không chép nguyên văn (§7 luật 4); không có token OCR |
+| Diễn đạt lại | không chép nguyên văn (§7 luật 4); không có token OCR. Trang thuộc ngoại lệ chép nguyên văn (bcbs144): thay bằng `--quotes <trang>` sạch, đoạn "Dịch:" đủ câu và đúng nghĩa từng câu tiếng Anh; đoạn "Ý nghĩa:" không đối chiếu nguồn, không đánh không đạt vì thiếu chú thích |
 | Liên kết | mỗi `[[link]]` có lý do đúng — trang đích thật sự nói điều câu văn gán cho nó; field quan hệ (§6) đã ghi thì khớp câu chứa link |
 | Title | mô tả đúng **toàn bộ** nội dung trang (§8, §5) |
 | Nhất quán | không mâu thuẫn với trang được link về cùng một điểm |
