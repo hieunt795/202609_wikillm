@@ -401,3 +401,10 @@ Schema chỉ giữ luật; lý do dời về đây theo từng mục.
 - **Ngoại lệ §7 luật 4:** chỉ câu liệt kê được chép nguyên văn; phần diễn giải khác vẫn viết lại.
 - **Câu "Ý nghĩa:" là giải thích của wiki, không có nguồn.** `reviewed: model` không bảo đảm các câu này; `/review-node` không đối chiếu chúng với nguồn và không đánh không đạt vì thiếu chú thích. Người dùng chọn cách này sau khi được nêu rủi ro trái §7 luật 5.
 - **Tách trang:** 17 giả định chia bốn trang nhóm theo cách chia sẵn có trên trang giả định (tài sản và thị trường, nguồn vốn, nghĩa vụ tiềm tàng, chuyển thanh khoản và vận hành); bốn cú sốc một trang riêng.
+
+## [2026-12-12] bcbs144: chép nguyên văn từng đoạn của Principle, kèm dịch và "Ý nghĩa:"
+
+- **Quyết định (người dùng):** mở rộng mục [2026-12-12] về danh sách nguyên văn. Với bcbs144, câu nguyên tắc và mọi đoạn đánh số của Principle 1–17 được chép nguyên văn tiếng Anh (khối trích `>` trong ngoặc kép, kèm chú thích dòng), rồi một đoạn "Dịch:" đủ câu và một đoạn "Ý nghĩa:". Lý do: bản viết lại trước bỏ sót chi tiết (ví dụ vế ngân hàng đại lý ở đoạn 101).
+- **Bản quyền:** dòng 4 của nguồn chỉ cho phép trích hoặc dịch đoạn ngắn ("Brief excerpts"). Người dùng đã được nêu rủi ro và chọn chép toàn bộ.
+- **Phạm vi "Ý nghĩa:":** từ chữ "Ý nghĩa:" tới hết đoạn văn đó là giải thích của wiki, không có nguồn; `/review-node` đối chiếu nguyên văn và đoạn "Dịch:", không đối chiếu phần "Ý nghĩa:".
+- **Làm thử:** Principle 10 trước (2026-12-12); các Principle khác làm sau khi người dùng xem mẫu.

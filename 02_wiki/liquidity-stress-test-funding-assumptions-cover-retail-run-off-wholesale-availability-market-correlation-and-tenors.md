@@ -7,11 +7,11 @@ status: draft
 last_updated: 2026-12-12
 reviewed: 2026-12-12
 reviewed_by: model
-part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas]
+part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas-and-tested-for-sensitivity]
 related: [run-off-rate, deposit-insurance, funding-stickiness-is-assessed-for-wholesale-providers-and-retail-deposits, secured-funding, unsecured-wholesale-funding, funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity]
 ---
 
-Bốn trong 17 giả định stress test của Principle 10 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] liên quan tới nguồn vốn: mức rút vốn bán lẻ, khả năng có vốn bán buôn, tương quan giữa các thị trường vốn, và kỳ hạn huy động (bcbs144, Principle 10, đoạn 103, d.451–467). Chúng thuộc [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas|danh sách giả định thận trọng của Principle 10]], vốn chỉ mang tính minh họa (bcbs144, Principle 10, đoạn 103, d.447).
+Bốn trong 17 giả định stress test của Principle 10 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] liên quan tới nguồn vốn: mức rút vốn bán lẻ, khả năng có vốn bán buôn, tương quan giữa các thị trường vốn, và kỳ hạn huy động (bcbs144, Principle 10, đoạn 103, d.451–467). Chúng thuộc [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas-and-tested-for-sensitivity|danh sách giả định thận trọng của Principle 10]], vốn chỉ mang tính minh họa (bcbs144, Principle 10, đoạn 103, d.447).
 
 Giả định thứ nhất là "the run-off of retail funding", tức mức rút vốn bán lẻ (bcbs144, Principle 10, đoạn 103, d.452). Ý nghĩa: đây là tỷ lệ tiền gửi dân cư bị rút trong kỳ căng thẳng, cùng ý với [[run-off-rate|tỷ lệ run-off]] mà LCR áp cho từng nhóm nợ. Vốn bán lẻ thường bám hơn vốn bán buôn nhưng vẫn rút nhanh khi uy tín ngân hàng giảm. Phần có [[deposit-insurance|bảo hiểm tiền gửi]] thường được giả định rút ít hơn, và cách đánh giá [[funding-stickiness-is-assessed-for-wholesale-providers-and-retail-deposits|độ bám của nguồn vốn theo Principle 5]] cho đầu vào của giả định này.
 

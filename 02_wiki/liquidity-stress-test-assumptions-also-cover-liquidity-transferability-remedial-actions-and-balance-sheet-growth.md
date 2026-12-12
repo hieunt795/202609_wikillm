@@ -7,11 +7,11 @@ status: draft
 last_updated: 2026-12-12
 reviewed: 2026-12-12
 reviewed_by: model
-part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas]
+part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas-and-tested-for-sensitivity]
 related: [intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion, liquidity-risk-is-monitored-at-entity-branch-and-group-level-regardless-of-lcr-scope, contingency-funding-plan, balance-sheet-evolution-assumptions-differentiate-run-off-static-and-dynamic-views]
 ---
 
-Ba trong 17 giả định stress test của Principle 10 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] không thuộc nhóm tài sản, nguồn vốn hay nghĩa vụ tiềm tàng: khả năng chuyển thanh khoản, biện pháp khắc phục, và tăng trưởng bảng cân đối (bcbs144, Principle 10, đoạn 103, d.451–467). Chúng thuộc [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas|danh sách giả định thận trọng của Principle 10]], vốn chỉ mang tính minh họa (bcbs144, Principle 10, đoạn 103, d.447).
+Ba trong 17 giả định stress test của Principle 10 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] không thuộc nhóm tài sản, nguồn vốn hay nghĩa vụ tiềm tàng: khả năng chuyển thanh khoản, biện pháp khắc phục, và tăng trưởng bảng cân đối (bcbs144, Principle 10, đoạn 103, d.451–467). Chúng thuộc [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas-and-tested-for-sensitivity|danh sách giả định thận trọng của Principle 10]], vốn chỉ mang tính minh họa (bcbs144, Principle 10, đoạn 103, d.447).
 
 Giả định thứ nhất là "the ability to transfer liquidity across entities, sectors and borders taking into account legal, regulatory, operational and time zone restrictions and constraints", tức khả năng chuyển thanh khoản giữa pháp nhân, khu vực (sectors) và quốc gia (borders), có tính đến ràng buộc pháp lý, quy định, vận hành và múi giờ (bcbs144, Principle 10, đoạn 103, d.463). Ý nghĩa: thặng dư ở công ty con hoặc chi nhánh nước ngoài có thể bị cơ quan quản lý, giám sát ngân hàng tại nước sở tại giữ lại, hoặc không chuyển kịp vì lệch múi giờ. Thanh khoản của tập đoàn không tự động là thanh khoản của từng pháp nhân, lý do của [[intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion|hạn mức nội tập đoàn theo Principle 6]] và của việc [[liquidity-risk-is-monitored-at-entity-branch-and-group-level-regardless-of-lcr-scope|theo dõi thanh khoản ở từng pháp nhân, chi nhánh]].
 

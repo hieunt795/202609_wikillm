@@ -7,11 +7,11 @@ status: draft
 last_updated: 2026-12-12
 reviewed: 2026-12-12
 reviewed_by: model
-part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas]
+part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas-and-tested-for-sensitivity]
 related: [haircut, the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds, foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility, standing-facilities-in-monetary-policy-operations, discount-window, hqla-operational-requirements, collateral-position-management]
 ---
 
-Bốn trong 17 giả định stress test của Principle 10 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] liên quan tới tài sản và thị trường: giá trị và thanh khoản của tài sản, chuyển đổi ngoại tệ, tiếp cận công cụ của ngân hàng trung ương, và khả năng vận hành để biến tài sản thành tiền (bcbs144, Principle 10, đoạn 103, d.451–467). Chúng thuộc [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas|danh sách giả định thận trọng của Principle 10]], vốn chỉ mang tính minh họa (bcbs144, Principle 10, đoạn 103, d.447).
+Bốn trong 17 giả định stress test của Principle 10 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] liên quan tới tài sản và thị trường: giá trị và thanh khoản của tài sản, chuyển đổi ngoại tệ, tiếp cận công cụ của ngân hàng trung ương, và khả năng vận hành để biến tài sản thành tiền (bcbs144, Principle 10, đoạn 103, d.451–467). Chúng thuộc [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas-and-tested-for-sensitivity|danh sách giả định thận trọng của Principle 10]], vốn chỉ mang tính minh họa (bcbs144, Principle 10, đoạn 103, d.447).
 
 Giả định thứ nhất là "asset market illiquidity and the erosion in the value of liquid assets", tức thị trường tài sản mất thanh khoản và giá trị tài sản thanh khoản bị bào mòn (bcbs144, Principle 10, đoạn 103, d.451). Ý nghĩa: lớp đệm được tính theo giá bán được trong căng thẳng, không theo giá lúc bình thường, và khối lượng bán được cũng bị giới hạn. Mức giảm giá đó là phần [[haircut]] áp lên tài sản, và nó quyết định quy mô thật của [[the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds|lớp đệm thanh khoản theo Principle 12]].
 

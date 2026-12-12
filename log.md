@@ -2393,3 +2393,22 @@ Cụm A (d.772–1274) đã đối chiếu xong với bản chuẩn hoá; kế t
 ## [2026-12-12:22-10-40] review | 1 trang
 - Đổi title liquidity-stress-test-contingent-claim-assumptions-cover-margin-calls-committed-lines-… → …-committed-and-received-lines-… (phủ giả định d.459); cập nhật index và trang giả định cha
 - Đạt (reviewed: model); --graph: 0 link mất mới; mục _inbox.md [2026-12-12] về title đã xử lý, chờ lint xoá
+
+## [2026-12-12:22-23-39] ingest | bcbs144 Principle 10 nguyên văn từng đoạn (làm thử)
+- Tạo 4 trang: liquidity-stress-tests-span-group-entities-… (đoạn 95–97), liquidity-stress-scenarios-reflect-bank-vulnerabilities-… (98–99), liquidity-stress-tests-link-market-and-funding-liquidity-… (100–102), liquidity-stress-tests-model-market-and-counterparty-behaviour-… (104–106); viết lại 4 trang: liquidity-stress-tests-cover-… (nguyên tắc, 94), …-assumptions-are-set-conservatively-… (103, 107), …-results-feed-… (108–109), liquidity-stress-scenarios-combine-… thành trang mục
+- Mỗi đoạn: nguyên văn chèn từ nguồn, Dịch, Ý nghĩa (decisions.md 2026-12-12); --graph: +4 trang, +28 link, 2 link mất có chủ đích (chuyển sang trang con)
+- Principle 10 phủ 100%; 8 trang chưa reviewed; Principle 1–9, 11–17 chờ người dùng xem mẫu
+
+## [2026-12-12:22-27-22] review | 5 trang
+Đạt: liquidity-stress-tests-cover-short-…, …-span-group-entities-…, …-reflect-bank-vulnerabilities-…, …-link-market-and-funding-…, …-model-market-and-counterparty-…; 13 khối nguyên văn khớp từng ký tự.
+Sửa dịch: d.423 thêm "trong tương lai" (future); d.427 "it is important" thay "phải"; d.441 "specifically take into account" thay "tính riêng".
+Còn lại: liquidity-stress-scenarios-combine-…, …-assumptions-are-set-conservatively-…, …-results-feed-limits-… để lượt sau.
+
+## [2026-12-12:22-29-03] review | 3 trang
+Đạt: liquidity-stress-test-results-feed-limits-…; 4 khối nguyên văn (d.447, 477, 481, 483) khớp từng ký tự.
+Sửa dịch: d.477 "certain factors" thành "một số yếu tố" (trước là "từng yếu tố").
+Giữ lại (title thiếu nội dung, ghi _inbox): …-assumptions-are-set-conservatively-… (thiếu đoạn 107), …-scenarios-combine-…-counterparty-responses (trang mục 98–107).
+
+## [2026-12-12:22-35-24] review | 2 trang
+Đổi title theo duyệt: …-seventeen-areas thành …-seventeen-areas-and-tested-for-sensitivity; …-combine-…-counterparty-responses thành liquidity-stress-scenarios-and-assumptions-cover-design-shocks-assumptions-behavioural-responses-and-review.
+Sửa link ở 12 file 02_wiki; tổng link giữ 7121. Đặt reviewed cả hai; 8/8 trang Principle 10 đã đạt. Hai mục _inbox đã xử lý, để lint xoá.

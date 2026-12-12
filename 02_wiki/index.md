@@ -953,10 +953,14 @@
 - [[funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity]] — Principle 7: đa dạng hóa nguồn và kỳ hạn vốn, tám nguồn vốn thay thế, rủi ro chứng khoán hóa
 - [[market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress]] — Principle 7: duy trì và thử khả năng tiếp cận thị trường, quan hệ nhà cấp vốn khi căng thẳng
 - [[intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8]] — Principle 8: hai mục tiêu và sáu yếu tố vận hành của quản lý thanh khoản trong ngày
-- [[liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]] — Principle 10: stress test định kỳ, kịch bản ngắn hạn và kéo dài, riêng và toàn thị trường; phạm vi, tần suất, vai trò ban điều hành
-- [[liquidity-stress-scenarios-combine-market-funding-currency-and-settlement-shocks-with-counterparty-responses]] — Principle 10: thiết kế kịch bản, bốn loại cú sốc, nhiều đồng tiền và hệ thống thanh toán, phản ứng đối tác, rà kịch bản định kỳ
+- [[liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]] — Principle 10: câu nguyên tắc và đoạn 94 nguyên văn, dịch, ý nghĩa
+- [[liquidity-stress-tests-span-group-entities-and-horizons-with-frequency-scaled-to-size-and-active-senior-management]] — Principle 10 đoạn 95–97: phạm vi tập đoàn và pháp nhân, tần suất, vai trò ban điều hành
+- [[liquidity-stress-scenarios-and-assumptions-cover-design-shocks-assumptions-behavioural-responses-and-review]] — Principle 10 mục Scenarios and assumptions (đoạn 98–107): trang mục nối các trang con
+- [[liquidity-stress-scenarios-reflect-bank-vulnerabilities-and-banker-judgement-beyond-historical-events]] — Principle 10 đoạn 98–99: kịch bản theo điểm yếu ngân hàng, phán đoán, giới hạn của lịch sử
+- [[liquidity-stress-tests-link-market-and-funding-liquidity-and-capture-needs-across-currencies-payment-systems-and-settlement-timing]] — Principle 10 đoạn 100–102: thanh khoản thị trường và nguồn vốn, nhiều đồng tiền, hệ thống, thời gian quyết toán
+- [[liquidity-stress-tests-model-market-and-counterparty-behaviour-and-scenarios-are-reviewed-regularly]] — Principle 10 đoạn 104–106: phản ứng thị trường, đối tác, đại lý, rà kịch bản định kỳ
 - [[liquidity-stress-scenarios-include-four-shocks-from-market-illiquidity-to-settlement-disruption]] — Principle 10 đoạn 99: bốn cú sốc nguyên văn, dịch và ý nghĩa
-- [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas]] — Principle 10: 17 giả định stress test thận trọng, phân tích độ nhạy
+- [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas-and-tested-for-sensitivity]] — Principle 10: 17 giả định stress test thận trọng, phân tích độ nhạy
 - [[liquidity-stress-test-asset-and-market-assumptions-cover-asset-value-erosion-monetisation-fx-and-central-bank-access]] — Principle 10 đoạn 103: 4 giả định tài sản và thị trường, nguyên văn, dịch và ý nghĩa
 - [[liquidity-stress-test-funding-assumptions-cover-retail-run-off-wholesale-availability-market-correlation-and-tenors]] — Principle 10 đoạn 103: 4 giả định nguồn vốn, nguyên văn, dịch và ý nghĩa
 - [[liquidity-stress-test-contingent-claim-assumptions-cover-margin-calls-committed-and-received-lines-vehicles-complex-products-and-rating-triggers]] — Principle 10 đoạn 103: 6 giả định nghĩa vụ tiềm tàng, nguyên văn, dịch và ý nghĩa
