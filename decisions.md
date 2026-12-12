@@ -394,3 +394,10 @@ Schema chỉ giữ luật; lý do dời về đây theo từng mục.
 - **Quyết định (người dùng):** trong `vbhn04_2022_sbv`, Mẫu B04/TCTD phương pháp trực tiếp, dòng 11 "(Tăng)/Giảm các công cụ tài chính phái sinh và các tài sản tài chính khác" có cột cách lấy số liệu dẫn chỉ tiêu "... các khoản nợ tài chính khác" (d.2229–2240). Đây là lỗi đánh máy; wiki ghi dòng 11 lấy chênh lệch của chỉ tiêu B02 A.V và gỡ ⚠️ Conflict. Đóng hệ quả nêu ở mục [2026-11-19] B04.
 - **Lý do:** tên dòng và dấu (Tăng)/Giảm chỉ phía tài sản; chỉ tiêu phía nợ đã có dòng 20 với tên và cách lấy khớp nhau (d.2353–2360). Dòng 13 cùng tên của phương pháp gián tiếp dẫn đúng chỉ tiêu phía tài sản (d.2745–2755); căn cứ này chỉ ghi ở đây, không đưa lên trang, vì wiki đã gỡ phương pháp gián tiếp.
 - **Tiền lệ:** lần đầu wiki đọc một chỗ trong nguồn là lỗi soạn thảo. Chỉ áp khi người dùng quyết từng trường hợp; `01_sources/` giữ nguyên, trang ghi rõ chữ trong nguồn và nói đó là lỗi đánh máy. Hai lệch số thuyết minh (B.VII → V.22, XII.5 → V.14.3) chưa được quyết theo tiền lệ này.
+
+## [2026-12-12] Danh sách kịch bản và giả định chuẩn mực: nguyên văn + dịch + "Ý nghĩa:"
+
+- **Quyết định (người dùng):** danh sách kịch bản và giả định trong văn bản chuẩn mực được đưa nguyên vẹn vào wiki. Mỗi mục gồm câu tiếng Anh gốc trong ngoặc kép kèm chú thích dòng, bản dịch tiếng Việt, và một câu giải thích mở bằng "Ý nghĩa:". Áp lần đầu cho bcbs144 Principle 10 đoạn 99 (bốn cú sốc) và đoạn 103 (17 giả định).
+- **Ngoại lệ §7 luật 4:** chỉ câu liệt kê được chép nguyên văn; phần diễn giải khác vẫn viết lại.
+- **Câu "Ý nghĩa:" là giải thích của wiki, không có nguồn.** `reviewed: model` không bảo đảm các câu này; `/review-node` không đối chiếu chúng với nguồn và không đánh không đạt vì thiếu chú thích. Người dùng chọn cách này sau khi được nêu rủi ro trái §7 luật 5.
+- **Tách trang:** 17 giả định chia bốn trang nhóm theo cách chia sẵn có trên trang giả định (tài sản và thị trường, nguồn vốn, nghĩa vụ tiềm tàng, chuyển thanh khoản và vận hành); bốn cú sốc một trang riêng.

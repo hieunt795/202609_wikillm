@@ -2353,3 +2353,43 @@ Cụm A (d.772–1274) đã đối chiếu xong với bản chuẩn hoá; kế t
 - Tạo 4 trang: supervisors-regularly-assess-…, supervisors-monitor-liquidity-…, supervisors-require-proportionate-remedial-action-…, supervisors-share-liquidity-information-…; merge principles-for-sound-liquidity-risk-management-and-supervision
 - Chèn link: liquidity-supervision-compensates-…, the-sbv-may-order-remedial-actions-…, basel-liquidity-monitoring-metrics; --graph: +4 trang, 0 link mất
 - Chunk d.575–649 phủ 88%, 0 mục chưa phủ; bcbs144 còn Introduction (d.1–42)
+
+## [2026-12-12:21-42-17] review | 2 trang
+- Đạt sau sửa (reviewed: model): liquidity-stress-tests-cover-…, liquidity-stress-test-results-feed-… (bcbs144 Principle 10)
+- Sửa claim: đoạn 94 (thiếu vế nhận diện, lượng hoá phơi nhiễm; "Ban đầu" → "dựa trên thảo luận đó"; vai trò định hình CFP), 96, 98, 99 ("gồm cả", "nặng"), 101 (settlement bank), 102 (điều kiện dựa vào dòng tiền liên hệ thống; quản lý tập trung), 105; thêm 5 chú thích
+- Đổi loại 2 link (→ drives, → governed_by), gắn part_of hub; đoạn 94 ý "chuẩn bị quản lý thanh khoản khi căng thẳng" chưa có claim, chờ duyệt
+
+## [2026-12-12:21-44-00] ingest | bcbs144 Principle 10 đoạn 94 ý 1
+- Merge 1 claim vào liquidity-stress-tests-cover-… (chuẩn bị quản lý thanh khoản khi căng thẳng, d.423); tách đoạn đầu thành hai đoạn
+- Trang 1.048 từ, vượt ngưỡng 1.000 (§4); chờ duyệt tách trang; --graph: 0 link mất
+
+## [2026-12-12:21-46-04] ingest | bcbs144 Principle 10 tách trang stress test
+- Tạo liquidity-stress-scenarios-combine-market-funding-currency-and-settlement-shocks-with-counterparty-responses (đoạn 98–106, chuyển nguyên câu đã review); liquidity-stress-tests-cover-… còn câu nguyên tắc, đoạn 94–97
+- --graph: +1 trang, +5 link, 2 link mất có chủ đích (Principle 8, trang 17 giả định chuyển sang trang mới); index cập nhật
+- Hai trang dưới 1.000 từ; Principle 10 phủ 100%
+
+## [2026-12-12:21-51-03] ingest | bcbs144 Principle 10 Scenarios and assumptions
+- Merge liquidity-stress-scenarios-combine-… (đoạn 98 rủi ro chính, 99 độ đa dạng cú sốc, 106 bản chất và độ nặng); liquidity-stress-test-assumptions-… (103 "không giới hạn", sửa "có tính đến ràng buộc", câu nối độ bám nguồn vốn, bỏ câu tự quy chiếu)
+- 9 link mới từ trang giả định (run-off-rate, secured/unsecured funding, đa dạng hoá, hạn mức cam kết, SPV, downgrade triggers, yêu cầu vận hành HQLA, ngoại tệ); --graph: +14 link so với HEAD
+- Principle 10 phủ 100%; tách đoạn dài trên trang giả định
+
+## [2026-12-12:21-53-13] review | 1 trang
+- Đạt (reviewed: model): liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas; đủ 17 giả định đoạn 103 và đoạn 107
+- Làm rõ "khu vực (sectors) và quốc gia (borders)" ở giả định chuyển thanh khoản; tách lại đoạn phân tích độ nhạy bị dính
+
+## [2026-12-12:22-06-42] schema | Quy ước nguyên văn + dịch + "Ý nghĩa:" cho danh sách kịch bản, giả định
+- decisions.md [2026-12-12]: ngoại lệ §7 luật 4 cho câu liệt kê của văn bản chuẩn mực; câu "Ý nghĩa:" là giải thích của wiki, không nguồn, ngoài phạm vi reviewed: model
+
+## [2026-12-12:22-06-42] ingest | bcbs144 Principle 10 đoạn 99 và 103 nguyên văn
+- Tạo 5 trang: liquidity-stress-scenarios-include-four-shocks-…, liquidity-stress-test-{asset-and-market, funding, contingent-claim}-assumptions-…, liquidity-stress-test-assumptions-also-cover-…; 4 cú sốc + 17 giả định, mỗi mục nguyên văn, dịch, Ý nghĩa
+- Rút trang giả định về quy tắc chung + link 4 trang nhóm; trang kịch bản thêm link trang bốn cú sốc; --graph: +5 trang, +50 link, 5 link mất có chủ đích (chuyển sang trang con)
+- Principle 10 phủ 100%; 5 trang mới chưa reviewed
+
+## [2026-12-12:22-09-31] review | 5 trang
+- Đạt (reviewed: model): liquidity-stress-scenarios-include-four-shocks-…, liquidity-stress-test-{asset-and-market, funding}-assumptions-…, liquidity-stress-test-assumptions-also-cover-…; 21 câu nguyên văn khớp đúng dòng, bản dịch khớp nghĩa; câu "Ý nghĩa:" không đối chiếu (decisions.md 2026-12-12)
+- Sửa: câu cuối đoạn 99 (kịch bản nghiêm trọng nói chung, không phải "bốn cú sốc này"); câu nối bảng cân đối co dần, tĩnh, động
+- Giữ lại liquidity-stress-test-contingent-claim-assumptions-…: title thiếu giả định d.459, ghi _inbox.md
+
+## [2026-12-12:22-10-40] review | 1 trang
+- Đổi title liquidity-stress-test-contingent-claim-assumptions-cover-margin-calls-committed-lines-… → …-committed-and-received-lines-… (phủ giả định d.459); cập nhật index và trang giả định cha
+- Đạt (reviewed: model); --graph: 0 link mất mới; mục _inbox.md [2026-12-12] về title đã xử lý, chờ lint xoá

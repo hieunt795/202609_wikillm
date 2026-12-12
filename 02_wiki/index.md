@@ -953,8 +953,14 @@
 - [[funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity]] — Principle 7: đa dạng hóa nguồn và kỳ hạn vốn, tám nguồn vốn thay thế, rủi ro chứng khoán hóa
 - [[market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress]] — Principle 7: duy trì và thử khả năng tiếp cận thị trường, quan hệ nhà cấp vốn khi căng thẳng
 - [[intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8]] — Principle 8: hai mục tiêu và sáu yếu tố vận hành của quản lý thanh khoản trong ngày
-- [[liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]] — Principle 10: stress test kịch bản ngắn hạn và kéo dài, riêng và toàn thị trường, nhiều đồng tiền và hệ thống
+- [[liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]] — Principle 10: stress test định kỳ, kịch bản ngắn hạn và kéo dài, riêng và toàn thị trường; phạm vi, tần suất, vai trò ban điều hành
+- [[liquidity-stress-scenarios-combine-market-funding-currency-and-settlement-shocks-with-counterparty-responses]] — Principle 10: thiết kế kịch bản, bốn loại cú sốc, nhiều đồng tiền và hệ thống thanh toán, phản ứng đối tác, rà kịch bản định kỳ
+- [[liquidity-stress-scenarios-include-four-shocks-from-market-illiquidity-to-settlement-disruption]] — Principle 10 đoạn 99: bốn cú sốc nguyên văn, dịch và ý nghĩa
 - [[liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas]] — Principle 10: 17 giả định stress test thận trọng, phân tích độ nhạy
+- [[liquidity-stress-test-asset-and-market-assumptions-cover-asset-value-erosion-monetisation-fx-and-central-bank-access]] — Principle 10 đoạn 103: 4 giả định tài sản và thị trường, nguyên văn, dịch và ý nghĩa
+- [[liquidity-stress-test-funding-assumptions-cover-retail-run-off-wholesale-availability-market-correlation-and-tenors]] — Principle 10 đoạn 103: 4 giả định nguồn vốn, nguyên văn, dịch và ý nghĩa
+- [[liquidity-stress-test-contingent-claim-assumptions-cover-margin-calls-committed-and-received-lines-vehicles-complex-products-and-rating-triggers]] — Principle 10 đoạn 103: 6 giả định nghĩa vụ tiềm tàng, nguyên văn, dịch và ý nghĩa
+- [[liquidity-stress-test-assumptions-also-cover-liquidity-transferability-remedial-actions-and-balance-sheet-growth]] — Principle 10 đoạn 103: 3 giả định chuyển thanh khoản, biện pháp khắc phục, tăng trưởng bảng cân đối
 - [[liquidity-stress-test-results-feed-limits-strategy-and-the-contingency-funding-plan]] — Principle 10: kết quả stress test đi vào chiến lược, hạn mức nội bộ và CFP
 - [[contingency-funding-plans-assign-crisis-roles-escalation-paths-and-communication-plans]] — Principle 11: CFP phân vai, crisis team, escalation và kế hoạch truyền thông
 - [[contingency-funding-plan-design-accounts-for-asset-sale-limits-central-bank-lending-intraday-payments-and-transfer-constraints]] — Principle 11: thiết kế CFP theo bốn yếu tố, vay NHTW, thanh toán thiết yếu trong ngày, chuyển vốn
