@@ -2416,3 +2416,11 @@ Sửa link ở 12 file 02_wiki; tổng link giữ 7121. Đặt reviewed cả hai
 ## [2026-12-12:23-14-21] schema | Ngoại lệ chép nguyên văn bcbs144 và lệnh --quotes
 §7 luật 4, wiki-pages.md, review-node, ingest: thêm ngoại lệ nguyên văn + Dịch + Ý nghĩa theo decisions.md 2026-12-12.
 validate_wiki_page.py: thêm --quotes; hook và --all chặn nguyên văn bcbs144 lệch dòng nguồn; --lint gồm --quotes. Kiểm: 38/38 trích đoạn bcbs144 khớp.
+
+## [2026-12-12:23-22-16] schema | CLAUDE.md và README theo /init
+CLAUDE.md: decisions.md chỉ có hiệu lực khi đã vào schema/skill; mô tả ba hook và settings deny; thêm --quotes; chuyển dòng log_questions.py sang README; 1003 → 998 từ.
+README: thêm ngoại lệ nguyên văn bcbs144 và dòng bản quyền BIS.
+
+## [2026-12-12:23-31-52] schema | Văn bản quy định, chuẩn mực chép nguyên văn kèm giải thích
+Thay "ngoại lệ bcbs144" bằng luật theo loại văn bản: §7 luật 4, §10, wiki-pages.md, review-node, ingest, README, decisions.md (đóng mục treo 2026-10-12).
+Bản kê thêm cột Loại văn bản (6 nguồn chuẩn mực); --quotes đọc cột này, kiểm cả tiếng Việt và dòng bảng HTML, chặn trang từ 2026-12-12. Kiểm: 0 lệch trang mới, 27 ứng viên trang cũ.

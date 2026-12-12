@@ -30,8 +30,9 @@ Che do:
                         trang. Tin hieu tho cho lint doc tay, khong phan quyet.
   - --quotes [p]      : trich doan tieng Anh trong ngoac kep dung truoc chu thich (sid, ..., d.N)
                         phai khop tung ky tu dong nguon; khoi `> "..."` phai bang ca dai dong.
-                        Nguon trong VERBATIM_SOURCES (bcbs144): lech -> exit 2, hook va --all cung
-                        chan. Nguon khac: chi in ung vien de doc tay.
+                        Nguon "chuẩn mực (en|vi)" o cot cuoi bang Source id cua ban ke: trang co
+                        last_updated tu 2026-12-12 ma lech -> exit 2, hook va --all cung chan; trang
+                        cu va nguon khac chi in ung vien de doc tay.
   - --now             : gio Viet Nam dang YYYY-MM-DD:hh-MM-ss cho log.md (§12).
   - --lint            : chay gop --all, --verify-sources, --coverage, --size, --style,
                         --ocr, --quotes, --relations, --graph --no-save va in mot bang tong (buoc 1 cua lint).
@@ -361,10 +362,14 @@ def check(path, pages=None, longsrc=None, known=None):
                     % ", ".join(from_long)
                 )
 
-    # §7 luat 4 ngoai le: trich nguyen van cua nguon chep nguyen van phai khop dong nguon.
-    if wiki_dir_of(path):
+    # §7 luat 4: nguon loai "chuan muc" (cot Loai van ban cua ban ke) chep nguyen van; trang ghi
+    # tu VERBATIM_RULE_FROM tro di phai khop dong nguon. Trang cu doi dan (--quotes bao ung vien).
+    root = os.path.dirname(wiki_dir_of(path)) if wiki_dir_of(path) else None
+    if root and updated and updated >= VERBATIM_RULE_FROM:
         try:
-            problems += quote_problems(path, body, os.path.dirname(wiki_dir_of(path)), VERBATIM_SOURCES)[0]
+            langs = verbatim_sources(root)
+            if langs:
+                problems += quote_problems(path, body, root, langs)[0]
         except Exception as exc:
             if DEBUG:
                 sys.stderr.write("quote check loi: %s\n" % exc)
@@ -372,16 +377,31 @@ def check(path, pages=None, longsrc=None, known=None):
     return problems
 
 
-# §7 luat 4 ngoai le (decisions.md 2026-12-12): trich nguyen van tieng Anh phai khop
-# tung ky tu dong nguon ma chu thich tro toi. Chi xet trich doan "tieng Anh" (>= 3 tu,
-# khong dau tieng Viet) de khong bat nham thuat ngu tieng Viet trong ngoac kep.
+# §7 luat 4 (decisions.md 2026-12-12): van ban quy dinh, chuan muc chep nguyen van kem giai
+# thich. Trich doan trong ngoac kep dung truoc chu thich (sid, ..., d.N) phai khop tung ky tu
+# dong nguon. Nguon tieng Anh chi xet trich doan "tieng Anh" (>= 3 tu, khong dau tieng Viet) de
+# khong bat nham ban dich trong ngoac kep; nguon tieng Viet xet moi trich doan >= 3 tu.
 QUOTE_RE = re.compile(r'"([^"\n]{3,}?)"')
 QCITE_RE = re.compile(r"\(([a-z0-9_]+),([^()]*?)\bd\.(\d+)(?:\s*[–-]\s*(\d+))?[^()]*\)")
 VI_MARKS = set("ăâđêôơưáàảãạấầẩẫậắằẳẵặéèẻẽẹếềểễệíìỉĩịóòỏõọốồổỗộớờởỡợúùủũụứừửữựýỳỷỹỵ")
+VERBATIM_RULE_FROM = datetime.date(2026, 12, 12)
 _QSRC = {}
-# Nguon ap quy uoc chep nguyen van (decisions.md 2026-12-12): lech thi hook chan (exit 2).
-# Nguon khac: --quotes chi bao ung vien, vi trang cu dung ngoac kep cho cum thuat ngu.
-VERBATIM_SOURCES = {"bcbs144"}
+
+
+def verbatim_sources(root):
+    """Cot cuoi bang Source id: `chuẩn mực (en)` / `chuẩn mực (vi)` -> {source id: "en"|"vi"}."""
+    out = {}
+    try:
+        with open(os.path.join(root, "03_state", "_sources_manifest.md"), encoding="utf-8-sig") as fh:
+            for line in fh:
+                m = re.match(r"^\|\s*`([^`]+)`\s*\|\s*`[^|]*/`\s*\|", line)
+                if m:
+                    k = re.search(r"chuẩn mực\s*\((en|vi)\)", line.split("|")[-2])
+                    if k:
+                        out[m.group(1)] = k.group(1)
+    except OSError:
+        pass
+    return out
 
 
 def q_norm(s):
@@ -422,9 +442,10 @@ def q_lines(path):
     return _QSRC[path]
 
 
-def quote_problems(path, body, root, only=None):
-    """-> (van de, so trich doan da kiem). Khoi `> "..." (chu thich)` phai bang ca dai dong;
-    trich doan trong cau phai la chuoi con cua dai dong (dau ... / … tach thanh nhieu doan)."""
+def quote_problems(path, body, root, langs=None):
+    """-> (van de, so trich doan da kiem). langs = {sid: "en"|"vi"}: chi xet cac nguon do, theo
+    ngon ngu; None: moi nguon, chi trich doan tieng Anh. Khoi `> "..." (chu thich)` phai bang ca
+    dai dong; trich doan trong cau phai la chuoi con cua dai dong (dau ... / … tach nhieu doan)."""
     out, n = [], 0
     for para in strip_code_fences(body).split("\n\n"):
         para = para.strip()
@@ -432,18 +453,24 @@ def quote_problems(path, body, root, only=None):
         prev = 0
         for c in QCITE_RE.finditer(para):
             seg, prev = para[prev:c.start()], c.end()
-            quotes = [q for q in QUOTE_RE.findall(seg) if q_english(q)]
-            if not quotes or (only is not None and c.group(1) not in only):
+            sid = c.group(1)
+            if langs is not None and sid not in langs:
                 continue
-            f = q_source(root, c.group(1), c.group(2))
+            vi = langs is not None and langs[sid] == "vi"
+            quotes = [q for q in QUOTE_RE.findall(seg) if (len(q.split()) >= 3 if vi else q_english(q))]
+            if not quotes:
+                continue
+            f = q_source(root, sid, c.group(2))
             if not f or not os.path.isfile(f):
                 continue
             a, b = int(c.group(3)), int(c.group(4) or c.group(3))
             src = q_lines(f)
             if a < 1 or b > len(src):
-                out.append("Chu thich d.%d-%d vuot do dai nguon %s (§7 luat 5)." % (a, b, c.group(1)))
+                out.append("Chu thich d.%d-%d vuot do dai nguon %s (§7 luat 5)." % (a, b, sid))
                 continue
-            text = " ".join(q_norm(x) for x in src[a - 1:b] if x.strip())
+            # bang HTML cua ban chuyen doi docx: bo the, <br> thanh khoang trang (dong bang chep nguyen van)
+            text = " ".join(q_norm(re.sub(r"<[^>]+>", " ", x)) for x in src[a - 1:b] if x.strip())
+            text = re.sub(r"\s+", " ", text)
             for q in quotes:
                 n += 1
                 qn = q_norm(q)
@@ -455,38 +482,48 @@ def quote_problems(path, body, root, only=None):
                     out.append(
                         "Trich nguyen van khong khop %s d.%s (§7 luat 4, decisions.md 2026-12-12): \"%s\"\n"
                         "  -> Chep lai dung tung ky tu tu dong nguon; khoi `> \"...\"` phai bang ca dai dong."
-                        % (c.group(1), a if a == b else "%d-%d" % (a, b), qn[:70]))
+                        % (sid, a if a == b else "%d-%d" % (a, b), qn[:70]))
     return out, n
 
 
 def cmd_quotes(root, wiki_dir, target=None):
-    """Kiem moi trich doan nguyen van tieng Anh voi dong nguon. Exit 2 neu co trich doan lech."""
+    """Kiem trich doan nguyen van voi dong nguon. Exit 2 neu trang ghi tu VERBATIM_RULE_FROM co
+    trich doan lech o nguon chuan muc; trang cu va nguon khac chi in ung vien."""
     names = [target if target.endswith(".md") else target + ".md"] if target else sorted(
         f for f in os.listdir(wiki_dir) if f.lower().endswith(".md") and f.lower() != "index.md")
-    bad = soft = total = pages = 0
+    langs = verbatim_sources(root)
+    bad = old = soft = total = pages = 0
     for f in names:
         p = os.path.join(wiki_dir, f)
         if not os.path.isfile(p):
             sys.stderr.write("Khong co trang %s\n" % f)
             sys.exit(2)
         with open(p, encoding="utf-8-sig") as fh:
-            _, body = split_frontmatter(fh.read())
-        probs, n = quote_problems(p, body or "", root)
-        strict, _ = quote_problems(p, body or "", root, VERBATIM_SOURCES)
-        total += n
-        pages += 1 if n else 0
-        if strict:
-            bad += len(strict)
-            report(p, strict, sys.stdout)
-        loose = [x for x in probs if x not in strict]
-        if loose:
-            soft += len(loose)
-            sys.stdout.write("Ung vien (nguon ngoai %s, doc tay): %s\n" % (
-                ", ".join(sorted(VERBATIM_SOURCES)), os.path.basename(p)))
-            for x in loose:
-                sys.stdout.write("  - %s\n" % x.split("\n")[0])
-    sys.stdout.write("%d trich doan tieng Anh tren %d trang: %d lech o nguon chep nguyen van (%s), "
-                     "%d ung vien o nguon khac.\n" % (total, pages, bad, ", ".join(sorted(VERBATIM_SOURCES)), soft))
+            fields, body = split_frontmatter(fh.read())
+        body = body or ""
+        updated = parse_date((fields or {}).get("last_updated", ""))
+        scoped, n1 = quote_problems(p, body, root, langs)
+        other, n2 = quote_problems(p, body, root, None)
+        other = [x for x in other if x not in scoped]
+        total += n1 + n2
+        pages += 1 if (n1 or n2) else 0
+        if scoped and updated and updated >= VERBATIM_RULE_FROM:
+            bad += len(scoped)
+            report(p, scoped, sys.stdout)
+            scoped = []
+        for label, rows in (("trang cu, nguon chuan muc, doi khi cham toi", scoped),
+                            ("nguon ngoai chuan muc, doc tay", other)):
+            if rows:
+                if rows is scoped:
+                    old += len(rows)
+                else:
+                    soft += len(rows)
+                sys.stdout.write("Ung vien (%s): %s\n" % (label, os.path.basename(p)))
+                for x in rows:
+                    sys.stdout.write("  - %s\n" % x.split("\n")[0])
+    sys.stdout.write("%d trich doan tren %d trang: %d lech o trang moi cua nguon chuan muc, %d ung vien "
+                     "o trang cu cua nguon chuan muc, %d ung vien o nguon khac (chuan muc: %s).\n"
+                     % (total, pages, bad, old, soft, ", ".join(sorted(langs)) or "chua kê"))
     sys.exit(2 if bad else 0)
 
 

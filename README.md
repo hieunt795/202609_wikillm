@@ -31,12 +31,16 @@ Hook `.claude/hooks/validate_wiki_page.py` tự kiểm mỗi lần ghi file tron
 
 ## Vì sao không có `01_sources/`
 
-Nguồn là tài liệu của bên thứ ba có bản quyền (IMF, Oxford UP, Cambridge UP, Wiley, Springer, University of Chicago Press, Federal Reserve Bank of Chicago). Kho này chỉ phát hành phần wiki do dự án tự viết: mọi trang đều là chữ viết lại, không trích nguyên văn.
+Nguồn là tài liệu của bên thứ ba có bản quyền (IMF, Oxford UP, Cambridge UP, Wiley, Springer, University of Chicago Press, Federal Reserve Bank of Chicago). Kho này chỉ phát hành phần wiki do dự án tự viết. Trang lấy từ sách, giáo trình là chữ viết lại.
+
+Văn bản quy định, chuẩn mực (Basel, EBA, ECB, văn bản quy phạm pháp luật của NHNN) được chép nguyên văn từng đoạn hoặc điều, khoản trang dùng tới, kèm bản dịch và giải thích (`00_schema.md` §7 luật 4, `decisions.md` 2026-12-12), vì chỉ giải thích thì không giữ đủ nguyên văn của quy định. Văn bản BIS ghi dạng "© Bank for International Settlements <năm>. All rights reserved. Brief excerpts may be reproduced or translated provided the source is stated." Mỗi trích đoạn ghi nguồn và vị trí dòng; chủ dự án chấp nhận rủi ro rằng chép toàn bộ một văn bản chuẩn mực có thể vượt mức "brief excerpts". Danh sách nguồn thuộc loại này nằm ở cột Loại văn bản của `03_state/_sources_manifest.md`.
 
 `03_state/_sources_manifest.md` ghi nhan đề, nơi xuất bản, số byte, số dòng và SHA-256 của từng file. Chú thích vị trí trỏ tới số dòng của file `.md` do luồng chuyển đổi PDF bên ngoài dự án tạo ra, nên chỉ kiểm chứng tuyệt đối được với đúng file `.md` đó; hash PDF dùng để đối chiếu bản gốc.
 
 ## Trạng thái
 
 Tiến độ từng nguồn: `python .claude/hooks/validate_wiki_page.py --coverage`. Lịch sử lint: `grep "^## \[.*\] lint" log.md`. Khoản nợ kỹ thuật đang mở: `_inbox.md`.
+
+Ghi câu hỏi của người dùng (local-only, chỉ chạy khi chủ dự án yêu cầu): `python "Claude outputs/log_questions.py"` ghi vào `.claude/local/question-logger/questions.jsonl`; tuỳ chọn `--input <file.json|jsonl>`, `--dry-run`.
 
 Tag `ch3-snapshot` giữ bản ingest Chương 1 + 3 (117 trang) đã rollback ngày 2026-09-15.

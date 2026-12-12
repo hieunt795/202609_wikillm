@@ -29,7 +29,7 @@ Wiki tri thức 3 lớp theo mô hình Karpathy, kèm 1 vùng trạng thái ph�
 ## Git
 
 - Commit message viết bằng tiếng Việt, giữ prefix Conventional Commits tiếng Anh (`feat(wiki): …`). Quy tắc này thay quy định commit tiếng Anh của cấu hình global.
-- Thủ tục đóng phiên chuẩn: ghi handoff, `git add`, commit, push. Khi người dùng yêu cầu "handoff + commit/push", làm cả bốn bước trong một lượt theo `/close-session` (`.claude/skills/close-session/SKILL.md`). Không có yêu cầu đó thì không commit, không push.
+- Đóng phiên (handoff, `git add`, commit, push) chạy trọn một lượt theo `/close-session` khi người dùng yêu cầu "handoff + commit/push"; không có yêu cầu thì không commit, không push.
 
 ## Quy tắc bắt buộc — không vi phạm trong mọi trường hợp
 
@@ -40,7 +40,7 @@ Wiki tri thức 3 lớp theo mô hình Karpathy, kèm 1 vùng trạng thái ph�
 
 ## Khởi động
 
-Ba lớp chỉ dẫn, mỗi quy tắc chỉ nằm ở một nơi: file này giữ phần phải thấy mọi lượt; `00_schema.md` §1–§12 mô tả wiki trông như thế nào; mỗi `SKILL.md` trong `.claude/skills/` là quy trình từng bước của một operation. Khi lệch nhau, ưu tiên theo thứ tự file này, `00_schema.md`, skill, và báo người dùng chỗ lệch.
+Ba lớp chỉ dẫn, mỗi quy tắc chỉ nằm ở một nơi: file này giữ phần phải thấy mọi lượt; `00_schema.md` §1–§12 mô tả wiki trông như thế nào; mỗi `SKILL.md` trong `.claude/skills/` là quy trình từng bước của một operation. Khi lệch nhau, ưu tiên theo thứ tự file này, `00_schema.md`, skill, và báo người dùng chỗ lệch. `decisions.md` ghi lý do; một quyết định chỉ có hiệu lực khi đã vào `00_schema.md` hoặc skill, thấy hai bên lệch thì báo người dùng.
 
 1. **Đầu phiên** — hook `SessionStart` đã nạp handoff mới nhất và bảng nợ. Không ghi trạng thái phiên vào file này.
 2. **Mỗi operation** (`/ingest`, `/query`, `/lint`, `/review-node`, `/research`) — chạy skill tương ứng. Đầu mỗi skill nêu mục schema cần đọc, điểm dừng chờ duyệt và việc ghi log; không đọc `00_schema.md` trước khi skill yêu cầu. Skill `writing-style` được tự gọi mỗi khi viết hoặc sửa thân bài trong `02_wiki/`, không cần hỏi.
@@ -50,7 +50,7 @@ Quy ước viết trang wiki được nạp từ `.claude/rules/wiki-pages.md` k
 
 ## Công cụ kiểm
 
-`python .claude/hooks/validate_wiki_page.py <lệnh>` — chi tiết từng lệnh: `--help`. Hook cũng tự chạy sau mỗi Write/Edit trong `02_wiki/` (frontmatter, heading, link chết, source id, chú thích theo §7 luật 5). Exit 2 nghĩa là có vấn đề: xử lý ngay, không để tồn đến lượt lint. Không có lệnh kiểm riêng một trang; kiểm bằng tay thì dùng `--all`.
+`python .claude/hooks/validate_wiki_page.py <lệnh>`, chi tiết: `--help` (đồ thị ở `wiki_graph.py`). `.claude/settings.json` gắn ba hook: SessionStart nạp handoff; PreToolUse `--guard-sources` chặn shell ghi vào `01_sources/` (Edit/Write bị `permissions.deny` chặn); PostToolUse kiểm mỗi trang vừa ghi trong `02_wiki/`, gồm cả nguyên văn bcbs144. Exit 2: xử lý ngay, không để tồn đến lint. Kiểm tay cả wiki: `--all`; `--quotes`, `--size`, `--style`, `--relations` nhận tên trang.
 
 Bắt buộc:
 
@@ -63,10 +63,9 @@ Bắt buộc:
 | `--verify-sources` | Bất cứ khi nào nghi `01_sources/` bị đổi (`--lint` đã gồm) |
 | `--now` | Lấy giờ Việt Nam cho `log.md` |
 
-Các lệnh theo nhu cầu (`--backlinks`, `--neighbors`, `--relations`, `--map`, `--size`, `--style`, `--ocr`): xem `--help`; skill nêu lúc nào cần chạy.
+Các lệnh theo nhu cầu (`--backlinks`, `--neighbors`, `--relations`, `--map`, `--size`, `--style`, `--ocr`, `--quotes`): xem `--help`; skill nêu lúc nào cần chạy.
 
 ## Ghi chú vận hành
 
 - Không sửa `00_schema.md` / `CLAUDE.md` / skill vụn vặt từng lần — gộp theo batch để giữ prompt cache ổn định.
 - Lập lại bản kê `03_state/_sources_manifest.md` hoặc kiểm độ phủ một thư mục nguồn (ví dụ `01_sources/alm/`): liệt kê mọi file trong thư mục, không chỉ file đã có trong bản kê.
-- `python "Claude outputs/log_questions.py"` — ghi câu hỏi của người dùng vào `.claude/local/question-logger/questions.jsonl`; chỉ chạy khi người dùng yêu cầu (local-only). Tuỳ chọn: `--input <file.json|jsonl>`, `--dry-run`.

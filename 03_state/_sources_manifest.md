@@ -17,29 +17,29 @@ Xuất xứ và checksum của các nguồn trong `01_sources/`.
 
 `source id` là khoá dùng trong trường `sources:` của trang wiki, trong chú thích §7.5 và làm tên file `03_state/<source id>.md` (§10). Nó tách khỏi tên thư mục vì `01_sources/` không được đổi tên (§3). Nguồn mới dùng snake_case; hai nguồn cũ giữ id đã dùng.
 
-| Source id | Thư mục trong `01_sources/` | Phân loại | State file |
-|---|---|---|---|
-| `imf_macro_accounting` | `imf_macro_accounting/` | Nguồn dài | `03_state/imf_macro_accounting.md` |
-| `Modern Money Mechanics` | `Modern Money Mechanics/` | Nguồn ngắn | — |
-| `capitalism_and_freedom` | `Capitalism and Freedom/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
-| `bindseil_monetary_policy` | `bindseil_monetary_policy/` | Nguồn dài | `03_state/bindseil_monetary_policy.md` |
-| `cargill_central_bank_policy` | `cargill_central_bank_policy/` | Nguồn dài | `03_state/cargill_central_bank_policy.md` |
-| `choudhry_principles_of_banking` | `choudhry_banking_fixed_income/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
-| `choudhry_analysing_yield_curve` | `choudhry_banking_fixed_income/` | Nguồn dài | `03_state/choudhry_analysing_yield_curve.md` |
-| `choudhry_fixed_income_markets` | `choudhry_banking_fixed_income/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
-| `fixed_income_during` | `fixed_income_during/` | Nguồn dài | `03_state/fixed_income_during.md` |
-| `tata_bank_alm` | `tata_bank_alm/` | Nguồn dài | `03_state/tata_bank_alm.md` |
-| `clippings` | `Clippings/` | Nguồn dài | `03_state/clippings.md` |
-| `alm_book` | `alm book/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
-| `basel` | `basel/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
-| `basel_lcr` | `alm/01. Liquidity & Funding Risk/` | Nguồn dài | `03_state/basel_lcr.md` |
-| `basel_srp50` | `alm/01. Liquidity & Funding Risk/` | Nguồn ngắn | — |
-| `bcbs144` | `alm/01. Liquidity & Funding Risk/` | Nguồn dài | `03_state/bcbs144.md` |
-| `alm` | `alm/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
-| `vietnam_regulator` | `vietnam-regulator/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) |
-| `tt50_2026_sbv` | `vietnam-regulator/alm/TT50_2026_SBV/` | Nguồn dài | `03_state/tt50_2026_sbv.md` |
-| `tt83_2025_sbv` | `vietnam-regulator/alm/TT83_2025_SBV/` | Nguồn dài | `03_state/tt83_2025_sbv.md` |
-| `vbhn04_2022_sbv` | `vietnam-regulator/accounting/` | Nguồn dài | `03_state/vbhn04_2022_sbv.md` |
+| Source id | Thư mục trong `01_sources/` | Phân loại | State file | Loại văn bản |
+|---|---|---|---|---|
+| `imf_macro_accounting` | `imf_macro_accounting/` | Nguồn dài | `03_state/imf_macro_accounting.md` | — |
+| `Modern Money Mechanics` | `Modern Money Mechanics/` | Nguồn ngắn | — | — |
+| `capitalism_and_freedom` | `Capitalism and Freedom/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) | — |
+| `bindseil_monetary_policy` | `bindseil_monetary_policy/` | Nguồn dài | `03_state/bindseil_monetary_policy.md` | — |
+| `cargill_central_bank_policy` | `cargill_central_bank_policy/` | Nguồn dài | `03_state/cargill_central_bank_policy.md` | — |
+| `choudhry_principles_of_banking` | `choudhry_banking_fixed_income/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) | — |
+| `choudhry_analysing_yield_curve` | `choudhry_banking_fixed_income/` | Nguồn dài | `03_state/choudhry_analysing_yield_curve.md` | — |
+| `choudhry_fixed_income_markets` | `choudhry_banking_fixed_income/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) | — |
+| `fixed_income_during` | `fixed_income_during/` | Nguồn dài | `03_state/fixed_income_during.md` | — |
+| `tata_bank_alm` | `tata_bank_alm/` | Nguồn dài | `03_state/tata_bank_alm.md` | — |
+| `clippings` | `Clippings/` | Nguồn dài | `03_state/clippings.md` | — |
+| `alm_book` | `alm book/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) | — |
+| `basel` | `basel/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) | — |
+| `basel_lcr` | `alm/01. Liquidity & Funding Risk/` | Nguồn dài | `03_state/basel_lcr.md` | chuẩn mực (en) |
+| `basel_srp50` | `alm/01. Liquidity & Funding Risk/` | Nguồn ngắn | — | chuẩn mực (en) |
+| `bcbs144` | `alm/01. Liquidity & Funding Risk/` | Nguồn dài | `03_state/bcbs144.md` | chuẩn mực (en) |
+| `alm` | `alm/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) | — |
+| `vietnam_regulator` | `vietnam-regulator/` | Nguồn dài | chưa dựng — tạo ở lượt ingest đầu (§10) | — |
+| `tt50_2026_sbv` | `vietnam-regulator/alm/TT50_2026_SBV/` | Nguồn dài | `03_state/tt50_2026_sbv.md` | chuẩn mực (vi) |
+| `tt83_2025_sbv` | `vietnam-regulator/alm/TT83_2025_SBV/` | Nguồn dài | `03_state/tt83_2025_sbv.md` | chuẩn mực (vi) |
+| `vbhn04_2022_sbv` | `vietnam-regulator/accounting/` | Nguồn dài | `03_state/vbhn04_2022_sbv.md` | chuẩn mực (vi) |
 
 ## imf_macro_accounting
 

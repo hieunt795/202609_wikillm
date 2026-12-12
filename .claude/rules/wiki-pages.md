@@ -12,7 +12,7 @@ Lời nhắc những điều dễ sai nhất khi ghi trang; luật đầy đủ 
 - `[[wikilink]]` nằm trong câu văn kèm lý do liên hệ; không mở đầu bullet, không dồn thành danh sách "xem thêm" (§7). Hook báo lỗi danh sách link; cách sửa là lồng từng link vào câu diễn giải.
 - `tags` chỉ là chỉ mục lọc, không thay thế liên kết (§6).
 - Link mới viết thì gắn loại quan hệ ở frontmatter của trang chứa link: `part_of`, `has_part`, `governs`, `governed_by`, `drives`, `driven_by`, `contrasts`, `analogous`, `related`, mỗi field một dòng inline list. Trang đích phải có `[[wikilink]]` trong thân bài; loại lấy từ câu chứa link (§6).
-- Viết lại bằng lời mình, không sao chép nguyên văn nguồn (§7). Áp skill `writing-style` profile wiki. Ngoại lệ (§7 luật 4): bcbs144 chép nguyên văn từng đoạn Principle kèm "Dịch:" và "Ý nghĩa:"; nguyên văn phải khớp từng ký tự với dòng nguồn (`--quotes`).
+- Viết lại bằng lời mình, không sao chép nguyên văn nguồn (§7). Áp skill `writing-style` profile wiki. Văn bản quy định, chuẩn mực (cột Loại văn bản của bản kê là `chuẩn mực`) thì chép nguyên văn kèm "Dịch:" (nguồn tiếng Anh) và "Ý nghĩa:"; nguyên văn khớp từng ký tự với dòng nguồn (§7 luật 4, `--quotes`).
 - Giữ thuật ngữ wiki có sẵn; không tự dịch lại hay đổi tên. Khi dịch, ghi bản gốc tiếng Anh trong ngoặc, ví dụ nước sở tại (host).
 - Mọi claim dẫn nguồn đã ingest; không thêm kiến thức kế toán, ngân hàng chung mà nguồn đã nạp không hỗ trợ. Nguồn chưa ingest (ví dụ Basel IRRBB) thì không khẳng định claim, ghi là khoảng trống hoặc tạo stub (§6).
 - Không viết cụm tự quy chiếu như "cách đọc của wiki" (`writing-style` mục I, `--style`).

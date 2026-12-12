@@ -373,6 +373,7 @@ Schema chỉ giữ luật; lý do dời về đây theo từng mục.
 
 ## [2026-10-12] Việc còn mở: ngoại lệ ingest cho văn bản quy phạm pháp luật
 
+- **Đã quyết ở mục [2026-12-12] "Văn bản quy định, chuẩn mực: chép nguyên văn kèm giải thích".**
 - **Chưa quyết.** Chuyển từ `_inbox.md` ở lượt lint 2026-10-12 vì đây là câu hỏi về schema §10, không thành trang wiki.
 - **Nội dung gốc:** Văn bản quy phạm pháp luật (TT50/2026): các lượt ingest thử dùng ngoại lệ ngoài schema — mỗi điều một node, giữ nguyên văn kèm diễn giải, đọc `.docx` thay `.md`. Ngoại lệ này ngược §5 và §7 luật 4, chưa ghi ở đâu. Quyết khi ingest lại TT50/2026: thêm lớp nguồn riêng ở §10 hay ingest như nguồn thường.
 
@@ -414,3 +415,13 @@ Schema chỉ giữ luật; lý do dời về đây theo từng mục.
 - **Quyết định (người dùng):** commit message tiếng Việt, giữ prefix Conventional Commits tiếng Anh; "handoff + commit/push" chạy trọn trong một lượt (`CLAUDE.md` mục Git, `close-session/SKILL.md`).
 - **Đặt theo nơi chịu trách nhiệm, không dồn vào `CLAUDE.md`:** phạm vi duyệt và lời duyệt mơ hồ vào Quy tắc 3; quy ước trang (thuật ngữ, claim chỉ từ nguồn đã ingest, tự quy chiếu, 250 từ, B04 trực tiếp) vào `.claude/rules/wiki-pages.md`; kiểm cùng văn bản, comment đánh dấu trang, ghi output giống hệt vào `normalize-source/SKILL.md`.
 - **250 từ/đoạn giữ là ngưỡng mềm** như §4; `00_schema.md` không đổi.
+
+## [2026-12-12] Văn bản quy định, chuẩn mực: chép nguyên văn kèm giải thích
+
+- **Quyết định (người dùng):** văn bản quy định, chuẩn mực, nguyên tắc phải được trích nguyên văn và đi kèm giải thích, vì chỉ giải thích thì không giữ đủ nguyên văn của quy định. Đây là luật theo loại văn bản, không phải ngoại lệ của bcbs144; bcbs144 Principle 10 là văn bản áp đầu tiên. Thay cách gọi "ngoại lệ" ở hai mục [2026-12-12] về danh sách nguyên văn và bcbs144.
+- **Phạm vi:** Basel (`bcbs144`, `basel_lcr`, `basel_srp50`), guideline EBA/ECB/BCBS trong `alm/` khi được kê, và văn bản NHNN (`tt50_2026_sbv`, `tt83_2025_sbv`, `vbhn04_2022_sbv`). Đánh dấu bằng cột Loại văn bản của bản kê (`chuẩn mực (en)` / `chuẩn mực (vi)`); hook đọc cột này. Sách, giáo trình, Clippings vẫn viết lại.
+- **Cách trình bày:** nguồn tiếng Anh: nguyên văn + "Dịch:" + "Ý nghĩa:". Nguồn tiếng Việt: nguyên văn + "Ý nghĩa:", thuật ngữ chính kèm tiếng Anh trong ngoặc. Bảng, biểu mẫu: chép nguyên văn các dòng trang dùng tới (tên chỉ tiêu, mã số, hệ số), không chép cả bảng.
+- **Trang cũ:** đổi dần khi được review hoặc ingest lại. Hook chỉ chặn nguyên văn lệch trên trang có `last_updated` từ 2026-12-12; trang cũ được `--quotes` báo ứng viên.
+- **Đóng mục treo [2026-10-12]** về ngoại lệ ingest cho văn bản quy phạm pháp luật (TT50): giữ nguyên văn kèm diễn giải là luật chung; bỏ phần "đọc `.docx` thay `.md`" (wiki dẫn bản `.md` chuẩn hoá theo mục [2026-11-14]).
+- **Rủi ro đã nêu:** trang dài gấp khoảng 3 lần nên số trang tăng; bản quyền BIS chỉ cho phép "brief excerpts", người dùng chấp nhận.
+
