@@ -4,7 +4,7 @@ type: concept
 tags: [vietnam, tt50, liquidity-risk-management, stress-testing, hqla]
 sources: [tt50_2026_sbv, bcbs144]
 status: draft
-last_updated: 2026-12-10
+last_updated: 2026-12-13
 reviewed: 2026-11-14
 reviewed_by: model
 governs: [high-quality-liquid-assets-hqla]
@@ -19,4 +19,8 @@ Cách đọc hợp lý, suy từ câu chữ của khoản này chứ không có 
 
 Khoản này đứng cạnh yêu cầu ngân hàng đặt giả định phù hợp về tính thanh khoản của tài sản và khả năng tiếp cận nguồn vốn trong căng thẳng (tt50_2026_sbv, Điều 14, khoản 2, d.479). Phần định lượng của kho HQLA nằm ở trang [[hqla-size-must-cover-stress-net-outflows-and-the-lcr-minimum]]. Khoản 2 là một phần của khung quản lý [[liquidity-risk|rủi ro thanh khoản]] mà TT50 dẫn về [[circular-83-2025-tt-nhnn-internal-control-systems-of-banks|Thông tư 83/2025/TT-NHNN]] (tt50_2026_sbv, Điều 14, khoản 1, d.477).
 
-Khoản 2 gần như trùng câu cuối đoạn 8 của bcbs144: BCBS yêu cầu ngân hàng không để áp lực cạnh tranh làm suy yếu tính toàn vẹn của quản lý rủi ro thanh khoản, các chức năng kiểm soát, hệ thống hạn mức và cushion thanh khoản (bcbs144, Principle 1, đoạn 8, d.101). Hai bản khác nhau ở phạm vi: câu của BCBS không giới hạn trong giai đoạn căng thẳng và chỉ nêu áp lực cạnh tranh, còn TT50 nêu thêm kết quả hoạt động kinh doanh và gắn với giai đoạn căng thẳng. Bản BCBS nằm trong [[banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile|Principle 1 trong Sound Principles]], đặt ngay sau yêu cầu giả định thận trọng về khả năng bán tài sản và tiếp cận vốn (bcbs144, Principle 1, đoạn 8, d.101), cùng cặp nội dung mà TT50 đặt cạnh nhau ở khoản 2.
+Khoản 2 gần như trùng hai câu cuối đoạn 8 trong [[banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile|Principle 1 trong Sound Principles (bcbs144)]]: "A bank should use appropriately conservative assumptions about the marketability of assets and its access to funding, both secured and unsecured, during periods of stress." và "Moreover, a bank should not allow competitive pressures to compromise the integrity of its liquidity risk management, control functions, limit systems and liquidity cushion." (bcbs144, Principle 1, đoạn 8, d.101)
+
+Dịch: Ngân hàng dùng giả định thận trọng ở mức phù hợp về khả năng bán tài sản và khả năng tiếp cận nguồn vốn, cả có bảo đảm lẫn không có bảo đảm, trong giai đoạn căng thẳng. Ngoài ra, ngân hàng không để áp lực cạnh tranh làm tổn hại tính toàn vẹn của việc quản lý rủi ro thanh khoản, các chức năng kiểm soát, hệ thống hạn mức và cushion thanh khoản (liquidity cushion).
+
+Ý nghĩa: hai bản khác nhau ở phạm vi. Câu của BCBS không giới hạn trong giai đoạn căng thẳng và chỉ nêu áp lực cạnh tranh; TT50 nêu thêm kết quả hoạt động kinh doanh và gắn với giai đoạn căng thẳng. Hai câu BCBS đứng liền nhau, cùng cặp nội dung mà TT50 đặt cạnh nhau ở khoản 2.

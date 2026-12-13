@@ -1,13 +1,14 @@
 ---
 title: collateral-position-management
 type: concept
-tags: [vietnam, tt50, liquidity-risk-management, collateral, derivatives]
+tags: [vietnam, tt50, bcbs, liquidity-risk-management, collateral, derivatives]
 sources: [tt50_2026_sbv, bcbs144]
 status: draft
-last_updated: 2026-12-10
+last_updated: 2026-12-13
 reviewed: 2026-11-14
 reviewed_by: model
-drives: [intraday-liquidity-management, intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8]
+has_part: [collateral-positions-are-tracked-by-legal-entity-jurisdiction-currency-and-custody-location, collateral-sources-are-assessed-for-central-bank-and-market-eligibility-diversified-and-adjusted-for-tied-positions, collateral-must-cover-structural-short-term-intraday-and-trigger-driven-needs]
+drives: [intraday-liquidity-management]
 analogous: [unencumbered-assets]
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 related: [high-quality-liquid-assets-hqla, hqla-operational-requirements, collateral-constraint-on-central-bank-credit]
@@ -19,8 +20,12 @@ Khi dùng công cụ phái sinh, ngân hàng tính đến khả năng phát sinh
 
 Suy từ hai khoản 6 và 7, nguồn không nói thẳng: kết quả theo dõi này là đầu vào của [[intraday-liquidity-management|quản lý thanh khoản trong ngày]], nơi ngân hàng phải có tài sản bảo đảm dùng được để tiếp cận nguồn thanh khoản. Nó cũng quyết định phần [[high-quality-liquid-assets-hqla|HQLA]] không bị ràng buộc bởi thỏa thuận bảo đảm, một điều kiện ở [[hqla-operational-requirements]]. Với phần vay Ngân hàng Nhà nước, mức vay tối đa bị giới hạn bởi lượng tài sản đủ điều kiện, xem [[collateral-constraint-on-central-bank-credit]].
 
-Principle 9 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] là gốc của yêu cầu này: ngân hàng chủ động quản lý vị thế tài sản bảo đảm, phân biệt tài sản đã bị ràng buộc với tài sản [[unencumbered-assets|không bị ràng buộc]], và theo dõi pháp nhân, địa điểm giữ tài sản cùng cách huy động kịp thời (bcbs144, Principle 9, Principle 9, d.399–401). Ngân hàng tính được mọi vị thế tài sản bảo đảm, gồm tài sản đã cầm cố so với mức bảo đảm phải có và tài sản tự do còn cầm cố được (bcbs144, Principle 9, đoạn 88, d.403). Lượng tài sản sẵn có được theo dõi theo pháp nhân, quốc gia và đồng tiền; hệ thống theo dõi được sự dịch chuyển giữa dùng trong ngày với dùng qua đêm hoặc có kỳ hạn, và ngân hàng biết yêu cầu vận hành, thời gian để lấy tài sản từ ngân hàng lưu ký hay hệ thống quyết toán chứng khoán đang giữ nó (bcbs144, Principle 9, đoạn 88, d.403). Tài sản cầm cố ở ngân hàng trung ương có thể hỗ trợ tín dụng trong ngày, qua đêm hoặc dài hơn, nhưng một tài sản chỉ bảo đảm cho một loại tín dụng tại một thời điểm, do đó các nhu cầu cạnh tranh nhau (bcbs144, Principle 9, chú thích 12, d.405).
+Principle 9 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] là gốc của yêu cầu này: ngân hàng chủ động quản lý trạng thái tài sản bảo đảm, phân biệt tài sản bị ràng buộc (encumbered) với tài sản [[unencumbered-assets|không bị ràng buộc]], và theo dõi nơi giữ tài sản cùng cách huy động nó kịp thời (bcbs144, Principle 9, Principle 9, d.401).
 
-Ngân hàng đánh giá từng loại tài sản chính có đủ điều kiện cầm cố với ngân hàng trung ương cho tín dụng trong ngày, qua đêm, có kỳ hạn và công cụ thường trực hay không, và đối tác chính trên thị trường vốn có bảo đảm có chấp nhận hay không (bcbs144, Principle 9, đoạn 89, d.407). Ngân hàng đa dạng hóa nguồn tài sản bảo đảm, có tính giới hạn năng lực, mức tập trung theo tên, độ nhạy của giá, haircut và yêu cầu bảo đảm khi căng thẳng (bcbs144, Principle 9, đoạn 89, d.407). Tài sản thuộc một "tied position", ví dụ đang dùng phòng ngừa cho vị thế phái sinh hay ngoại bảng như trong total return swap hoặc negative basis trade, bị trừ khỏi lượng sẵn có; ngân hàng chứng minh được thời gian cần để thanh lý chúng hoặc thay bằng phòng ngừa khác (bcbs144, Principle 9, đoạn 90, d.409).
+> "A bank should actively manage its collateral positions, differentiating between encumbered and unencumbered assets. A bank should monitor the legal entity and physical location where collateral is held and how it may be mobilised in a timely manner." (bcbs144, Principle 9, Principle 9, d.401)
 
-Ngân hàng có đủ tài sản bảo đảm cho nhu cầu vay dự kiến và bất ngờ, và cho yêu cầu ký quỹ tăng lên ở các khung thời gian khác nhau, gồm nhu cầu cấu trúc dài hạn, ngắn hạn và trong ngày (bcbs144, Principle 9, đoạn 91, d.413). Trong ngày, ngân hàng theo dõi yêu cầu tài sản bảo đảm và hạn mức tín dụng trong ngày để trả đúng hạn theo [[intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8|Principle 8 trong Sound Principles]], và tính tới độ bất định của thời điểm dòng tiền cùng khả năng phải cầm cố thêm khi có gián đoạn (bcbs144, Principle 9, đoạn 92, d.415). Ngân hàng dùng phái sinh tính tới yêu cầu bảo đảm bổ sung theo hợp đồng khi vị thế thị trường, xếp hạng hoặc tình hình tài chính thay đổi; ngân hàng huy động vốn qua chứng khoán hóa theo dõi trigger buộc bổ sung tài sản vào rổ, và hệ thống thông tin báo được ngân hàng có đủ tài sản không bị ràng buộc đúng loại và chất lượng hay không (bcbs144, Principle 9, đoạn 93, d.417). TT50 Điều 14 khoản 7 ở trên giữ gần như nguyên cấu trúc này.
+Dịch: Ngân hàng phải chủ động quản lý trạng thái tài sản bảo đảm của mình, phân biệt tài sản bị ràng buộc với tài sản không bị ràng buộc. Ngân hàng phải theo dõi pháp nhân (legal entity) và địa điểm thực tế đang giữ tài sản bảo đảm, và cách có thể huy động tài sản đó kịp thời.
+
+Ý nghĩa: nguyên tắc đặt hai việc. Việc thứ nhất là phân loại: tài sản đã cầm cố không còn dùng được cho nhu cầu vốn mới, chỉ phần không bị ràng buộc mới là nguồn dự trữ. Việc thứ hai là vị trí: tài sản không bị ràng buộc vẫn chưa dùng được ngay nếu nằm ở pháp nhân khác hoặc ở nơi lưu giữ cần thời gian để chuyển.
+
+Sáu đoạn hướng dẫn của Principle 9 chia thành ba phần. Cách tính và theo dõi trạng thái theo pháp nhân, quốc gia, khu vực, đồng tiền và nơi lưu giữ (đoạn 88, chú thích 12) nằm ở [[collateral-positions-are-tracked-by-legal-entity-jurisdiction-currency-and-custody-location]]. Đánh giá tài sản đủ điều kiện, đa dạng hóa nguồn và điều chỉnh cho tài sản trong vị thế phòng ngừa (đoạn 89–90) nằm ở [[collateral-sources-are-assessed-for-central-bank-and-market-eligibility-diversified-and-adjusted-for-tied-positions]]. Nhu cầu tài sản bảo đảm theo khung thời gian, trong ngày và do sự kiện kích hoạt (đoạn 91–93) nằm ở [[collateral-must-cover-structural-short-term-intraday-and-trigger-driven-needs]]. TT50 Điều 14 khoản 7 ở trên giữ gần như nguyên cấu trúc này: khoản 7a gần với đoạn 88, 89 và 91, khoản 7b gần với phần phái sinh của đoạn 93.

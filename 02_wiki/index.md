@@ -933,26 +933,49 @@
 - [[liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr]] — HQLA dư không chuyển được bị loại khỏi LCR hợp nhất
 - [[lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency]] — LCR báo cáo một đồng tiền, nhu cầu theo dõi theo từng đồng tiền trọng yếu
 - [[principles-for-sound-liquidity-risk-management-and-supervision]] — Sound Principles (bcbs144): 17 nguyên tắc chia năm nhóm, được LCR và SRP50 dẫn chiếu
-- [[banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile]] — Nguyên tắc 1 bcbs144: ngân hàng tự chịu trách nhiệm, giữ cushion HQLA tương xứng bốn yếu tố rủi ro; giám sát đánh giá khung và trạng thái
+- [[banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile]] — Principle 1 trong Sound Principles (bcbs144): ngân hàng tự chịu trách nhiệm, giữ cushion HQLA tương xứng bốn yếu tố rủi ro; giám sát đánh giá khung và trạng thái
 - [[liquidity-supervision-compensates-for-weaker-bank-incentives-under-central-bank-support-and-deposit-insurance]] — vì sao BCBS giao cơ quan giám sát vai trò thanh khoản: ngân hàng đủ vốn vẫn có thể thiếu thanh khoản, rủi ro hiếm, kỳ vọng hỗ trợ của NHTW và bảo hiểm tiền gửi
 - [[liquidity-risk-tolerance]] — Principle 2 trong Sound Principles: HĐQT đặt mức rủi ro thanh khoản chấp nhận, theo chiến lược và khẩu vị rủi ro chung
 - [[senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually]] — Principle 3 trong Sound Principles: năm mảng chính sách của chiến lược thanh khoản, vai trò ban điều hành và HĐQT
+- [[board-of-directors-and-senior-management-label-two-decision-making-functions-not-legal-constructs]] — Principle 3 chú thích 4: HĐQT và ban điều hành là hai chức năng ra quyết định, không phải cấu trúc pháp lý
 - [[independent-liquidity-control-functions-can-challenge-business-line-assumptions]] — Principle 3 trong Sound Principles: kiểm soát độc lập, kiểm toán nội bộ, escalation khi vượt hạn mức
 - [[the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs]] — Principle 3 trong Sound Principles: sáu dấu hiệu thanh khoản phải báo ngay cho HĐQT
 - [[liquidity-costs-benefits-and-risks-are-charged-to-business-lines-through-internal-pricing]] — Principle 4 trong Sound Principles: gán chi phí thanh khoản vào định giá nội bộ, đo hiệu quả, duyệt sản phẩm mới
-- [[liquidity-risk-identification-covers-embedded-options-market-liquidity-and-other-risk-types]] — Principle 5: nhận diện rủi ro thanh khoản ở mọi pháp nhân, embedded option, tương tác funding và market liquidity, illiquidity spiral
-- [[liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]] — Principle 5: đo dòng tiền theo kỳ hạn trong ngày đến trên 1 năm, bốn nhóm vị thế, liquidity gap, giả định có văn bản
+- [[liquidity-risk-identification-covers-embedded-options-market-liquidity-and-other-risk-types]] — Principle 5: câu nguyên tắc, nhận diện rủi ro thanh khoản ở mọi pháp nhân, embedded options, tương tác với rủi ro khác (nguyên văn đoạn 22, 25)
+- [[funding-and-market-liquidity-risks-interact-so-distressed-asset-sales-can-feed-illiquidity-spirals]] — Principle 5 đoạn 23–24: tương tác funding và market liquidity risk, bán tài sản dưới áp lực, illiquidity spiral
+- [[liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]] — Principle 5 đoạn 26–28: đo dòng tiền theo kỳ hạn trong ngày đến trên 1 năm, bốn nhóm vị thế (nguyên văn)
+- [[no-single-metric-captures-liquidity-risk-so-banks-combine-balance-sheet-and-cash-flow-metrics-across-normal-and-stressed-conditions]] — Principle 5 đoạn 47: không chỉ tiêu nào đủ, kết hợp chỉ tiêu bảng cân đối và dòng tiền, điều kiện bình thường và căng thẳng
+- [[pro-forma-cash-flow-projections-under-alternative-scenarios-produce-a-cumulative-liquidity-gap-that-rests-on-documented-assumptions]] — Principle 5 đoạn 48–49: dự báo dòng tiền pro-forma theo kịch bản, gap thanh khoản lũy kế, giả định được văn bản hóa
 - [[funding-stickiness-is-assessed-for-wholesale-providers-and-retail-deposits]] — Principle 5: độ bám của vốn bán buôn và tiền gửi bán lẻ, vốn có bảo đảm qua đêm không mặc định gia hạn
-- [[off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]] — Principle 5: cam kết ngoại bảng, sự kiện kích hoạt, bảo lãnh tạo cầu thanh khoản tiềm tàng
+- [[off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]] — Principle 5: cam kết ngoại bảng, ba nhóm khoản mục ngoại bảng, bảo lãnh và cam kết
+- [[off-balance-sheet-triggering-events-are-hard-to-model-and-are-analysed-even-without-past-draws]] — Principle 5: sự kiện kích hoạt cam kết ngoại bảng, phân tích cả khi chưa từng bị rút
+- [[guarantees-and-commitments-drain-liquidity-when-drawn-and-when-a-relied-on-guarantor-weakens-with-the-assets]] — Principle 5 đoạn 41–42: cam kết, thư tín dụng, bảo lãnh rút vốn khi bị gọi; rủi ro khi bên bảo lãnh suy yếu cùng tài sản
 - [[a-bank-counts-spv-liquidity-draws-but-never-spv-surplus-liquidity]] — Principle 5: tính phần SPV rút thanh khoản, không tính thanh khoản dư của SPV
+- [[a-bank-classifies-each-spv-as-a-liquidity-source-or-use-by-likelihood-regardless-of-accounting-consolidation]] — Principle 5: xếp SPV là nguồn hay nơi sử dụng thanh khoản theo khả năng xảy ra, bất kể hợp nhất
+- [[securitisation-creates-contingent-liquidity-risk-through-recourse-facilities-early-amortisation-and-lost-market-access]] — Principle 5: chứng khoán hóa tạo dòng ra qua truy đòi, hạn mức, trả nợ sớm và mất kênh vốn khi căng thẳng
+- [[banks-may-support-sponsored-vehicles-and-affiliated-funds-in-stress-beyond-contractual-obligations]] — Principle 5: nghĩa vụ ngoài hợp đồng, hỗ trợ SPV, conduit, quỹ liên kết khi căng thẳng
 - [[foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility]] — Principle 5–7: chênh lệch thanh khoản ngoại tệ theo bốn yếu tố, rủi ro thị trường swap đóng
 - [[liquidity-limits-cap-cumulative-cash-flow-mismatches-and-keep-stressed-liquidity-above-needs]] — Principle 5: hạn mức gap dòng tiền lũy kế, thanh khoản sẵn có vượt nhu cầu khi căng thẳng
-- [[liquidity-early-warning-indicators]] — Principle 5: 18 chỉ báo cảnh báo sớm thanh khoản và chỉ báo điều khoản kích hoạt
+- [[liquidity-early-warning-indicators]] — Principle 5 đoạn 53–55: câu dẫn, chỉ báo điều khoản kích hoạt; 18 chỉ báo ở hai trang con
+- [[liquidity-early-warning-indicators-on-the-banks-own-condition-cover-balance-sheet-shifts-asset-quality-and-reputation]] — Principle 5 đoạn 54: 9 chỉ báo về tình trạng của chính ngân hàng (bảng cân đối, chất lượng tài sản, hình ảnh), nguyên văn
+- [[liquidity-early-warning-indicators-on-market-and-counterparty-reactions-cover-funding-costs-spreads-collateral-calls-and-outflows]] — Principle 5 đoạn 54: 9 chỉ báo về phản ứng của thị trường và đối tác (chi phí vốn, spread, gọi ký quỹ, dòng ra), nguyên văn
 - [[liquidity-management-information-systems-report-positions-by-currency-entity-and-horizon]] — Principle 5: MIS thanh khoản theo đồng tiền, pháp nhân, kỳ hạn; tiêu chí và tần suất báo cáo
-- [[intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion]] — Principle 6: quản lý thanh khoản giữa các pháp nhân, hạn mức nội tập đoàn, lây lan danh tiếng
-- [[funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity]] — Principle 7: đa dạng hóa nguồn và kỳ hạn vốn, tám nguồn vốn thay thế, rủi ro chứng khoán hóa
-- [[market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress]] — Principle 7: duy trì và thử khả năng tiếp cận thị trường, quan hệ nhà cấp vốn khi căng thẳng
-- [[intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8]] — Principle 8: hai mục tiêu và sáu yếu tố vận hành của quản lý thanh khoản trong ngày
+- [[intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion]] — Principle 6: câu nguyên tắc, kênh cấp vốn nội tập đoàn và ba loại hạn mức
+- [[a-local-stress-event-can-strain-the-whole-banking-group-through-reputational-contagion]] — Principle 6 đoạn 60, 62: cú sốc địa phương lan lên cả tập đoàn qua lây lan danh tiếng, giao tiếp và CFP để giảm
+- [[liquidity-transferability-assumptions-reflect-country-legal-regimes-and-are-transparent-to-supervisors]] — Principle 6 đoạn 59, 64: chuyên môn pháp lý từng quốc gia, giả định chuyển vốn minh bạch với cơ quan giám sát
+- [[funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity]] — Principle 7: câu nguyên tắc, đa dạng hóa nguồn và kỳ hạn vốn, theo dõi thành phần nguồn vốn (nguyên văn đoạn 65, 67)
+- [[funding-concentration-is-limited-and-wholesale-reliant-banks-hold-more-unencumbered-liquid-assets]] — Principle 7 đoạn 66: hạn chế tập trung nguồn vốn, ngân hàng dựa vào vốn bán buôn giữ thêm tài sản thanh khoản không bị ràng buộc
+- [[alternative-funding-sources-are-identified-and-tested-because-some-are-unavailable-or-delayed-in-stress]] — Principle 7 đoạn 74–76: tám nguồn vốn thay thế, thử khả năng huy động, rủi ro chứng khoán hóa
+- [[market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress]] — Principle 7 đoạn 68–70: duy trì và thử khả năng tiếp cận thị trường
+- [[strong-relationships-with-funds-providers-reveal-their-behaviour-in-shocks-and-give-a-line-of-defence]] — Principle 7 đoạn 71: quan hệ với nhà cấp vốn cho biết hành vi khi có cú sốc, là tuyến phòng vệ
+- [[reliable-funders-may-withdraw-in-stress-over-their-own-liquidity-needs-or-the-banks-capital-losses]] — Principle 7 đoạn 72–73: nhà cấp vốn quen thuộc có thể rút khi căng thẳng vì nhu cầu riêng hoặc lỗ vốn của ngân hàng
+- [[intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8]] — Principle 8: câu nguyên tắc và hai mục tiêu quản lý thanh khoản trong ngày (nguyên văn đoạn 78, chú thích 10–11)
+- [[intraday-payment-failures-spread-to-counterparties-payment-systems-and-money-markets]] — Principle 8 đoạn 77: chậm thanh toán trong ngày lan sang đối tác, hệ thống thanh toán và thị trường tiền tệ
+- [[intraday-liquidity-shortfalls-arise-from-uncertain-size-and-timing-of-gross-payment-flows]] — Principle 8 đoạn 79: thiếu hụt trong ngày đến từ quy mô và thời điểm bất định của dòng tiền gộp
+- [[intraday-liquidity-management-measures-expected-flows-and-monitors-positions-during-the-day]] — Principle 8 đoạn 80–81: yếu tố 1–2, đo dòng tiền dự kiến và theo dõi trạng thái trong ngày
+- [[intraday-liquidity-management-secures-intraday-funding-and-mobilises-collateral-to-obtain-it]] — Principle 8 đoạn 82–83: yếu tố 3–4, thu xếp vốn trong ngày và huy động tài sản bảo đảm
+- [[intraday-liquidity-management-controls-outflow-timing-and-prepares-for-unexpected-disruptions]] — Principle 8 đoạn 84–85: yếu tố 5–6, kiểm soát thời điểm dòng ra và chuẩn bị cho gián đoạn
+- [[intraday-liquidity-tools-are-tailored-to-each-significant-market-currency-and-the-banks-business-model]] — Principle 8 đoạn 86: công cụ áp theo từng thị trường, đồng tiền đáng kể và mô hình kinh doanh
 - [[liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]] — Principle 10: câu nguyên tắc và đoạn 94 nguyên văn, dịch, ý nghĩa
 - [[liquidity-stress-tests-span-group-entities-and-horizons-with-frequency-scaled-to-size-and-active-senior-management]] — Principle 10 đoạn 95–97: phạm vi tập đoàn và pháp nhân, tần suất, vai trò ban điều hành
 - [[liquidity-stress-scenarios-and-assumptions-cover-design-shocks-assumptions-behavioural-responses-and-review]] — Principle 10 mục Scenarios and assumptions (đoạn 98–107): trang mục nối các trang con
@@ -1001,7 +1024,7 @@
 - [[combining-intraday-monitoring-tools-reveals-a-banks-resilience-to-intraday-liquidity-shocks]] — năm cách ghép chỉ tiêu để đánh giá sức chịu đựng
 - [[large-value-payment-system-lvps]] — stub: hệ thống thanh toán giá trị lớn, RTGS
 - [[run-off-rate]] — tỷ lệ run-off và drawdown của LCR: hài hòa và quyền quốc gia, mức sàn tiền gửi bán lẻ, gắn với haircut; TT50 gọi là hệ số rút tiền
-- [[correspondent-banking]] — ngân hàng đại lý: giữ tiền gửi để quyết toán; khoản trả nội bộ hóa và thanh khoản trong ngày
+- [[correspondent-banking]] — ngân hàng đại lý: giữ tiền gửi để quyết toán; khoản trả nội bộ hóa; bcbs144 đoạn 46 (phía cung cấp) và đoạn 87 (phía dùng dịch vụ)
 - [[prime-brokerage]] — gói dịch vụ bù trừ, lưu ký, tài trợ, cho vay chứng khoán, giới thiệu vốn cho quỹ phòng hộ; tiền gửi từ đây không là tiền gửi vận hành trong LCR
 - [[public-sector-entity-pse]] — stub: tổ chức khu vực công ngoài chính phủ trung ương và ngân hàng trung ương
 
@@ -1215,7 +1238,10 @@
 - [[operational-deposit-excess-balance-methodology-is-set-in-bank-internal-policy]] — phương pháp xác định số dư vượt mức tiền gửi hoạt động do ngân hàng tự đặt
 - [[intraday-liquidity-management]] — thanh khoản trong ngày: hai mục tiêu, bảy nội dung tối thiểu
 - [[intraday-liquidity-events-and-correspondent-failures-are-reviewed-annually-by-vietnamese-banks]] — bên đại lý/lưu ký không trả nợ; thống kê 4 loại sự kiện hằng năm
-- [[collateral-position-management]] — danh sách, tiêu chí, trạng thái tài sản bảo đảm; yêu cầu bổ sung bảo đảm khi dùng phái sinh
+- [[collateral-position-management]] — TT50 danh sách, tiêu chí, trạng thái tài sản bảo đảm; Principle 9 câu nguyên tắc (nguyên văn)
+- [[collateral-positions-are-tracked-by-legal-entity-jurisdiction-currency-and-custody-location]] — Principle 9 đoạn 88, chú thích 12: theo dõi tài sản bảo đảm theo pháp nhân, quốc gia, khu vực, đồng tiền và nơi lưu ký
+- [[collateral-sources-are-assessed-for-central-bank-and-market-eligibility-diversified-and-adjusted-for-tied-positions]] — Principle 9 đoạn 89–90: đủ điều kiện với ngân hàng trung ương và thị trường, đa dạng hóa, điều chỉnh tied position
+- [[collateral-must-cover-structural-short-term-intraday-and-trigger-driven-needs]] — Principle 9 đoạn 91–93: tài sản bảo đảm cho nhu cầu cấu trúc, ngắn hạn, trong ngày và theo trigger
 - [[hqla-size-must-cover-stress-net-outflows-and-the-lcr-minimum]] — quy mô HQLA đủ cho dòng ra ròng theo kịch bản stress và ngưỡng LCR
 - [[an-unused-facility-secured-by-level-1-assets-at-the-sbv-counts-as-level-1-hqla]] — hạn mức chưa dùng tại NHNN, bảo đảm bằng HQLA cấp 1, tính là cấp 1 (Phụ lục I phần A)
 - [[foreign-bank-branches-may-count-parent-bank-committed-lines-as-hqla-up-to-50-and-40-percent-caps]] — hạn mức cam kết của ngân hàng mẹ vào HQLA chi nhánh: trần 50% và 40%, điều kiện, báo cáo

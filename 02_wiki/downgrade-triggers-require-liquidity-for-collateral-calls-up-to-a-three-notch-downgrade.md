@@ -4,7 +4,7 @@ type: concept
 tags: [lcr, basel-iii, liquidity-regulation, cash-outflows, collateral, credit-rating]
 sources: [basel_lcr, bcbs144]
 status: draft
-last_updated: 2026-12-10
+last_updated: 2026-12-13
 part_of: [total-expected-cash-outflows, off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]
 governed_by: [lcr-stress-scenario-combines-idiosyncratic-and-market-wide-shocks-over-30-days]
 driven_by: [credit-ratings-represent-ordinal-ranking-scales-distorted-by-the-issuer-pays-conflict-and-curse-of-the-commons]
@@ -20,4 +20,12 @@ Giả định hạ 3 bậc khớp với một hệ quả của [[lcr-stress-scen
 
 Quy định tương ứng của TT50 nằm ở trang [[a-rating-downgrade-of-up-to-three-notches-adds-the-full-triggered-calls-to-tt50-lcr-outflows]].
 
-Principle 5 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] đã yêu cầu ngân hàng đưa vào phân tích rủi ro thanh khoản dòng tiền từ việc định giá lại, thực hiện hoặc đáo hạn hợp đồng phái sinh, kể cả khả năng đối tác đòi thêm tài sản bảo đảm khi xếp hạng hoặc chất lượng tín dụng của ngân hàng giảm, hoặc khi giá tài sản cơ sở giảm (bcbs144, Principle 5, Financial derivatives, đoạn 40, d.218–220). Xác nhận kịp thời giao dịch phái sinh OTC là điều kiện của phân tích này, vì giao dịch chưa xác nhận làm số đo phơi nhiễm tiềm năng thiếu chính xác (bcbs144, Principle 5, Financial derivatives, đoạn 40, d.220). Bcbs144 (2008) nêu yêu cầu ở dạng định tính và xếp phái sinh vào một trong ba nhóm [[off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model|cầu thanh khoản tiềm tàng ngoại bảng]]; LCR lượng hóa nó thành dòng ra cho mức hạ tới ba bậc như trên.
+Principle 5 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] đã đặt yêu cầu cùng loại ở dạng định tính, trong mục Financial derivatives (bcbs144, Principle 5, đoạn 40, d.218–220).
+
+> "A bank should incorporate cash flows related to the repricing, exercise or maturity of financial derivatives contracts in its liquidity risk analysis, including the potential for counterparties to demand additional collateral in an event such as a decline in the bank’s credit rating or creditworthiness or a decline in the price of the underlying asset. Timely confirmation of OTC derivatives transactions is fundamental to such analyses, because unconfirmed trades call into question the accuracy of a bank’s measures of potential exposure." (bcbs144, Principle 5, đoạn 40, d.220)
+
+Dịch: Ngân hàng phải đưa vào phân tích rủi ro thanh khoản các dòng tiền gắn với việc định giá lại, thực hiện hoặc đáo hạn hợp đồng phái sinh tài chính, kể cả khả năng đối tác đòi thêm tài sản bảo đảm khi xảy ra sự kiện như xếp hạng tín nhiệm hoặc chất lượng tín dụng của ngân hàng giảm, hoặc giá tài sản cơ sở giảm. Xác nhận kịp thời giao dịch phái sinh OTC là nền tảng của các phân tích này, vì giao dịch chưa được xác nhận làm mất độ tin cậy của số đo phơi nhiễm tiềm năng (potential exposure) của ngân hàng.
+
+Ý nghĩa: phái sinh tạo hai loại dòng ra. Loại thứ nhất là dòng tiền theo hợp đồng khi định giá lại, thực hiện hoặc đáo hạn. Loại thứ hai là tài sản bảo đảm đối tác gọi thêm khi ngân hàng hoặc tài sản cơ sở xấu đi, tức rơi vào đúng lúc ngân hàng yếu. Yêu cầu xác nhận giao dịch OTC là điều kiện về dữ liệu: giao dịch chưa xác nhận thì chưa chắc ngân hàng nợ đối tác bao nhiêu, do đó số đo dòng ra cũng chưa chắc.
+
+Đoạn 40 nằm trong nhóm phái sinh của [[off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model|cầu thanh khoản tiềm tàng ngoại bảng]]. Bcbs144 (2008) chỉ yêu cầu đưa dòng tiền này vào phân tích; LCR lượng hóa phần gọi thêm tài sản bảo đảm thành dòng ra cho mức hạ tới ba bậc như các đoạn trên.

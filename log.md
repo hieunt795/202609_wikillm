@@ -2424,3 +2424,28 @@ README: thêm ngoại lệ nguyên văn bcbs144 và dòng bản quyền BIS.
 ## [2026-12-12:23-31-52] schema | Văn bản quy định, chuẩn mực chép nguyên văn kèm giải thích
 Thay "ngoại lệ bcbs144" bằng luật theo loại văn bản: §7 luật 4, §10, wiki-pages.md, review-node, ingest, README, decisions.md (đóng mục treo 2026-10-12).
 Bản kê thêm cột Loại văn bản (6 nguồn chuẩn mực); --quotes đọc cột này, kiểm cả tiếng Việt và dòng bảng HTML, chặn trang từ 2026-12-12. Kiểm: 0 lệch trang mới, 27 ứng viên trang cũ.
+
+## [2026-12-13:21-10-25] ingest | bcbs144 Principle 1–4 chép nguyên văn (lượt 1/5)
+- Chuyển 9 trang sang nguyên văn + Dịch + Ý nghĩa (Principle 1–4, đoạn 8–21, chú thích 4; đoạn 58 trên trang entity); tạo 1 trang mới `board-of-directors-and-senior-management-label-…`; hub sửa chú thích và thêm link Principle 6.
+- `--graph`: +1 trang, +8 link, mất link board-alerts → HQLA (xoá câu không có căn cứ, đã duyệt Q7).
+- Còn 4 lượt: Principle 5 (hai lượt), Principle 6–7, Principle 8–9.
+
+## [2026-12-13:21-12-02] ingest | bcbs144 Principle 5 đoạn 22–42 và 47–49 chép nguyên văn (lượt 2/5)
+- Chuyển 6 trang sang nguyên văn (nhận diện, đo lường, độ bám nguồn vốn, ngoại bảng, SPV); tạo 8 trang mới (illiquidity spiral, sự kiện kích hoạt, chứng khoán hóa, hỗ trợ ngoài hợp đồng, xếp loại SPV, bảo lãnh và cam kết, bộ chỉ tiêu, dự báo dòng tiền pro-forma).
+- `--graph`: link mất là link dời sang trang mới (Bindseil, LCR cam kết, contractual maturity), các trang đích vẫn còn backlink.
+- Còn 3 lượt: Principle 5 phần còn lại (đoạn 40, 43–45, 50–57), Principle 6–7, Principle 8–9.
+
+## [2026-12-13:21-13-27] ingest | bcbs144 Principle 5 đoạn 40, 50–57 chép nguyên văn (lượt 3/5)
+- Chuyển 4 trang sang nguyên văn (downgrade trigger, hạn mức, chỉ báo cảnh báo sớm, MIS); tạo 2 trang mới chép nguyên văn 18 chỉ báo cảnh báo sớm; chú thích Principle 5 thống nhất theo mẫu Principle 10.
+- `--graph`: +2 trang; link hạn mức và chỉ báo cảnh báo sớm trỏ sang trang dự báo dòng tiền và trang bộ chỉ tiêu thay trang đo lường.
+- Còn 2 lượt: Principle 6–7 (kèm trang FX, đoạn 43–45), Principle 8–9 (kèm `correspondent-banking`).
+
+## [2026-12-13:21-14-29] ingest | bcbs144 Principle 6–7 và Principle 5 đoạn 43–45 chép nguyên văn (lượt 4/5)
+- Chuyển 4 trang sang nguyên văn (hạn mức nội tập đoàn, FX, chiến lược huy động, tiếp cận thị trường); tạo 6 trang mới (lây lan danh tiếng, giả định chuyển vốn, tập trung nguồn vốn, quan hệ nhà cấp vốn, nhà cấp vốn rút khi căng thẳng, nguồn vốn thay thế).
+- `--graph`: +6 trang; link mất là link dời sang trang mới (tập trung nguồn vốn, chứng khoán hóa, CFP, tolerance).
+- Còn 1 lượt: Principle 8–9 (kèm `correspondent-banking`).
+
+## [2026-12-13:21-16-59] ingest | bcbs144 Principle 8–9 và đoạn 46, 87 chép nguyên văn (lượt 5/5)
+- Chuyển 3 trang sang nguyên văn (mục tiêu Principle 8, correspondent-banking, collateral-position-management kèm câu ánh xạ TT50); tạo 9 trang mới (đoạn 77, 79, bốn trang sáu yếu tố vận hành, ba trang Principle 9).
+- `--graph`: link `collateral-position-management` ↔ trang Principle 8 dời sang trang yếu tố 3–4 và trang nhu cầu tài sản bảo đảm.
+- Đoạn nguyên văn 79 (276 từ) vượt ngưỡng 250, người dùng chấp nhận.

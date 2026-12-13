@@ -25,7 +25,6 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `tt50-sets-intraday-liquidity-duties-while-basel-srp50-sets-supervisory-measurement-tools` | câu mở đầu còn nói về LCR, chưa nêu ý cốt lõi theo title (§7 luật 2); thêm câu mở đầu hay không | —
 - Memory `name-the-principle-and-its-document` | sửa 6 lần "Nguyên tắc N" của bcbs144 trên 5 trang (`principles-for-sound-…` ×2, `banks-must-be-able-to-return-collateral-…`, `hqla-operational-requirements`, `intraday-liquidity`, `tt50-sets-intraday-liquidity-duties-…`)? 57 lần nhắc lại "Principle N" trơn trên 28 trang: sửa hết hay nới quy tắc (bắt buộc ở lần nhắc đầu trang)? Áp cho "nguyên tắc 1, 2, 3" của LCR31 ALA trên 3 trang không? | —
 - `liquidity-risk-tolerance` | thêm link sang trang Principle 14 (`supervisors-regularly-assess-…`) ở câu cuối hay không | bcbs144 d.113
-- `bcbs144` chú thích 5 (d.163), chú thích 8 (d.238) | chỉ dẫn chiếu, không claim; duyệt ghi `bỏ qua:` vào `03_state/bcbs144.md` | `--coverage bcbs144`
 
 ## B. Review
 
@@ -46,7 +45,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - Trang so sánh TT50–SRP50 | kết luận "TT50 không định nghĩa chỉ tiêu, không nêu báo cáo trong ngày" mới đối chiếu khoản 6 Điều 14, chưa rà phần khác của TT50 | TT50 d.493–521
 - Trang enrich bởi research TT50–Basel (2026-12-10) | 15 trang TT50 dòng ra, dòng vào có thêm câu so với Basel LCR40 và 4 trang analysis mới `tt50-copies-basel-…` chưa `reviewed`; `contractual-disbursement-…-in-tt50` 974 từ, không thêm câu | `Claude outputs/research-2026-12-10-tt50-vs-basel-lcr-run-off-S1..S4.md`
 - `haircut`, `run-off-rate`, `deposit-insurance` | stub → draft 2026-12-10, chưa `reviewed` | `log.md` 2026-12-10 21-37-18
-- Trang bcbs144 (2026-12-10) | Principle 10 đã chép nguyên văn và review đủ 8 trang + 5 trang danh sách (2026-12-12); trang Principle 1–9, 11–17 chưa `reviewed` và chờ ingest lại theo dạng nguyên văn (mục C); `reviewed` cũ hơn `last_updated` ở `principles-for-sound-…`, `collateral-position-management`, `contingency-funding-plan`, `correspondent-banking`, `liquidity-risk-controls-and-hqla-…` | `log.md` 2026-12-10 21-50 → 22-41
+- Trang bcbs144 | Principle 10 đã review (2026-12-12); Principle 1–9 chép nguyên văn 2026-12-13 (26 trang mới, 26 trang sửa) chưa `reviewed`, chạy `/review-node` theo cụm; `reviewed` cũ hơn `last_updated` ở `principles-for-sound-…`, `collateral-position-management`, `contingency-funding-plan`, `correspondent-banking`, `liquidity-risk-controls-and-hqla-…` | `log.md` 2026-12-13 21-10 → 21-16
 
 ## C. Ingest
 
@@ -61,7 +60,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - `--verify-sources` 2026-12-12 | vẫn THIẾU SRP50 `_normalized`, `basel/ICAAP-…pdf` (nay ở `alm/`); LECH byte EBA Liquidity Buffers, ssm-ilaap (số dòng giữ nguyên); thêm NSFR, LCR FAQ, intraday, MBI, 2023 banking turmoil, NMD literature CHUA KE: người dùng xác nhận rồi kê lại ở lint | `--verify-sources`
 - Bản sửa chú thích BẢNG chưa chép | `NSFR-basel-framework-standard-NSF_normalized.md`, `SRP-50-Liq-…-81531_normalized.md` trong `Claude outputs/fix-bang-2026-12-07/` (kiểm lại cả 5 đã chép đủ chưa) | `Claude outputs/fix-bang-2026-12-07/`
 - `bcbs144` Introduction | d.1–42 chưa ingest; các chunk còn lại đã phủ | `--coverage bcbs144`
-- `bcbs144` Principle 1–9, 11–17 | ingest lại dạng nguyên văn + "Dịch:" + "Ý nghĩa:" như Principle 10 (§7 luật 4, nguồn chuẩn mực); khoảng 60–70 trang, ≤ 15 trang mỗi lượt; ước số từ = từ tiếng Anh × 3 khi chia trang; chép nguyên văn bằng script, `--quotes` phải sạch | `03_state/bcbs144.md`
+- `bcbs144` Principle 11–17 | ingest lại dạng nguyên văn + "Dịch:" + "Ý nghĩa:" như Principle 10 (§7 luật 4, nguồn chuẩn mực); Principle 1–9 xong 2026-12-13 (mẫu điều phối: `Claude outputs/ingest_proposals/MASTER_PROPOSAL.md`), ≤ 15 trang mỗi lượt; ước số từ = từ tiếng Anh × 3 khi chia trang; chép nguyên văn bằng script, `--quotes` phải sạch | `03_state/bcbs144.md`
 - Trang cũ của nguồn chuẩn mực (`basel_lcr`, `basel_srp50`, `tt50_2026_sbv`, `tt83_2025_sbv`, `vbhn04_2022_sbv`) | đổi sang nguyên văn + giải thích khi review hoặc ingest lại (§7 luật 4); 27 ứng viên trích dẫn lệch nguồn trên 20 trang cũ (phần lớn VBHN04: chữ hoa, cụm viết tắt) | `--quotes`
 - `bcbs144` bản cũ | `bcbs144-principles-sound-liquidity_normalized.md` (676 dòng) trong `alm/` trùng bản đã kê, không được trích; xoá hay giữ (người dùng tự làm, agent không sửa `01_sources/`) | `03_state/_sources_manifest.md`
 - Bản trùng trong `alm/01. Liquidity & Funding Risk/` | `intraday-ECB-ssm…_normalized.md` trùng `ECB-ssm…_normalized.md` (PDF cũ `intraday-ECB…pdf` đã bỏ); `Claude outputs/EBA-Guidelines-on-Liquidity-Buffers_normalized.md` (04/12, lệch dòng) khác bản trong `01_sources/`: xoá hay giữ | —
@@ -96,6 +95,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - 41 "LINK MẤT" của `--graph` so với HEAD trước merge | chưa kiểm từng link; nhiều khả năng do lint remote gỡ; đối chiếu diff `origin/main`; `--graph` chưa nhận ra đổi tên trang | —
 - Lint lượt tới, từ research S1–S4 | `lcr-cash-inflows-count-contractual-receivables-…` ghi "do từng nước" → "quốc gia, khu vực"; xoá mục `_inbox.md` "Phụ lục I phần B lượt B2" (cả hai việc đã xong); cờ "nên" có sẵn trên vài trang Basel LCR40; I10 còn: cập nhật `total-expected-cash-outflows` | báo cáo research S1–S4
 - Backlink trang Principle 10 mới | ~15 trang đích (`run-off-rate`, `haircut`, `secured-funding`, `contingency-funding-plan`…) chưa link ngược về 5 trang giả định/cú sốc; mỗi trang mới đã có backlink từ trang cha | `--backlinks`
+- Trang vượt ngưỡng `--size` đã được người dùng chấp nhận (ingest bcbs144 P1–9) | senior-management 1.672, FX 1.414, pricing 1.195, banks-own 1.090, pro-forma 1.066, stickiness 1.029, entity 1.019, market-access 1.017 từ; đoạn nguyên văn 79 (276 từ); lint không cần tách lại | `--size`
 
 ## E. Vặt
 
