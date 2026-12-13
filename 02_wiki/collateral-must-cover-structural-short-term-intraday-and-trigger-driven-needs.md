@@ -5,6 +5,8 @@ tags: [bcbs, collateral, liquidity-risk-management, intraday-liquidity, derivati
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, collateral-position-management]
 analogous: [liquidity-stress-test-contingent-claim-assumptions-cover-margin-calls-committed-and-received-lines-vehicles-complex-products-and-rating-triggers]
 related: [intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8, asset-backed-securitization-achieves-bankruptcy-remoteness-via-true-sale-and-non-recourse-spvs]

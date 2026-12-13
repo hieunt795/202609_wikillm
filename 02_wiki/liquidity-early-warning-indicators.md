@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, early-warning-indicators]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 driven_by: [no-single-metric-captures-liquidity-risk-so-banks-combine-balance-sheet-and-cash-flow-metrics-across-normal-and-stressed-conditions]
 contrasts: [the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs]

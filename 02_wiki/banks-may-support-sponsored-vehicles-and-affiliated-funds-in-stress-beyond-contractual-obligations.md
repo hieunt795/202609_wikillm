@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, contingent-liquidity, securitisation, sp
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model, principles-for-sound-liquidity-risk-management-and-supervision]
 analogous: [non-contractual-contingent-obligations-arise-from-reputational-pressure-to-support-sold-or-sponsored-products]
 related: [a-bank-counts-spv-liquidity-draws-but-never-spv-surplus-liquidity, securitisation-creates-contingent-liquidity-risk-through-recourse-facilities-early-amortisation-and-lost-market-access, liquidity-stress-test-contingent-claim-assumptions-cover-margin-calls-committed-and-received-lines-vehicles-complex-products-and-rating-triggers]
 ---

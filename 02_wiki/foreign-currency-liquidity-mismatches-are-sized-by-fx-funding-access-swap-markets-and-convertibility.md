@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, foreign-currency, fx-swap]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]
 analogous: [lcr-is-met-in-one-currency-while-liquidity-needs-are-monitored-by-significant-currency]
 related: [central-bank-fx-swap-lines-and-cross-border-liquidity, intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion, funding-concentration-is-limited-and-wholesale-reliant-banks-hold-more-unencumbered-liquid-assets]

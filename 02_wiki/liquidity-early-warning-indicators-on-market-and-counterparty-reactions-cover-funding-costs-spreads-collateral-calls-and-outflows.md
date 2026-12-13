@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, early-warning-indicators]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-early-warning-indicators]
 related: [correspondent-banking, funding-stickiness-is-assessed-for-wholesale-providers-and-retail-deposits, liquidity-early-warning-indicators-on-the-banks-own-condition-cover-balance-sheet-shifts-asset-quality-and-reputation, the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs]
 ---

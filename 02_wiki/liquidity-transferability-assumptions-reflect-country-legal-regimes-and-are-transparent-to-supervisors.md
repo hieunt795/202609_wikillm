@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, banking-group, supervision]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion]
 analogous: [liquidity-stress-test-assumptions-also-cover-liquidity-transferability-remedial-actions-and-balance-sheet-growth, liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr]
 related: [deposit-insurance, comparative-central-bank-operational-frameworks-normal-times]

@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, funding-liquidity, market-liquidity]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 governs: [liquidity-risk]
 analogous: [tt83-liquidity-risk-is-identified-from-other-risk-types-and-measured-on-four-fronts]

@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, funding-strategy, funding-concentration]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 has_part: [market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress, funding-concentration-is-limited-and-wholesale-reliant-banks-hold-more-unencumbered-liquid-assets, alternative-funding-sources-are-identified-and-tested-because-some-are-unavailable-or-delayed-in-stress]
 analogous: [tt83-liquidity-strategy-prices-liquidity-cost-into-ftp-and-ties-limits-to-regulatory-ratios]
@@ -33,4 +35,4 @@ Dịch: Ban điều hành (senior management) phải nắm được cơ cấu, �
 
 Stress test kiểm tương quan nêu ở đoạn 65 qua giả định về tương quan giữa các thị trường vốn trong [[liquidity-stress-test-funding-assumptions-cover-retail-run-off-wholesale-availability-market-correlation-and-tenors|giả định nguồn vốn của Principle 10]]. Hạn chế tập trung, vốn bán buôn và thanh khoản theo từng đồng tiền (đoạn 66) nằm ở trang [[funding-concentration-is-limited-and-wholesale-reliant-banks-hold-more-unencumbered-liquid-assets]]. TT83 yêu cầu chiến lược đa dạng hóa nguồn và kỳ hạn huy động ở trang [[tt83-liquidity-strategy-prices-liquidity-cost-into-ftp-and-ties-limits-to-regulatory-ratios]]. Việc duy trì và thử khả năng tiếp cận thị trường của Principle 7 (đoạn 68–71) ghi ở trang [[market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress]].
 
-Principle 7 còn yêu cầu ngân hàng xác định trước các nguồn vốn thay thế cho cú sốc thanh khoản nghiêm trọng, định kỳ thử từng phương án huy động, và không dựa quá mức vào chứng khoán hóa (bcbs144, Principle 7, Managing market access, đoạn 74–76, d.347–360). Danh sách nguồn thay thế và lý do phải thử từng nguồn ghi ở [[alternative-funding-sources-are-identified-and-tested-because-some-are-unavailable-or-delayed-in-stress]].
+Principle 7 còn yêu cầu ngân hàng xác định trước các nguồn vốn thay thế cho cú sốc thanh khoản nghiêm trọng, định kỳ rà soát và thử từng phương án huy động (bcbs144, Principle 7, Managing market access, đoạn 74–75, d.347–358). Đoạn 76 lưu ý việc dựa quá mức vào chứng khoán hóa làm ngân hàng khó khớp dòng tiền nhận về với nhu cầu vốn khi thị trường chứng khoán hóa không cấp thanh khoản lúc căng thẳng (bcbs144, Principle 7, Managing market access, đoạn 76, d.360). Danh sách nguồn thay thế và lý do phải thử từng nguồn ghi ở [[alternative-funding-sources-are-identified-and-tested-because-some-are-unavailable-or-delayed-in-stress]].

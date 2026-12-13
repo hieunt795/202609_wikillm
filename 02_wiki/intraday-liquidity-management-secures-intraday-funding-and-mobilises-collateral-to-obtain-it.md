@@ -5,6 +5,8 @@ tags: [bcbs, intraday-liquidity, collateral, liquidity-risk-management]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8]
 driven_by: [collateral-position-management]
 related: [principles-for-sound-liquidity-risk-management-and-supervision, intraday-liquidity, correspondent-banking]

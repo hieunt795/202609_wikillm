@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, early-warning-indicators]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-early-warning-indicators]
 related: [concentration-of-funding-metric, foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility, liquidity-limits-cap-cumulative-cash-flow-mismatches-and-keep-stressed-liquidity-above-needs, downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade, liquidity-early-warning-indicators-on-market-and-counterparty-reactions-cover-funding-costs-spreads-collateral-calls-and-outflows]
 ---

@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, banking-group, contagion]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion]
 governed_by: [liquidity-risk-tolerance]
 related: [contingency-funding-plan, the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds, contingency-funding-plans-assign-crisis-roles-escalation-paths-and-communication-plans]

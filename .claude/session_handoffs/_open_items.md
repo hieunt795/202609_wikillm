@@ -28,6 +28,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 
 ## B. Review
 
+- Đổi title 2 trang bcbs144 bị giữ lại khi review (đề xuất ở `_inbox.md` 2026-12-13): `intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion`, `funding-stickiness-is-assessed-for-wholesale-providers-and-retail-deposits` | duyệt rồi review lại
 - B04 dòng 09–22 | đối chiếu lại cột cách lấy số; cùng kiểu lỗi đã gặp ở B02: câu nối bỏ điều kiện, chữ "cấp TK", danh sách thuyết minh chép thiếu | d.2205–2375
 - Trang `vbhn04_2022_sbv` chưa `reviewed` | khoảng 47 B04, 22 B03, 6 B05; soát: câu suy luận không chú thích trong đoạn claim, link đúng chủ đề nhưng sai trang, bảng tóm tắt bỏ điều kiện "không bao gồm…", chú thích trỏ vào vùng `bỏ qua` (B04 gián tiếp d.2584–3129) | —
 - Trang mới phiên 2026-11-20 chưa `reviewed` | `vamc-special-bonds`, bảng thay đổi vốn chủ sở hữu, tài sản bảo đảm, bên liên quan, định lại lãi suất, kỳ đáo hạn, báo cáo bộ phận, `b05a-…`, `condensed-…` (dòng XI–XII B03b), `foreign-currency-position` | —
@@ -45,7 +46,7 @@ File sống: sửa tại chỗ, mỗi mục một dòng `- <trang hoặc việc>
 - Trang so sánh TT50–SRP50 | kết luận "TT50 không định nghĩa chỉ tiêu, không nêu báo cáo trong ngày" mới đối chiếu khoản 6 Điều 14, chưa rà phần khác của TT50 | TT50 d.493–521
 - Trang enrich bởi research TT50–Basel (2026-12-10) | 15 trang TT50 dòng ra, dòng vào có thêm câu so với Basel LCR40 và 4 trang analysis mới `tt50-copies-basel-…` chưa `reviewed`; `contractual-disbursement-…-in-tt50` 974 từ, không thêm câu | `Claude outputs/research-2026-12-10-tt50-vs-basel-lcr-run-off-S1..S4.md`
 - `haircut`, `run-off-rate`, `deposit-insurance` | stub → draft 2026-12-10, chưa `reviewed` | `log.md` 2026-12-10 21-37-18
-- Trang bcbs144 | Principle 10 đã review (2026-12-12); Principle 1–9 chép nguyên văn 2026-12-13 (26 trang mới, 26 trang sửa) chưa `reviewed`, chạy `/review-node` theo cụm; `reviewed` cũ hơn `last_updated` ở `principles-for-sound-…`, `collateral-position-management`, `contingency-funding-plan`, `correspondent-banking`, `liquidity-risk-controls-and-hqla-…` | `log.md` 2026-12-13 21-10 → 21-16
+- Trang bcbs144 | Principle 1–10 đã review (P1–9: 2026-12-13, 47 trang đạt); còn 5 trang: `principles-for-sound-…` và `correspondent-banking` chờ SRP50 (chú thích dẫn file đã mất), `downgrade-triggers-…` chờ ⚠️ Conflict; `contingency-funding-plan` có `reviewed` cũ hơn `last_updated` | `log.md` 2026-12-13 21-22 → 21-34
 
 ## C. Ingest
 

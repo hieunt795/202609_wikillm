@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, liquidity-metrics]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress, principles-for-sound-liquidity-risk-management-and-supervision]
 drives: [liquidity-limits-cap-cumulative-cash-flow-mismatches-and-keep-stressed-liquidity-above-needs, liquidity-early-warning-indicators]
 related: [pro-forma-cash-flow-projections-under-alternative-scenarios-produce-a-cumulative-liquidity-gap-that-rests-on-documented-assumptions]
 ---

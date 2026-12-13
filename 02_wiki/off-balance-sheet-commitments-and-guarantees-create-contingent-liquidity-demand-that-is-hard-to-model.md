@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, contingent-liquidity, off-balance-sheet]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress, principles-for-sound-liquidity-risk-management-and-supervision]
 has_part: [a-bank-counts-spv-liquidity-draws-but-never-spv-surplus-liquidity, downgrade-triggers-require-liquidity-for-collateral-calls-up-to-a-three-notch-downgrade, off-balance-sheet-triggering-events-are-hard-to-model-and-are-analysed-even-without-past-draws, securitisation-creates-contingent-liquidity-risk-through-recourse-facilities-early-amortisation-and-lost-market-access, banks-may-support-sponsored-vehicles-and-affiliated-funds-in-stress-beyond-contractual-obligations, guarantees-and-commitments-drain-liquidity-when-drawn-and-when-a-relied-on-guarantor-weakens-with-the-assets]
 ---
 

@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, cash-flow-projection, liquidity-gap, ass
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress, principles-for-sound-liquidity-risk-management-and-supervision]
 contrasts: [contractual-maturity-mismatch-profile]
 analogous: [contractual-maturity-data-exclude-behaviour-so-banks-run-their-own-going-concern-mismatch-analysis]
 related: [no-single-metric-captures-liquidity-risk-so-banks-combine-balance-sheet-and-cash-flow-metrics-across-normal-and-stressed-conditions, demand-deposits, liquidity-stress-test-assumptions-are-set-conservatively-across-seventeen-areas-and-tested-for-sensitivity]

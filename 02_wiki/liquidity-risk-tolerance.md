@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, governance, risk-appetite]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 driven_by: [risk-appetite]
 governs: [liquidity-risk, liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]

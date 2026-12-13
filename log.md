@@ -2449,3 +2449,47 @@ Bản kê thêm cột Loại văn bản (6 nguồn chuẩn mực); --quotes đ�
 - Chuyển 3 trang sang nguyên văn (mục tiêu Principle 8, correspondent-banking, collateral-position-management kèm câu ánh xạ TT50); tạo 9 trang mới (đoạn 77, 79, bốn trang sáu yếu tố vận hành, ba trang Principle 9).
 - `--graph`: link `collateral-position-management` ↔ trang Principle 8 dời sang trang yếu tố 3–4 và trang nhu cầu tài sản bảo đảm.
 - Đoạn nguyên văn 79 (276 từ) vượt ngưỡng 250, người dùng chấp nhận.
+
+## [2026-12-13:21-22-44] review | 5 trang
+- Đạt: `collateral-position-management`, `intraday-liquidity-objectives-…-principle-8`, `off-balance-sheet-commitments-…`, `liquidity-measurement-projects-…`; không claim nào sai nguồn, chỉ sửa 4 loại quan hệ.
+- Giữ lại: `intragroup-liquidity-limits-…` (title nói quá nội dung sau khi tách, ghi `_inbox.md`).
+- Bỏ qua khỏi lượt: hub `principles-for-sound-…` và `correspondent-banking` (file SRP50 mà chú thích dẫn đã mất), `downgrade-triggers-…` (⚠️ Conflict chưa xử lý).
+
+## [2026-12-13:21-24-41] review | 5 trang
+- Đạt: `liquidity-risk-is-monitored-…`, `liquidity-risk-tolerance`, `senior-management-…`, trang FX, `funding-strategy-…`; sửa 3 loại quan hệ trên trang theo dõi theo pháp nhân.
+- Đã sửa: `funding-strategy-…` ghi "yêu cầu không dựa quá mức vào chứng khoán hóa"; đoạn 76 chỉ nêu mối lo khi dựa quá mức (d.360), tách chú thích đoạn 74–75 và 76.
+- Không giữ lại trang nào; LCR10.3 còn diễn giải, ghi `_inbox.md`.
+
+## [2026-12-13:21-28-10] review | 5 trang
+- Đạt: `the-board-is-alerted-…`, `a-bank-counts-spv-…`, `banks-own-…`, `liquidity-risk-identification-…`, `market-access-…`; không claim nào sai nguồn.
+- Gắn `part_of` về trang Sound Principles cho 3 link chưa có loại (board-alerted, SPV, market-access).
+
+## [2026-12-13:21-29-40] review | 5 trang
+- Đạt: `banks-may-support-…`, `intraday-liquidity-shortfalls-…`, `liquidity-early-warning-indicators`, `liquidity-limits-…`; gắn `part_of` về trang Sound Principles cho 3 link chưa có loại.
+- Đã sửa chú thích: `funding-stickiness-…` câu mở dẫn cả đoạn 29 cho claim độ bám, đoạn 29 không nói ý đó; bỏ chú thích đoạn 29.
+- Giữ lại: `funding-stickiness-…` (title hẹp hơn nội dung, thiếu đoạn 29), ghi `_inbox.md`.
+
+## [2026-12-13:21-31-19] review | 5 trang
+- Đạt: `independent-liquidity-control-…`, `liquidity-risk-controls-and-hqla-…`, `no-single-metric-…`, `pro-forma-…`, `securitisation-creates-…`; gắn `part_of` về trang Sound Principles cho 4 link chưa có loại.
+- Đã sửa: `securitisation-creates-…` đoạn Ý nghĩa ghi "không tính chứng khoán hóa là nguồn sẵn có"; đoạn 38 (d.214) chỉ yêu cầu phản ánh khả năng mất kênh này.
+- TT50 khoản 1–2 trên trang `liquidity-risk-controls-and-hqla-…` còn diễn giải, ghi `_inbox.md`.
+
+## [2026-12-13:21-31-45] review | 5 trang
+- Đạt: ba trang Principle 9 (`collateral-positions-are-tracked-…`, `collateral-sources-are-assessed-…`, `collateral-must-cover-…`), `funding-concentration-…`, `intraday-liquidity-management-secures-…`.
+- Không claim nào sai nguồn; không giữ lại trang nào.
+
+## [2026-12-13:21-32-10] review | 5 trang
+- Đạt: `intraday-liquidity-tools-…`, `a-bank-classifies-each-spv-…`, `liquidity-costs-benefits-and-risks-…` (pricing), hai trang chỉ báo cảnh báo sớm (tình trạng ngân hàng, phản ứng thị trường).
+- Không claim nào sai nguồn; gắn `part_of` về trang Sound Principles cho 1 link chưa có loại.
+
+## [2026-12-13:21-33-13] review | 5 trang
+- Đạt: `a-local-stress-event-…`, `liquidity-transferability-assumptions-…`, `strong-relationships-with-funds-providers-…`, `alternative-funding-sources-…`, `reliable-funders-may-withdraw-…`.
+- Không claim nào sai nguồn; gắn `part_of` về trang Sound Principles cho 2 link chưa có loại.
+
+## [2026-12-13:21-33-45] review | 5 trang
+- Đạt: `liquidity-supervision-compensates-…`, `funding-and-market-liquidity-risks-interact-…`, `guarantees-and-commitments-drain-…`, `off-balance-sheet-triggering-events-…`; gắn `part_of` về trang Sound Principles cho 2 link chưa có loại.
+- Đã sửa: `board-of-directors-and-senior-management-…` ghi "không chỉ hai cơ quan theo cấu trúc pháp lý"; chú thích 4 (d.119) nói "not to identify legal constructs".
+
+## [2026-12-13:21-34-08] review | 4 trang
+- Đạt: `intraday-liquidity-management-measures-…`, `intraday-liquidity-management-controls-…`, `intraday-payment-failures-spread-…`, `liquidity-management-information-systems-…`.
+- Không claim nào sai nguồn; gắn loại cho 3 link chưa có loại (2 `related` sang trang đoạn 79, 1 `part_of` về trang Sound Principles).

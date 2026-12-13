@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, risk-limits]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 driven_by: [pro-forma-cash-flow-projections-under-alternative-scenarios-produce-a-cumulative-liquidity-gap-that-rests-on-documented-assumptions]
 analogous: [tt83-liquidity-strategy-prices-liquidity-cost-into-ftp-and-ties-limits-to-regulatory-ratios]

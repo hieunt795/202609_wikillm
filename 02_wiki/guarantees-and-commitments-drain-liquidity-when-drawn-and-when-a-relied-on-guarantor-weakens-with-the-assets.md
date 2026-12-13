@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, contingent-liquidity, off-balance-sheet,
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model, principles-for-sound-liquidity-risk-management-and-supervision]
 analogous: [committed-credit-and-liquidity-facilities, other-contingent-funding-obligations]
 related: [liquidity-stress-test-contingent-claim-assumptions-cover-margin-calls-committed-and-received-lines-vehicles-complex-products-and-rating-triggers]
 ---

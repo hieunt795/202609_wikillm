@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, contingent-liquidity, securitisation]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model, principles-for-sound-liquidity-risk-management-and-supervision]
 related: [asset-backed-securitization-achieves-bankruptcy-remoteness-via-true-sale-and-non-recourse-spvs, a-bank-counts-spv-liquidity-draws-but-never-spv-surplus-liquidity, banks-may-support-sponsored-vehicles-and-affiliated-funds-in-stress-beyond-contractual-obligations]
 ---
 
@@ -21,6 +23,6 @@ Dịch: Ngân hàng phát hành phải theo dõi, từ khi bắt đầu và tron
 
 Dịch: Đối với việc dùng SPV chứng khoán hóa làm nguồn vốn, ngân hàng cần xét liệu các phương tiện huy động vốn này có còn sẵn có cho ngân hàng trong các kịch bản bất lợi hay không. Ngân hàng đang gặp điều kiện thanh khoản bất lợi thường sẽ không còn tiếp cận liên tục thị trường chứng khoán hóa như một nguồn vốn, và phải phản ánh điều này trong quản lý thanh khoản hướng tới tương lai.
 
-Ý nghĩa: kênh vốn này đóng đúng lúc ngân hàng cần nó nhất. Kế hoạch thanh khoản cho kịch bản căng thẳng vì vậy không tính chứng khoán hóa là nguồn sẵn có.
+Ý nghĩa: kênh vốn này đóng đúng lúc ngân hàng cần nó nhất. Quản lý thanh khoản hướng tới tương lai vì vậy phản ánh khả năng mất kênh này khi ngân hàng gặp khó.
 
 SPV chứng khoán hóa còn đặt ra hai câu hỏi khác: phần thanh khoản SPV có thể rút từ ngân hàng, ở [[a-bank-counts-spv-liquidity-draws-but-never-spv-surplus-liquidity]], và việc ngân hàng hỗ trợ chương trình chứng khoán hóa, conduit ngoài hợp đồng, ở [[banks-may-support-sponsored-vehicles-and-affiliated-funds-in-stress-beyond-contractual-obligations]].

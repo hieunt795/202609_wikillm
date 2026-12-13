@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, internal-control, governance]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually, principles-for-sound-liquidity-risk-management-and-supervision]
 related: [three-lines-of-defence, contingency-funding-plan, the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs, liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios, the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds]
 ---
 

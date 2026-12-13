@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, management-information-system, reporting
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 analogous: [tt83-internal-liquidity-risk-reports-run-at-least-quarterly-with-six-items]
 related: [the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs, liquidity-limits-cap-cumulative-cash-flow-mismatches-and-keep-stressed-liquidity-above-needs]

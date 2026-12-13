@@ -5,11 +5,13 @@ tags: [bcbs, governance, liquidity-risk-management]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 related: [senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually]
 ---
 
-Trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]], hội đồng quản trị (HĐQT, board of directors) và ban điều hành (senior management) là nhãn của hai chức năng ra quyết định trong ngân hàng, không chỉ hai cơ quan theo cấu trúc pháp lý của một quốc gia cụ thể (bcbs144, Principle 3, chú thích 4, d.119). BCBS chọn cách gọi này vì chức năng của HĐQT khác nhau giữa các quốc gia (bcbs144, Principle 3, chú thích 4, d.119).
+Trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]], hội đồng quản trị (HĐQT, board of directors) và ban điều hành (senior management) là nhãn của hai chức năng ra quyết định trong ngân hàng, không dùng để chỉ cấu trúc pháp lý (legal constructs) (bcbs144, Principle 3, chú thích 4, d.119). BCBS chọn cách gọi này vì chức năng của HĐQT khác nhau giữa các quốc gia (bcbs144, Principle 3, chú thích 4, d.119).
 
 > "[^4]: The Committee is aware that there are significant differences in legislative and regulatory frameworks across countries as regards the functions of the board of directors and senior management. In some countries, the board has the main, if not exclusive, function of supervising the executive body (senior management, general management) so as to ensure that the latter fulfils its tasks. For this reason, in some cases, it is known as a supervisory board. This means that the board has no executive functions. In other countries, by contrast, the board has a broader competence in that it lays down the general framework for the management of the bank. Owing to these differences, the notions of the board of directors and senior management are used in this paper not to identify legal constructs but rather to label two decision-making functions within a bank." (bcbs144, Principle 3, chú thích 4, d.119)
 

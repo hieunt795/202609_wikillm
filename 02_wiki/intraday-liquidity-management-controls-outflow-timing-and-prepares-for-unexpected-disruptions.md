@@ -5,9 +5,11 @@ tags: [bcbs, intraday-liquidity, payment-systems, liquidity-risk-management]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8]
 driven_by: [liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios, contingency-funding-plan, operational-risk]
-related: [principles-for-sound-liquidity-risk-management-and-supervision, intraday-liquidity, correspondent-banking]
+related: [principles-for-sound-liquidity-risk-management-and-supervision, intraday-liquidity, correspondent-banking, intraday-liquidity-shortfalls-arise-from-uncertain-size-and-timing-of-gross-payment-flows]
 ---
 
 Yếu tố vận hành thứ năm và thứ sáu trong Principle 8 của [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng quản lý thời điểm dòng [[intraday-liquidity|thanh khoản trong ngày (intraday liquidity)]] ra theo mục tiêu trong ngày, và chuẩn bị xử lý gián đoạn bất ngờ của dòng thanh khoản trong ngày (bcbs144, Principle 8, đoạn 84–85, d.389–391). Hai yếu tố này là phần kiểm soát của [[intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8|chiến lược sáu yếu tố của Principle 8]].

@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, cash-flow-projection, liquidity-gap]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 has_part: [funding-stickiness-is-assessed-for-wholesale-providers-and-retail-deposits, off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model, foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility, no-single-metric-captures-liquidity-risk-so-banks-combine-balance-sheet-and-cash-flow-metrics-across-normal-and-stressed-conditions, pro-forma-cash-flow-projections-under-alternative-scenarios-produce-a-cumulative-liquidity-gap-that-rests-on-documented-assumptions]
 related: [correspondent-banking, liquidity-risk-identification-covers-embedded-options-market-liquidity-and-other-risk-types, liquidity-management-information-systems-report-positions-by-currency-entity-and-horizon, liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios, intraday-liquidity-objectives-rest-on-six-operational-elements-in-bcbs-principle-8]

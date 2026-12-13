@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, funding-liquidity, market-liquidity]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-risk-identification-covers-embedded-options-market-liquidity-and-other-risk-types]
 drives: [liquidity-stress-tests-link-market-and-funding-liquidity-and-capture-needs-across-currencies-payment-systems-and-settlement-timing]
 analogous: [mechanics-of-liquidity-crises-and-feedback-loops]

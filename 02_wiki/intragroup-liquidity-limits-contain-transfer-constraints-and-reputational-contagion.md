@@ -7,8 +7,8 @@ status: draft
 last_updated: 2026-12-13
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 has_part: [a-local-stress-event-can-strain-the-whole-banking-group-through-reputational-contagion, liquidity-transferability-assumptions-reflect-country-legal-regimes-and-are-transparent-to-supervisors]
-analogous: [liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr, liquidity-risk-is-monitored-at-entity-branch-and-group-level-regardless-of-lcr-scope]
-related: [foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility]
+analogous: [liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr]
+related: [foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility, liquidity-risk-is-monitored-at-entity-branch-and-group-level-regardless-of-lcr-scope]
 ---
 
 Principle 6 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng chủ động theo dõi và kiểm soát phơi nhiễm rủi ro thanh khoản và nhu cầu vốn trong và giữa các pháp nhân (legal entities), mảng kinh doanh (business lines) và đồng tiền, có tính tới hạn chế đối với khả năng chuyển (transferability) thanh khoản (bcbs144, Principle 6, Principle 6, d.301).

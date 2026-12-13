@@ -5,6 +5,8 @@ tags: [bcbs, supervision, liquidity-regulation, moral-hazard, deposit-insurance]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile]
 driven_by: [moral-hazard, deposit-insurance]
 related: [supervisors-regularly-assess-a-banks-liquidity-framework-and-position-with-scrutiny-scaled-to-systemic-importance]

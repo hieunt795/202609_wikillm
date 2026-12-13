@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, governance, early-warning-indicators]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually, principles-for-sound-liquidity-risk-management-and-supervision]
 analogous: [tt83-internal-liquidity-risk-reports-run-at-least-quarterly-with-six-items]
 related: [concentration-of-funding-metric, independent-liquidity-control-functions-can-challenge-business-line-assumptions, unencumbered-assets]
 ---

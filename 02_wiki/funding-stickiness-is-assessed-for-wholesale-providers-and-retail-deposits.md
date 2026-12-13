@@ -5,12 +5,12 @@ tags: [bcbs, liquidity-risk-management, deposit-behaviour, wholesale-funding]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress]
+part_of: [liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress, principles-for-sound-liquidity-risk-management-and-supervision]
 driven_by: [deposit-insurance]
 related: [secured-funding, the-lcr-scenario-assumes-only-hqla-backed-or-public-counterparty-secured-funding-rolls-over, stable-retail-deposits-run-off-at-5-percent-or-3-percent-under-effective-deposit-insurance]
 ---
 
-Principle 5 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng đánh giá độ bám (stickiness) của từng nguồn vốn khi dự báo dòng tiền của nợ phải trả, gồm vốn bán buôn và tiền gửi bán lẻ (bcbs144, Principle 5, đoạn 29, d.184) (bcbs144, Principle 5, đoạn 30, d.186). Đây là nhóm (a) trong bốn nhóm vị thế của [[liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress|khung đo lường thanh khoản theo Principle 5]].
+Principle 5 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng đánh giá độ bám (stickiness) của từng nguồn vốn khi dự báo dòng tiền của nợ phải trả, gồm vốn bán buôn và tiền gửi bán lẻ (bcbs144, Principle 5, đoạn 30, d.186). Đây là nhóm (a) trong bốn nhóm vị thế của [[liquidity-measurement-projects-cash-flows-from-intraday-to-beyond-one-year-under-stress|khung đo lường thanh khoản theo Principle 5]].
 
 > "A bank should have a robust liquidity risk management framework providing prospective, dynamic cash flow forecasts that include assumptions on the likely behavioural responses of key counterparties to changes in conditions and are carried out at a sufficiently granular level. A bank should make realistic assumptions about its future liquidity needs for both the short- and long-term that reflect the complexities of its underlying businesses, products and markets. A bank should analyse the quality of assets that could be used as collateral, in order to assess their potential for providing secured funding in stressed conditions. A bank also should attempt to manage the timing of incoming flows in relation to known outgoing sources in order to obtain an appropriate maturity distribution for its sources and uses of funds." (bcbs144, Principle 5, đoạn 29, d.184)
 

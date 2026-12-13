@@ -5,6 +5,8 @@ tags: [bcbs, collateral, liquidity-risk-management, central-bank]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, collateral-position-management]
 related: [standing-facilities-in-monetary-policy-operations, haircut, collateral-positions-are-tracked-by-legal-entity-jurisdiction-currency-and-custody-location, collateral-must-cover-structural-short-term-intraday-and-trigger-driven-needs]
 ---

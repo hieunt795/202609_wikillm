@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, contingent-liquidity, spv]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [off-balance-sheet-commitments-and-guarantees-create-contingent-liquidity-demand-that-is-hard-to-model, principles-for-sound-liquidity-risk-management-and-supervision]
 related: [a-bank-counts-spv-liquidity-draws-but-never-spv-surplus-liquidity, banks-may-support-sponsored-vehicles-and-affiliated-funds-in-stress-beyond-contractual-obligations]
 ---
 

@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, funding-strategy, market-access, stress-
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress, principles-for-sound-liquidity-risk-management-and-supervision]
 drives: [contingency-funding-plan, liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]
 ---
 

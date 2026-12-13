@@ -5,12 +5,13 @@ tags: [lcr, basel-iii, liquidity-regulation, liquidity-risk-management]
 sources: [basel_lcr, bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [lcr-applies-to-internationally-active-banks-on-a-consolidated-basis, senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually]
 governs: [liquidity-risk]
 governed_by: [principles-for-sound-liquidity-risk-management-and-supervision]
 contrasts: [liquidity-coverage-ratio-lcr, lcr-applies-to-internationally-active-banks-on-a-consolidated-basis]
-related: [liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr]
-analogous: [intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion]
+related: [liquidity-transfer-restrictions-exclude-trapped-surplus-hqla-from-the-consolidated-lcr, intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion]
 ---
 
 Dù [[liquidity-coverage-ratio-lcr|LCR]] được áp dụng ở phạm vi nào, ngân hàng vẫn chủ động theo dõi và kiểm soát mức phơi nhiễm rủi ro thanh khoản và nhu cầu vốn ở ba cấp: từng pháp nhân, từng chi nhánh và công ty con ở nước ngoài, và cả tập đoàn (basel_lcr, LCR10, Scope of application, 10.3, d.36).

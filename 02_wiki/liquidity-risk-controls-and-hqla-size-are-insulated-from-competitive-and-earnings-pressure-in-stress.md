@@ -5,7 +5,7 @@ tags: [vietnam, tt50, liquidity-risk-management, stress-testing, hqla]
 sources: [tt50_2026_sbv, bcbs144]
 status: draft
 last_updated: 2026-12-13
-reviewed: 2026-11-14
+reviewed: 2026-12-13
 reviewed_by: model
 governs: [high-quality-liquid-assets-hqla]
 analogous: [banks-own-liquidity-risk-and-hold-an-unencumbered-hqla-cushion-sized-to-their-risk-profile]

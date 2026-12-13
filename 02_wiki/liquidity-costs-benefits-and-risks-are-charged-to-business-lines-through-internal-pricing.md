@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, ftp, governance, new-product-approval]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 driven_by: [liquidity-risk-tolerance]
 analogous: [tt83-liquidity-strategy-prices-liquidity-cost-into-ftp-and-ties-limits-to-regulatory-ratios, contingency-liquidity-and-embedded-optionality-require-specialized-ftp-add-ons]

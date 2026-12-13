@@ -5,7 +5,9 @@ tags: [bcbs, liquidity-risk-management, funding-strategy, market-access]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
-part_of: [funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity]
+reviewed: 2026-12-13
+reviewed_by: model
+part_of: [funding-strategy-diversifies-sources-and-tenors-and-tests-each-sources-capacity, principles-for-sound-liquidity-risk-management-and-supervision]
 drives: [contingency-funding-plan]
 has_part: [strong-relationships-with-funds-providers-reveal-their-behaviour-in-shocks-and-give-a-line-of-defence, reliable-funders-may-withdraw-in-stress-over-their-own-liquidity-needs-or-the-banks-capital-losses]
 ---

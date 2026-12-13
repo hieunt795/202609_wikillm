@@ -5,6 +5,8 @@ tags: [bcbs, liquidity-risk-management, governance, liquidity-strategy]
 sources: [bcbs144]
 status: draft
 last_updated: 2026-12-13
+reviewed: 2026-12-13
+reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 driven_by: [liquidity-risk-tolerance]
 has_part: [liquidity-risk-is-monitored-at-entity-branch-and-group-level-regardless-of-lcr-scope, independent-liquidity-control-functions-can-challenge-business-line-assumptions, the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs]
