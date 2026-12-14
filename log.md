@@ -2498,3 +2498,8 @@ Bản kê thêm cột Loại văn bản (6 nguồn chuẩn mực); --quotes đ�
 - §1 thêm field `quotes:`; §7 luật 4: thân bài viết lại, khối nguyên văn + "Dịch:" ở cuối trang sau `---`, bỏ "Ý nghĩa:"; `decisions.md` [2026-12-14].
 - Đồng bộ `.claude/rules/wiki-pages.md` dòng 15 và `review-node/SKILL.md` mục "Diễn đạt lại".
 - `--all`: 1352 trang, 0 vấn đề; hook chưa kiểm `quotes:` và luật "khớp hai phía".
+
+## [2026-12-14:22-42-21] review | 1 trang
+- Đạt: `collateral-position-management`, đổi sang dạng nguyên văn [2026-12-14] (trang mẫu): thêm nguyên văn TT50 Điều 14 khoản 7a, 7b; khối bcbs144 Principle 9 dời xuống cuối trang sau `---`; field `quotes:`.
+- "Ý nghĩa:" chuyển thành claim có chú thích d.401 và một câu ghi rõ là suy luận; không claim nào lệch nguồn; 9 link đúng loại.
+- `--quotes` 0 lệch, `--style` 0, `--size` 0, `--all` 1352 trang 0 vấn đề, `--graph` không thay đổi vượt ngưỡng.
