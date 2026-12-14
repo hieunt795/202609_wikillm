@@ -2503,3 +2503,8 @@ Bản kê thêm cột Loại văn bản (6 nguồn chuẩn mực); --quotes đ�
 - Đạt: `collateral-position-management`, đổi sang dạng nguyên văn [2026-12-14] (trang mẫu): thêm nguyên văn TT50 Điều 14 khoản 7a, 7b; khối bcbs144 Principle 9 dời xuống cuối trang sau `---`; field `quotes:`.
 - "Ý nghĩa:" chuyển thành claim có chú thích d.401 và một câu ghi rõ là suy luận; không claim nào lệch nguồn; 9 link đúng loại.
 - `--quotes` 0 lệch, `--style` 0, `--size` 0, `--all` 1352 trang 0 vấn đề, `--graph` không thay đổi vượt ngưỡng.
+
+## [2026-12-14:22-48-27] schema | Hook kiểm bố cục nguyên văn [2026-12-14]
+- `validate_wiki_page.py`: thêm `layout_problems` (field `quotes:`, khớp hai phía, dòng `---`, "Dịch:", cấm "Ý nghĩa:") cho trang `last_updated` từ 2026-12-14; chạy trong hook, `--all`, `--quotes`.
+- Thử 10 trường hợp trên bản sao trang mẫu: trang mẫu 0 lỗi, 8 biến thể lỗi đều bị bắt, trang nguồn thường 0 lỗi.
+- `--all`: 1352 trang, 0 vấn đề.

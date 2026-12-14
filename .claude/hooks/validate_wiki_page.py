@@ -32,7 +32,10 @@ Che do:
                         phai khop tung ky tu dong nguon; khoi `> "..."` phai bang ca dai dong.
                         Nguon "chuẩn mực (en|vi)" o cot cuoi bang Source id cua ban ke: trang co
                         last_updated tu 2026-12-12 ma lech -> exit 2, hook va --all cung chan; trang
-                        cu va nguon khac chi in ung vien de doc tay.
+                        cu va nguon khac chi in ung vien de doc tay. Trang tu 2026-12-14 kiem them
+                        bo cuc (§7 luat 4): khoi nguyen van sau dong `---` o cuoi trang, "Dịch:" sau
+                        khoi tieng Anh, khong "Ý nghĩa:", field `quotes:` khop cac khoi, moi chu
+                        thich dong toi nguon chuan muc trong than bai nam trong dai mot khoi.
   - --now             : gio Viet Nam dang YYYY-MM-DD:hh-MM-ss cho log.md (§12).
   - --lint            : chay gop --all, --verify-sources, --coverage, --size, --style,
                         --ocr, --quotes, --relations, --graph --no-save va in mot bang tong (buoc 1 cua lint).
@@ -370,6 +373,8 @@ def check(path, pages=None, longsrc=None, known=None):
             langs = verbatim_sources(root)
             if langs:
                 problems += quote_problems(path, body, root, langs)[0]
+                if updated >= LAYOUT_RULE_FROM and status != "stub":
+                    problems += layout_problems(fields, body, langs)
         except Exception as exc:
             if DEBUG:
                 sys.stderr.write("quote check loi: %s\n" % exc)
@@ -401,6 +406,92 @@ def verbatim_sources(root):
                         out[m.group(1)] = k.group(1)
     except OSError:
         pass
+    return out
+
+
+# §7 luat 4 dang [2026-12-14]: than bai viet lai; khoi nguyen van `> "..." (chu thich)` (+ "Dịch:"
+# voi nguon tieng Anh) o cuoi trang sau dong `---`; field `quotes:` ke dung dai dong cac khoi;
+# moi chu thich dong toi nguon chuan muc trong than bai nam trong dai cua mot khoi (khop hai phia).
+LAYOUT_RULE_FROM = datetime.date(2026, 12, 14)
+QENTRY_RE = re.compile(r"^([a-z0-9_]+)\s+d\.(\d+)(?:\s*[–-]\s*(\d+))?$")
+
+
+def layout_problems(fields, body, langs):
+    """-> danh sach van de bo cuc nguyen van cua mot trang; [] neu trang khong dan nguon chuan muc."""
+    paras = [p.strip() for p in re.split(r"\n[ \t]*\n", strip_code_fences(body)) if p.strip()]
+    out, blocks, cites = [], [], []
+    for i, p in enumerate(paras):
+        refs = [(c.group(1), int(c.group(3)), int(c.group(4) or c.group(3)))
+                for c in QCITE_RE.finditer(p) if c.group(1) in langs]
+        if p.startswith('> "'):
+            if refs:
+                blocks.append((i,) + refs[0])
+        elif refs:
+            cites += refs
+    raw = fields.get("quotes")
+    if not blocks and not cites and raw is None:
+        return out
+    fmt = lambda s, a, b: "%s d.%s" % (s, a if a == b else "%d-%d" % (a, b))
+
+    for p in paras:
+        if re.search(r"\n---$", p):
+            out.append("Dong `---` thieu dong trong phia truoc (§7 luat 4): Markdown doc doan tren "
+                       "thanh heading. Chen mot dong trong truoc `---`.")
+        if p.startswith("Ý nghĩa:"):
+            out.append("Trang dang [2026-12-14] khong co doan \"Ý nghĩa:\" (§7 luat 4, decisions.md "
+                       "2026-12-14). Chuyen y thanh claim co chu thich trong than bai, hoac ghi ro la suy luan.")
+            break
+
+    seps = [i for i, p in enumerate(paras) if p == "---"]
+    sep = seps[-1] if seps else None
+    if blocks and sep is None:
+        out.append("Khoi nguyen van chua tach khoi than bai (§7 luat 4): them dong `---` (co dong trong "
+                   "truoc va sau) roi dat moi khoi `> \"...\"` sau dong do, o cuoi trang.")
+    elif blocks:
+        early = [fmt(*b[1:]) for b in blocks if b[0] < sep]
+        if early:
+            out.append("Khoi nguyen van nam trong than bai, truoc dong `---` (§7 luat 4): %s. Doi xuong "
+                       "cuoi trang." % ", ".join(early))
+        bidx = {b[0] for b in blocks}
+        for i in range(sep + 1, len(paras)):
+            p = paras[i]
+            if i in bidx or (p.startswith("Dịch:") and i - 1 in bidx):
+                continue
+            out.append("Sau dong `---` chi co khoi nguyen van va doan \"Dịch:\" (§7 luat 4); doan khac: "
+                       "\"%s\". Dua doan nay len than bai." % p[:60].replace("\n", " "))
+            break
+    for i, s, a, b in blocks:
+        if langs.get(s) == "en" and not (i + 1 < len(paras) and paras[i + 1].startswith("Dịch:")):
+            out.append("Khoi nguyen van %s (nguon tieng Anh) thieu doan \"Dịch:\" ngay sau (§7 luat 4)."
+                       % fmt(s, a, b))
+        if langs.get(s) == "vi" and i + 1 < len(paras) and paras[i + 1].startswith("Dịch:"):
+            out.append("Khoi nguyen van %s la nguon tieng Viet, khong co \"Dịch:\" (§7 luat 4)." % fmt(s, a, b))
+
+    have = {(s, a, b) for _, s, a, b in blocks}
+    for s, a, b in sorted(set(cites)):
+        if not any(s == bs and ba <= a and b <= bb for bs, ba, bb in have):
+            out.append("Chu thich %s trong than bai khong nam trong dai cua khoi nguyen van nao (§7 luat 4, "
+                       "khop hai phia). Chep nguyen van doan do vao khoi cuoi trang, hoac sua chu thich."
+                       % fmt(s, a, b))
+
+    if raw is None:
+        out.append("Trang dan nguon chuan muc ma thieu field `quotes:` (§1, §7 luat 4). Ghi inline list "
+                   "dai dong cac khoi: `quotes: [%s]`." % ", ".join(fmt(*k) for k in sorted(have)))
+        return out
+    if not (raw.strip().startswith("[") and raw.strip().endswith("]")):
+        out.append("`quotes:` phai la inline list `[sid d.N, sid d.N-M]` tren mot dong (§1).")
+        return out
+    listed = set()
+    for e in yaml_list(raw):
+        m = QENTRY_RE.match(e)
+        if not m:
+            out.append("`quotes:` co muc sai dang: `%s` (§1). Dang dung: `<source id> d.<tu>-<den>`." % e)
+            continue
+        listed.add((m.group(1), int(m.group(2)), int(m.group(3) or m.group(2))))
+    for k in sorted(listed - have):
+        out.append("`quotes:` ke %s nhung cuoi trang khong co khoi nguyen van dung dai do (§7 luat 4)." % fmt(*k))
+    for k in sorted(have - listed):
+        out.append("Khoi nguyen van %s chua duoc ke trong `quotes:` (§1, §7 luat 4)." % fmt(*k))
     return out
 
 
@@ -503,6 +594,8 @@ def cmd_quotes(root, wiki_dir, target=None):
         body = body or ""
         updated = parse_date((fields or {}).get("last_updated", ""))
         scoped, n1 = quote_problems(p, body, root, langs)
+        if updated and updated >= LAYOUT_RULE_FROM and (fields or {}).get("status") != "stub":
+            scoped += layout_problems(fields or {}, body, langs)
         other, n2 = quote_problems(p, body, root, None)
         other = [x for x in other if x not in scoped]
         total += n1 + n2
