@@ -2493,3 +2493,8 @@ Bản kê thêm cột Loại văn bản (6 nguồn chuẩn mực); --quotes đ�
 ## [2026-12-13:21-34-08] review | 4 trang
 - Đạt: `intraday-liquidity-management-measures-…`, `intraday-liquidity-management-controls-…`, `intraday-payment-failures-spread-…`, `liquidity-management-information-systems-…`.
 - Không claim nào sai nguồn; gắn loại cho 3 link chưa có loại (2 `related` sang trang đoạn 79, 1 `part_of` về trang Sound Principles).
+
+## [2026-12-14:22-36-44] schema | Nguyên văn chuẩn mực tách khỏi thân bài
+- §1 thêm field `quotes:`; §7 luật 4: thân bài viết lại, khối nguyên văn + "Dịch:" ở cuối trang sau `---`, bỏ "Ý nghĩa:"; `decisions.md` [2026-12-14].
+- Đồng bộ `.claude/rules/wiki-pages.md` dòng 15 và `review-node/SKILL.md` mục "Diễn đạt lại".
+- `--all`: 1352 trang, 0 vấn đề; hook chưa kiểm `quotes:` và luật "khớp hai phía".

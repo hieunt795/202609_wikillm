@@ -18,6 +18,7 @@ Công cụ: `python .claude/hooks/validate_wiki_page.py` (gọi tắt `$H`). Hoo
 - **Nguồn chưa có trong bản kê** → đăng ký ngay (§10): chọn source id snake_case; đo `wc -c -l` và `sha256sum` cho từng file `.md`/`.pdf`; ghi nhan đề, tác giả, nơi và năm xuất bản; thêm dòng vào bảng Source id và mục riêng. Thiếu bước này thì hook không biết nguồn là nguồn dài và không ép chú thích §7 luật 5.
 - **Nguồn ngắn** (≤ 120 KB *và* ≤ 1.200 dòng, tính trên tổng các file): đọc trọn 1 lượt, không cần state file.
 - **Nguồn dài**: chạy `$H --coverage <source id>`, chọn chunk `chua` hoặc `do` kế tiếp, chỉ đọc đúng dải dòng của chunk đó. Chưa có `03_state/<source id>.md` → tạo trước: quét heading (`grep -n "^#"`), dựng bản đồ chunk đầy đủ, kể cả chunk sẽ bỏ qua; nguồn nhiều file thì mỗi file một dòng (§10).
+- **Soạn nháp song song nhiều chunk** (khi người dùng cho phép subagent): giao mỗi chunk cho agent `ingest-chunk-drafter`, không dùng `general-purpose`.
 
 Đọc theo thứ tự nguồn để giữ ngữ cảnh. Bỏ qua bài tập cuối chương và bảng số liệu thô (§2). Không đọc `log.md` để suy ra còn lại phần nào.
 

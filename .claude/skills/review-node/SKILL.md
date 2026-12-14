@@ -28,7 +28,7 @@ Review là **kiểm chứng nội dung khớp nguồn**. Không phải lint (lin
 | Mục | Đạt khi |
 |---|---|
 | Đúng nguồn | mỗi claim khớp nghĩa đoạn nguồn; không thêm điều nguồn không nói; không bỏ điều kiện/giới hạn làm đổi nghĩa; số liệu khớp |
-| Diễn đạt lại | không chép nguyên văn (§7 luật 4); không có token OCR. Trang của nguồn chuẩn mực (§7 luật 4): thay bằng `--quotes <trang>` sạch, đoạn "Dịch:" (nguồn tiếng Anh) đủ câu và đúng nghĩa từng câu; trang cũ còn viết lại thì ghi `_inbox.md` để đổi sang nguyên văn, không tính là không đạt; đoạn "Ý nghĩa:" không đối chiếu nguồn, không đánh không đạt vì thiếu chú thích |
+| Diễn đạt lại | không chép nguyên văn (§7 luật 4); không có token OCR. Trang của nguồn chuẩn mực (§7 luật 4): thân bài viết lại như mọi trang; thêm `--quotes <trang>` sạch, khối nguyên văn ở cuối trang sau dòng `---`, mọi chú thích dòng tới nguồn chuẩn mực trong thân bài nằm trong dải của một đoạn ở khối nguyên văn và trong field `quotes:`, đoạn "Dịch:" (nguồn tiếng Anh) đủ câu và đúng nghĩa từng câu. Trang còn dạng trước (nguyên văn, "Dịch:", "Ý nghĩa:" xen trong thân bài) hoặc còn viết lại hoàn toàn: ghi `_inbox.md` để đổi sang dạng mới, không tính là không đạt; nếu lượt review sửa claim của trang thì đổi luôn sang dạng mới. Đoạn "Ý nghĩa:" ở trang dạng trước không đối chiếu nguồn |
 | Liên kết | mỗi `[[link]]` có lý do đúng — trang đích thật sự nói điều câu văn gán cho nó; field quan hệ (§6) đã ghi thì khớp câu chứa link |
 | Title | mô tả đúng **toàn bộ** nội dung trang (§8, §5) |
 | Nhất quán | không mâu thuẫn với trang được link về cùng một điểm |

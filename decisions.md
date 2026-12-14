@@ -425,3 +425,10 @@ Schema chỉ giữ luật; lý do dời về đây theo từng mục.
 - **Đóng mục treo [2026-10-12]** về ngoại lệ ingest cho văn bản quy phạm pháp luật (TT50): giữ nguyên văn kèm diễn giải là luật chung; bỏ phần "đọc `.docx` thay `.md`" (wiki dẫn bản `.md` chuẩn hoá theo mục [2026-11-14]).
 - **Rủi ro đã nêu:** trang dài gấp khoảng 3 lần nên số trang tăng; bản quyền BIS chỉ cho phép "brief excerpts", người dùng chấp nhận.
 
+## [2026-12-14] Văn bản quy định, chuẩn mực: nguyên văn tách khỏi thân bài, đặt ở cuối trang
+
+- **Quyết định (người dùng):** trang dẫn nguồn `chuẩn mực (en|vi)` có thân bài viết lại như mọi trang (claim, chú thích dòng, wikilink) và một khối nguyên văn ở cuối thân bài, ngăn bằng dòng `---`: `> "…" (chú thích dòng)`, thêm "Dịch:" với nguồn tiếng Anh. Bỏ đoạn "Ý nghĩa:"; thân bài giữ vai trò giải thích. Field mới `quotes:` kê dải dòng các đoạn được chép. Thay phần "Cách trình bày" của mục [2026-12-12] "Văn bản quy định, chuẩn mực…" và phần "Phạm vi 'Ý nghĩa:'" của mục [2026-12-12] bcbs144; phạm vi nguồn và luật chép nguyên văn giữ nguyên. Người dùng duyệt sau khi xem trang mẫu `collateral-position-management` (TT50 7a, 7b và bcbs144 Principle 9).
+- **Lý do:** mọi node có cùng một thân bài; ranh giới giữa chữ của văn bản và lời của wiki nằm ở một chỗ cố định. "Ý nghĩa:" không có nguồn nên review không bảo đảm được; thay bằng claim có chú thích thì review-node đối chiếu được với chính đoạn trích trên trang.
+- **Phương án bị loại:** đặt nguyên văn và bản dịch trong frontmatter. Hook đọc frontmatter theo dòng (`split_frontmatter`), không đọc YAML nhiều dòng hay danh sách object; escape YAML làm nguyên văn lệch ký tự so với nguồn; trang có tới 5 đoạn trích; khối properties dài khó đọc.
+- **Rủi ro đã nêu:** thân bài vẫn là lời viết lại nên có thể bỏ sót chi tiết như đoạn 101 bcbs144; review-node phải đối chiếu thân bài với khối nguyên văn. Khối trích nằm xa claim dẫn nó. 56 trang đã chép theo dạng trước (có đoạn mở bằng "Ý nghĩa:", đếm 2026-12-14) được giữ tới lần review hoặc ingest lại. Tới khi hook được sửa, `quotes:` và luật "khớp hai phía" chưa được kiểm bằng máy.
+
