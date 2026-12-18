@@ -9,7 +9,7 @@ reviewed: 2026-12-13
 reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion]
 governed_by: [liquidity-risk-tolerance]
-related: [contingency-funding-plan, the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds, contingency-funding-plans-assign-crisis-roles-escalation-paths-and-communication-plans]
+related: [contingency-funding-plan, the-liquidity-cushion-is-sized-to-stressed-liquidity-needs-and-risk-tolerance, contingency-communication-plans-reach-internal-and-external-parties-during-stress]
 ---
 
 Principle 6 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng xét khả năng một sự kiện căng thẳng hệ thống mang tính địa phương (localised systemic stress event) gây căng thẳng thanh khoản cho cả tập đoàn qua lây lan danh tiếng (reputational contagion) (bcbs144, Principle 6, đoạn 60, d.307). Giao tiếp với đối tác, kế hoạch tài trợ dự phòng toàn tập đoàn, cushion thanh khoản và nhiều nguồn vốn là các cơ chế giảm lây lan này (bcbs144, Principle 6, đoạn 62, d.313).
@@ -24,6 +24,6 @@ Dịch: Khi xảy ra sự kiện căng thẳng hệ thống mang tính địa ph
 
 Dịch: Để giảm khả năng lây lan danh tiếng, giao tiếp hiệu quả với đối tác, tổ chức xếp hạng tín nhiệm và các bên liên quan khác khi phát sinh vấn đề thanh khoản có tầm quan trọng sống còn. Ngoài ra, kế hoạch tài trợ dự phòng (contingency funding plan) toàn tập đoàn, cushion thanh khoản (liquidity cushion) và nhiều nguồn vốn là các cơ chế có thể giảm lây lan danh tiếng.
 
-Ý nghĩa: lây lan danh tiếng đi qua nhận định của đối tác, vì vậy công cụ thứ nhất là thông tin đưa ra khi có vấn đề. Ba cơ chế còn lại là nguồn lực sẵn có của tập đoàn: [[contingency-funding-plan|kế hoạch tài trợ dự phòng]] toàn tập đoàn, [[the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds|cushion thanh khoản]] và nhiều nguồn vốn. Kế hoạch truyền thông khi khủng hoảng thuộc [[contingency-funding-plans-assign-crisis-roles-escalation-paths-and-communication-plans|phân vai và truyền thông trong CFP]].
+Ý nghĩa: lây lan danh tiếng đi qua nhận định của đối tác, vì vậy công cụ thứ nhất là thông tin đưa ra khi có vấn đề. Ba cơ chế còn lại là nguồn lực sẵn có của tập đoàn: [[contingency-funding-plan|kế hoạch tài trợ dự phòng]] toàn tập đoàn, [[the-liquidity-cushion-is-sized-to-stressed-liquidity-needs-and-risk-tolerance|cushion thanh khoản]] và nhiều nguồn vốn. Kế hoạch truyền thông khi khủng hoảng thuộc [[contingency-communication-plans-reach-internal-and-external-parties-during-stress|truyền thông trong CFP]].
 
 Câu nguyên tắc của Principle 6 và hạn mức nội tập đoàn để giảm lây lan khi căng thẳng nằm ở [[intragroup-liquidity-limits-contain-transfer-constraints-and-reputational-contagion]].

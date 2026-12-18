@@ -2508,3 +2508,31 @@ Bản kê thêm cột Loại văn bản (6 nguồn chuẩn mực); --quotes đ�
 - `validate_wiki_page.py`: thêm `layout_problems` (field `quotes:`, khớp hai phía, dòng `---`, "Dịch:", cấm "Ý nghĩa:") cho trang `last_updated` từ 2026-12-14; chạy trong hook, `--all`, `--quotes`.
 - Thử 10 trường hợp trên bản sao trang mẫu: trang mẫu 0 lỗi, 8 biến thể lỗi đều bị bắt, trang nguồn thường 0 lỗi.
 - `--all`: 1352 trang, 0 vấn đề.
+
+## [2026-12-18:14-36-26] ingest | bcbs144 Principle 11 (viết lại dạng nguyên văn)
+- Tạo 4 trang, đổi tên và viết lại 2 trang CFP, viết lại trang thử nghiệm và hub; TT83 Đ48 khoản 4 tách trang riêng.
+- Không có stub mới; 16 LINK MẤT của --graph đều do đổi tên hoặc chuyển đoạn. Còn Principle 12–17 theo dạng mới.
+
+## [2026-12-18:14-46-50] ingest | bcbs144 Principle 12 (viết lại dạng nguyên văn)
+- Đổi tên và viết lại trang quy mô cushion, tạo trang thành phần cushion; trỏ lại link ở 10 trang và index.
+- Không có stub mới; LINK MẤT của --graph do đổi tên (cộng dồn lượt Principle 11 chưa commit). Còn Principle 13–17 theo dạng mới.
+
+## [2026-12-18:14-53-29] ingest | bcbs144 Principle 13 (viết lại dạng nguyên văn)
+- Thay trang công bố thông tin bằng 3 trang (tổ chức, định lượng, định tính); trỏ lại link ở trang tổng và index.
+- Không có stub mới; LINK MẤT của --graph do đổi tên. Còn Principle 14–17 theo dạng mới.
+
+## [2026-12-18:15-20-23] ingest | bcbs144 Principle 14 (viết lại dạng nguyên văn)
+- Viết lại trang đánh giá định kỳ, tạo 3 trang (đoạn 134, 135–136, 137); trỏ link ở 2 trang; sửa thuật ngữ "mức chịu rủi ro" ở trang Principle 12.
+- Không có stub mới; LINK MẤT mới của lượt này chỉ do chuyển một link sang trang đoạn 135–136. Còn Principle 15–17 theo dạng mới.
+
+## [2026-12-18:15-24-29] ingest | bcbs144 Principle 15 (viết lại dạng nguyên văn)
+- Viết lại trang theo dõi thanh khoản (đoạn 138–140), không tách; 1.096 từ.
+- Không có trang, stub hay link mới. Còn Principle 16–17 theo dạng mới.
+
+## [2026-12-18:15-30-26] ingest | bcbs144 Principle 16 (viết lại dạng nguyên văn)
+- Viết lại trang can thiệp khắc phục (đoạn 141–143), 1.328 từ; claim dẫn SRP50 thay bằng dòng chờ bổ sung, ghi _inbox.md.
+- Không có trang, stub hay link mới. Còn Principle 17 theo dạng mới.
+
+## [2026-12-18:15-32-37] ingest | bcbs144 Principle 17 (viết lại dạng nguyên văn)
+- Viết lại trang chia sẻ thông tin giám sát (đoạn 144–147), 2.576 từ.
+- Không có trang, stub hay link mới. Principle 11–17 đã xong dạng mới.

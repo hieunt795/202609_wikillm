@@ -8,12 +8,12 @@ last_updated: 2026-12-12
 reviewed: 2026-12-12
 reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-stress-scenarios-and-assumptions-cover-design-shocks-assumptions-behavioural-responses-and-review]
-related: [the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds, secured-funding, unsecured-wholesale-funding, haircut, foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility, intraday-liquidity]
+related: [the-liquidity-cushion-keeps-a-core-of-cash-and-government-bonds-as-a-backstop, secured-funding, unsecured-wholesale-funding, haircut, foreign-currency-liquidity-mismatches-are-sized-by-fx-funding-access-swap-markets-and-convertibility, intraday-liquidity]
 ---
 
 Principle 10 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu kịch bản stress test thanh khoản, ngắn hạn và kéo dài, riêng ngân hàng và toàn thị trường, gồm cả (including) bốn cú sốc: thị trường cạn thanh khoản, khó tiếp cận vốn, hạn chế chuyển đổi tiền tệ, và gián đoạn hệ thống thanh toán (bcbs144, Principle 10, đoạn 99, d.439). Bốn cú sốc là một phần của [[liquidity-stress-scenarios-and-assumptions-cover-design-shocks-assumptions-behavioural-responses-and-review|thiết kế kịch bản theo Principle 10]].
 
-Cú sốc thứ nhất là "a simultaneous drying up of market liquidity in several previously highly liquid markets", tức nhiều thị trường trước đó thanh khoản cao cùng lúc mất thanh khoản (bcbs144, Principle 10, đoạn 99, d.439). Ý nghĩa: tài sản vốn dễ bán không bán được, hoặc chỉ bán được với chiết khấu lớn. Vì nhiều thị trường cạn cùng lúc, ngân hàng không chuyển sang bán ở thị trường khác được. Kết quả là [[the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds|lớp đệm thanh khoản]] co lại đúng lúc cần dùng.
+Cú sốc thứ nhất là "a simultaneous drying up of market liquidity in several previously highly liquid markets", tức nhiều thị trường trước đó thanh khoản cao cùng lúc mất thanh khoản (bcbs144, Principle 10, đoạn 99, d.439). Ý nghĩa: tài sản vốn dễ bán không bán được, hoặc chỉ bán được với chiết khấu lớn. Vì nhiều thị trường cạn cùng lúc, ngân hàng không chuyển sang bán ở thị trường khác được. Kết quả là [[the-liquidity-cushion-keeps-a-core-of-cash-and-government-bonds-as-a-backstop|lớp đệm thanh khoản]] co lại đúng lúc cần dùng.
 
 Cú sốc thứ hai là "severe constraints in accessing secured and unsecured funding", tức ràng buộc nặng khi tiếp cận vốn có và không có bảo đảm (bcbs144, Principle 10, đoạn 99, d.439). Ý nghĩa: ngân hàng mất cả hai kênh huy động ngắn hạn. [[unsecured-wholesale-funding|Vốn không có bảo đảm]] bị cắt, còn [[secured-funding|vốn có bảo đảm]] như repo cũng khó vì bên cho vay tăng [[haircut]], thu hẹp loại tài sản nhận cầm cố hoặc rút hẳn.
 

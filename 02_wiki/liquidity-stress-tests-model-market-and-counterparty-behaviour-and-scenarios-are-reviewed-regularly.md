@@ -8,7 +8,7 @@ last_updated: 2026-12-12
 reviewed: 2026-12-12
 reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision, liquidity-stress-scenarios-and-assumptions-cover-design-shocks-assumptions-behavioural-responses-and-review]
-related: [market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress, intraday-liquidity-stress-scenarios, correspondent-banking, supervisors-regularly-assess-a-banks-liquidity-framework-and-position-with-scrutiny-scaled-to-systemic-importance]
+related: [market-access-is-maintained-and-tested-because-normally-reliable-funders-withdraw-in-stress, intraday-liquidity-stress-scenarios, correspondent-banking, supervisors-scrutinise-stress-test-scenarios-and-whether-results-change-the-contingency-funding-plan]
 ---
 
 Theo Principle 10 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]], stress test thanh khoản tính phản ứng hành vi của các thành viên thị trường, của đối tác, ngân hàng đại lý và bên lưu ký, và thiết kế kịch bản được rà định kỳ (bcbs144, Principle 10, đoạn 104, d.469) (bcbs144, Principle 10, đoạn 105, d.471) (bcbs144, Principle 10, đoạn 106, d.473). Đây là một phần của [[liquidity-stress-scenarios-and-assumptions-cover-design-shocks-assumptions-behavioural-responses-and-review|mục Scenarios and assumptions]].
@@ -29,4 +29,4 @@ Dịch: Stress test của ngân hàng xét hành vi của đối tác (hoặc c�
 
 Dịch: Thiết kế kịch bản được rà soát định kỳ để bảo đảm bản chất và độ nặng của các kịch bản được thử vẫn phù hợp và sát với ngân hàng. Lần rà soát tính tới thay đổi của điều kiện thị trường; thay đổi về bản chất, quy mô hoặc độ phức tạp của mô hình kinh doanh và hoạt động của ngân hàng; và trải nghiệm thực tế trong các tình huống căng thẳng.
 
-Ý nghĩa: kịch bản cũ mất dần tác dụng khi ngân hàng đổi mô hình kinh doanh hoặc khi thị trường đổi cấu trúc. Trải nghiệm căng thẳng thật là phép thử của chính bộ kịch bản: thực tế nặng hơn kịch bản thì kịch bản được nâng. [[supervisors-regularly-assess-a-banks-liquidity-framework-and-position-with-scrutiny-scaled-to-systemic-importance|Cơ quan giám sát theo Principle 14]] cũng tự đánh giá phạm vi và độ nặng của kịch bản.
+Ý nghĩa: kịch bản cũ mất dần tác dụng khi ngân hàng đổi mô hình kinh doanh hoặc khi thị trường đổi cấu trúc. Trải nghiệm căng thẳng thật là phép thử của chính bộ kịch bản: thực tế nặng hơn kịch bản thì kịch bản được nâng. [[supervisors-scrutinise-stress-test-scenarios-and-whether-results-change-the-contingency-funding-plan|Cơ quan giám sát theo Principle 14]] cũng tự đánh giá phạm vi và độ nặng của kịch bản.

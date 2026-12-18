@@ -10,7 +10,7 @@ reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 driven_by: [pro-forma-cash-flow-projections-under-alternative-scenarios-produce-a-cumulative-liquidity-gap-that-rests-on-documented-assumptions]
 analogous: [tt83-liquidity-strategy-prices-liquidity-cost-into-ftp-and-ties-limits-to-regulatory-ratios]
-related: [the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds, independent-liquidity-control-functions-can-challenge-business-line-assumptions, the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs]
+related: [the-liquidity-cushion-is-sized-to-stressed-liquidity-needs-and-risk-tolerance, independent-liquidity-control-functions-can-challenge-business-line-assumptions, the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs]
 ---
 
 Principle 5 trong [[principles-for-sound-liquidity-risk-management-and-supervision|Sound Principles (bcbs144)]] yêu cầu ngân hàng đặt hạn mức (limits) để kiểm soát mức phơi nhiễm và điểm yếu về rủi ro thanh khoản. Hạn mức phục vụ quản lý thanh khoản hằng ngày lúc bình thường, còn khung hạn mức có thêm biện pháp giữ thanh khoản sẵn có vượt nhu cầu khi căng thẳng (bcbs144, Principle 5, đoạn 50–52, d.256–262).
@@ -31,6 +31,6 @@ Dịch: Hạn mức được dùng để quản lý thanh khoản hằng ngày t
 
 Dịch: Khung hạn mức cũng phải gồm các biện pháp nhằm bảo đảm ngân hàng có thể tiếp tục hoạt động trong giai đoạn căng thẳng thị trường, căng thẳng riêng của ngân hàng, và kết hợp cả hai. Nói đơn giản, mục tiêu của các biện pháp đó là bảo đảm thanh khoản sẵn có vượt nhu cầu thanh khoản trong điều kiện căng thẳng. Nội dung này được bàn thêm ở Principle 12 về cushion thanh khoản.
 
-Ý nghĩa: đoạn 51 lo ngày bình thường, đoạn 52 lo ngày căng thẳng. Thước đo ở đây là thanh khoản sẵn có so với nhu cầu khi căng thẳng, và phần chi tiết nằm ở [[the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds|Principle 12 trong Sound Principles về cushion thanh khoản]].
+Ý nghĩa: đoạn 51 lo ngày bình thường, đoạn 52 lo ngày căng thẳng. Thước đo ở đây là thanh khoản sẵn có so với nhu cầu khi căng thẳng, và phần chi tiết nằm ở [[the-liquidity-cushion-is-sized-to-stressed-liquidity-needs-and-risk-tolerance|Principle 12 trong Sound Principles về cushion thanh khoản]].
 
 Chênh lệch dòng tiền mà hạn mức giới hạn được tính từ [[pro-forma-cash-flow-projections-under-alternative-scenarios-produce-a-cumulative-liquidity-gap-that-rests-on-documented-assumptions|phân tích liquidity gap theo Principle 5]]. Vượt hạn mức đi qua [[independent-liquidity-control-functions-can-challenge-business-line-assumptions|quy trình báo cáo vượt cấp]] mà Principle 3 trong Sound Principles giao ban điều hành quy định. Vượt hạn mức trọng yếu hoặc kéo dài là một trong [[the-board-is-alerted-immediately-to-six-emerging-liquidity-warning-signs|sáu dấu hiệu phải báo ngay cho HĐQT]]. TT83 chia hạn mức thanh khoản thành nhóm bám tỷ lệ pháp định và nhóm hạn mức nội bộ, ở trang [[tt83-liquidity-strategy-prices-liquidity-cost-into-ftp-and-ties-limits-to-regulatory-ratios]].

@@ -925,6 +925,8 @@
 - [[banks-may-use-hqla-and-fall-below-the-lcr-minimum-during-stress]] — ngân hàng được dùng HQLA và rơi dưới 100% khi căng thẳng
 - [[supervisory-response-to-an-lcr-below-100-percent-is-proportionate-to-the-shortfall]] — phản ứng giám sát khi LCR dưới 100%: 6 yếu tố cân nhắc, công cụ, tránh thuận chu kỳ
 - [[contingency-funding-plan]] — kế hoạch tài trợ dự phòng (CFP): chiến lược xử lý thiếu hụt thanh khoản, gồm vốn vay ngân hàng trung ương
+- [[contingency-funding-plans-are-proportionate-diversified-and-integrated-with-stress-testing]] — Principle 11: định nghĩa CFP, tính tương xứng, gắn với stress test
+- [[tt83-liquidity-contingency-plan-has-five-minimum-contents]] — TT83 Điều 48 khoản 4: năm nội dung tối thiểu của kế hoạch dự phòng thanh khoản
 - [[lcr-is-reported-at-least-monthly-and-a-breach-is-notified-immediately]] — báo cáo LCR hằng tháng, năng lực hằng tuần hoặc hằng ngày, độ trễ không quá 2 tuần
 - [[lcr-applies-to-internationally-active-banks-on-a-consolidated-basis]] — phạm vi: ngân hàng hoạt động quốc tế, cơ sở hợp nhất
 - [[significant-unconsolidated-investments-enter-the-lcr-when-the-group-is-their-main-liquidity-provider]] — khoản đầu tư không hợp nhất đáng kể tạo dòng tiền ra tiềm tàng trong LCR
@@ -989,12 +991,20 @@
 - [[liquidity-stress-test-contingent-claim-assumptions-cover-margin-calls-committed-and-received-lines-vehicles-complex-products-and-rating-triggers]] — Principle 10 đoạn 103: 6 giả định nghĩa vụ tiềm tàng, nguyên văn, dịch và ý nghĩa
 - [[liquidity-stress-test-assumptions-also-cover-liquidity-transferability-remedial-actions-and-balance-sheet-growth]] — Principle 10 đoạn 103: 3 giả định chuyển thanh khoản, biện pháp khắc phục, tăng trưởng bảng cân đối
 - [[liquidity-stress-test-results-feed-limits-strategy-and-the-contingency-funding-plan]] — Principle 10: kết quả stress test đi vào chiến lược, hạn mức nội bộ và CFP
-- [[contingency-funding-plans-assign-crisis-roles-escalation-paths-and-communication-plans]] — Principle 11: CFP phân vai, crisis team, escalation và kế hoạch truyền thông
-- [[contingency-funding-plan-design-accounts-for-asset-sale-limits-central-bank-lending-intraday-payments-and-transfer-constraints]] — Principle 11: thiết kế CFP theo bốn yếu tố, vay NHTW, thanh toán thiết yếu trong ngày, chuyển vốn
+- [[contingency-funding-plans-assign-crisis-roles-and-escalation-paths]] — Principle 11: CFP phân vai, crisis team và escalation
+- [[contingency-communication-plans-reach-internal-and-external-parties-during-stress]] — Principle 11: truyền thông trong và ngoài ngân hàng khi căng thẳng
+- [[contingency-funding-plan-design-accounts-for-asset-sale-limits-and-central-bank-lending]] — Principle 11: bốn yếu tố thiết kế CFP và vay ngân hàng trung ương
+- [[contingency-funding-plans-cover-critical-intraday-payments-and-cross-entity-transfers]] — Principle 11: thanh toán thiết yếu trong ngày, chuyển thanh khoản và tài sản bảo đảm
 - [[contingency-funding-plans-are-tested-regularly-approved-annually-and-aligned-with-business-continuity]] — Principle 11: thử CFP định kỳ, HĐQT duyệt hằng năm, gắn với kế hoạch liên tục kinh doanh
-- [[the-liquidity-cushion-is-sized-to-stressed-needs-and-holds-a-core-of-cash-and-government-bonds]] — Principle 12: quy mô cushion theo nhu cầu khi căng thẳng, lõi tiền mặt và trái phiếu chính phủ, năm đặc điểm dễ bán
-- [[liquidity-disclosure-covers-management-structure-quantitative-position-and-qualitative-practices]] — Principle 13: công bố cơ cấu quản lý thanh khoản, số liệu định lượng (cushion, gap, tỷ lệ) và 11 ví dụ định tính
+- [[the-liquidity-cushion-is-sized-to-stressed-liquidity-needs-and-risk-tolerance]] — Principle 12: cushion không bị ràng buộc, quy mô theo nhu cầu khi căng thẳng và mức chịu rủi ro
+- [[the-liquidity-cushion-keeps-a-core-of-cash-and-government-bonds-as-a-backstop]] — Principle 12: lõi tiền mặt và trái phiếu chính phủ, đặc điểm dễ bán, cushion là chốt chặn cuối
+- [[liquidity-disclosure-lets-market-participants-judge-soundness-starting-with-organisation-and-framework]] — Principle 13: mục đích công bố, cơ cấu tổ chức và khung quản lý thanh khoản
+- [[quantitative-liquidity-disclosure-explains-the-metrics-limits-and-maturity-gaps-behind-the-numbers]] — Principle 13: số liệu cushion, tỷ lệ, hạn mức, gap kỳ hạn và phần giải thích đi kèm
+- [[qualitative-liquidity-disclosure-examples-explain-how-the-bank-manages-liquidity-risk]] — Principle 13: 11 ví dụ công bố định tính
 - [[supervisors-regularly-assess-a-banks-liquidity-framework-and-position-with-scrutiny-scaled-to-systemic-importance]] — Principle 14: cơ quan giám sát đánh giá định kỳ khung và trạng thái thanh khoản, soi kỹ ngân hàng quan trọng hệ thống, chú ý stress test, CFP, thanh khoản trong ngày
+- [[supervisors-test-a-banks-risk-tolerance-governance-measurement-assumptions-and-liquidity-cushion]] — Principle 14: giám sát xét mức chịu rủi ro, quản trị, giả định đo lường và cushion
+- [[supervisors-scrutinise-stress-test-scenarios-and-whether-results-change-the-contingency-funding-plan]] — Principle 14: giám sát soát kịch bản stress test, việc dùng kết quả và kế hoạch dự phòng
+- [[supervisors-assess-intraday-liquidity-management-and-coordinate-with-payment-system-overseers]] — Principle 14: giám sát thanh khoản trong ngày, phối hợp với bên giám sát hệ thống thanh toán
 - [[supervisors-monitor-liquidity-through-internal-prudential-and-market-information-with-standardised-reporting]] — Principle 15: theo dõi qua báo cáo nội bộ, báo cáo an toàn, thông tin thị trường; hệ thống cảnh báo sớm và báo cáo chuẩn hoá
 - [[supervisors-require-proportionate-remedial-action-with-a-timetable-and-escalation-for-liquidity-deficiencies]] — Principle 16: năm phản ứng khắc phục tương xứng với rủi ro, có lịch thực hiện và thủ tục leo thang
 - [[supervisors-share-liquidity-information-with-central-banks-and-home-host-authorities-more-intensively-in-stress]] — Principle 17: trao đổi với ngân hàng trung ương và cơ quan giám sát nước nhà, nước sở tại; tám sự kiện cần tăng liên lạc; bảo mật và MoU

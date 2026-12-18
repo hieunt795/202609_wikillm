@@ -10,6 +10,7 @@ reviewed_by: model
 part_of: [principles-for-sound-liquidity-risk-management-and-supervision]
 driven_by: [risk-appetite]
 governs: [liquidity-risk, liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios]
+governed_by: [supervisors-test-a-banks-risk-tolerance-governance-measurement-assumptions-and-liquidity-cushion]
 drives: [senior-management-builds-and-the-board-approves-the-liquidity-risk-strategy-at-least-annually, liquidity-costs-benefits-and-risks-are-charged-to-business-lines-through-internal-pricing]
 ---
 
@@ -25,7 +26,7 @@ Dịch: Ngân hàng nêu rõ một mức chịu rủi ro thanh khoản phù hợ
 
 Dịch: Ngân hàng đặt mức chịu rủi ro thanh khoản căn cứ vào mục tiêu kinh doanh, định hướng chiến lược và khẩu vị rủi ro chung. HĐQT chịu trách nhiệm cuối cùng về rủi ro thanh khoản mà ngân hàng gánh và về cách quản lý rủi ro này, vì vậy HĐQT là bên đặt mức chịu rủi ro thanh khoản của ngân hàng. Mức chịu rủi ro xác định mức rủi ro thanh khoản ngân hàng sẵn sàng gánh; mức này phù hợp với chiến lược kinh doanh và vai trò của ngân hàng trong hệ thống tài chính, và phản ánh tình hình tài chính cùng năng lực huy động vốn (funding capacity) của ngân hàng. Mức chịu rủi ro bảo đảm ngân hàng quản lý thanh khoản chặt chẽ trong thời kỳ bình thường, sao cho chịu được một giai đoạn căng thẳng kéo dài.
 
-Mức chịu rủi ro được diễn đạt sao cho mọi cấp quản lý hiểu rõ đánh đổi giữa rủi ro và lợi nhuận. Ngân hàng có nhiều cách định tính và định lượng để biểu đạt mức chịu rủi ro. Ví dụ, ngân hàng có thể lượng hoá mức chịu rủi ro thanh khoản bằng mức funding liquidity risk chưa được giảm thiểu (unmitigated) mà ngân hàng quyết định gánh trong điều kiện kinh doanh bình thường và căng thẳng. Như trình bày ở Principle 14, cơ quan giám sát sẽ đánh giá mức phù hợp của mức chịu rủi ro và mọi thay đổi của nó theo thời gian.
+Mức chịu rủi ro được diễn đạt sao cho mọi cấp quản lý hiểu rõ đánh đổi giữa rủi ro và lợi nhuận. Ngân hàng có nhiều cách định tính và định lượng để biểu đạt mức chịu rủi ro. Ví dụ, ngân hàng có thể lượng hoá mức chịu rủi ro thanh khoản bằng mức funding liquidity risk chưa được giảm thiểu (unmitigated) mà ngân hàng quyết định gánh trong điều kiện kinh doanh bình thường và căng thẳng. Như trình bày ở Principle 14, [[supervisors-test-a-banks-risk-tolerance-governance-measurement-assumptions-and-liquidity-cushion|cơ quan giám sát sẽ đánh giá mức phù hợp]] của mức chịu rủi ro và mọi thay đổi của nó theo thời gian.
 
 Ý nghĩa: tolerance được dùng lúc bình thường nhưng đo bằng khả năng chịu một giai đoạn căng thẳng kéo dài. Vì vậy tolerance nối quản lý thanh khoản hằng ngày với các phép thử căng thẳng. Cách lượng hoá trong ví dụ biến tolerance thành một con số so được với kết quả [[liquidity-stress-tests-cover-short-and-protracted-idiosyncratic-and-market-wide-scenarios|stress test theo Principle 10]].
 
